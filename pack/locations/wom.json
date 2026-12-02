@@ -1,0 +1,824 @@
+[
+ {
+  "name": "Works of Mercy",
+  "children": [
+   {
+    "name": "WOM - Absolution 1",
+    "map_locations": [
+     {
+      "map": "wom",
+      "x": 538,
+      "y": 194
+     }
+    ],
+    "sections": [
+     {
+      "name": "WOM - Absolution 1",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7106002"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "WOM - Absolution 2",
+    "map_locations": [
+     {
+      "map": "wom",
+      "x": 574,
+      "y": 194
+     }
+    ],
+    "sections": [
+     {
+      "name": "WOM - Absolution 2",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7106003"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "WOM - Absolution 3",
+    "map_locations": [
+     {
+      "map": "wom",
+      "x": 610,
+      "y": 194
+     }
+    ],
+    "sections": [
+     {
+      "name": "WOM - Absolution 3",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7106004"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "WOM - Blood Spikes 1",
+    "map_locations": [
+     {
+      "map": "wom",
+      "x": 1274,
+      "y": 386
+     }
+    ],
+    "sections": [
+     {
+      "name": "WOM - Blood Spikes 1",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7106019"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "WOM - Blood Spikes 2",
+    "map_locations": [
+     {
+      "map": "wom",
+      "x": 1310,
+      "y": 386
+     }
+    ],
+    "sections": [
+     {
+      "name": "WOM - Blood Spikes 2",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7106020"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "WOM - Blood Spikes 3",
+    "map_locations": [
+     {
+      "map": "wom",
+      "x": 1346,
+      "y": 386
+     }
+    ],
+    "sections": [
+     {
+      "name": "WOM - Blood Spikes 3",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7106021"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "WOM - Chains of Justice 1",
+    "map_locations": [
+     {
+      "map": "wom",
+      "x": 906,
+      "y": 770
+     }
+    ],
+    "sections": [
+     {
+      "name": "WOM - Chains of Justice 1",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7106038"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "WOM - Chains of Justice 2",
+    "map_locations": [
+     {
+      "map": "wom",
+      "x": 942,
+      "y": 770
+     }
+    ],
+    "sections": [
+     {
+      "name": "WOM - Chains of Justice 2",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7106039"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "WOM - Chains of Justice 3",
+    "map_locations": [
+     {
+      "map": "wom",
+      "x": 978,
+      "y": 770
+     }
+    ],
+    "sections": [
+     {
+      "name": "WOM - Chains of Justice 3",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7106040"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "WOM - Chronomantic Dive 1",
+    "map_locations": [
+     {
+      "map": "wom",
+      "x": 1274,
+      "y": 578
+     }
+    ],
+    "sections": [
+     {
+      "name": "WOM - Chronomantic Dive 1",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7106030"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "WOM - Chronomantic Dive 2",
+    "map_locations": [
+     {
+      "map": "wom",
+      "x": 1310,
+      "y": 578
+     }
+    ],
+    "sections": [
+     {
+      "name": "WOM - Chronomantic Dive 2",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7106031"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "WOM - Cursed Flame 1",
+    "map_locations": [
+     {
+      "map": "wom",
+      "x": 170,
+      "y": 194
+     }
+    ],
+    "sections": [
+     {
+      "name": "WOM - Cursed Flame 1",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7106001"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "WOM - Fist of Talos 1",
+    "map_locations": [
+     {
+      "map": "wom",
+      "x": 538,
+      "y": 386
+     }
+    ],
+    "sections": [
+     {
+      "name": "WOM - Fist of Talos 1",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7106013"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "WOM - Fist of Talos 2",
+    "map_locations": [
+     {
+      "map": "wom",
+      "x": 574,
+      "y": 386
+     }
+    ],
+    "sections": [
+     {
+      "name": "WOM - Fist of Talos 2",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7106014"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "WOM - Fist of Talos 3",
+    "map_locations": [
+     {
+      "map": "wom",
+      "x": 610,
+      "y": 386
+     }
+    ],
+    "sections": [
+     {
+      "name": "WOM - Fist of Talos 3",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7106015"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "WOM - Freezing Path 1",
+    "map_locations": [
+     {
+      "map": "wom",
+      "x": 906,
+      "y": 578
+     }
+    ],
+    "sections": [
+     {
+      "name": "WOM - Freezing Path 1",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7106028"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "WOM - Freezing Path 2",
+    "map_locations": [
+     {
+      "map": "wom",
+      "x": 942,
+      "y": 578
+     }
+    ],
+    "sections": [
+     {
+      "name": "WOM - Freezing Path 2",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7106029"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "WOM - Holy Cross 1",
+    "map_locations": [
+     {
+      "map": "wom",
+      "x": 906,
+      "y": 194
+     }
+    ],
+    "sections": [
+     {
+      "name": "WOM - Holy Cross 1",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7106005"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "WOM - Holy Cross 2",
+    "map_locations": [
+     {
+      "map": "wom",
+      "x": 942,
+      "y": 194
+     }
+    ],
+    "sections": [
+     {
+      "name": "WOM - Holy Cross 2",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7106006"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "WOM - Holy Cross 3",
+    "map_locations": [
+     {
+      "map": "wom",
+      "x": 978,
+      "y": 194
+     }
+    ],
+    "sections": [
+     {
+      "name": "WOM - Holy Cross 3",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7106007"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "WOM - Infernal Pyre 1",
+    "map_locations": [
+     {
+      "map": "wom",
+      "x": 1274,
+      "y": 194
+     }
+    ],
+    "sections": [
+     {
+      "name": "WOM - Infernal Pyre 1",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7106008"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "WOM - Infernal Pyre 2",
+    "map_locations": [
+     {
+      "map": "wom",
+      "x": 1310,
+      "y": 194
+     }
+    ],
+    "sections": [
+     {
+      "name": "WOM - Infernal Pyre 2",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7106009"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "WOM - Infernal Pyre 3",
+    "map_locations": [
+     {
+      "map": "wom",
+      "x": 1346,
+      "y": 194
+     }
+    ],
+    "sections": [
+     {
+      "name": "WOM - Infernal Pyre 3",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7106010"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "WOM - Life Drain 1",
+    "map_locations": [
+     {
+      "map": "wom",
+      "x": 170,
+      "y": 770
+     }
+    ],
+    "sections": [
+     {
+      "name": "WOM - Life Drain 1",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7106032"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "WOM - Life Drain 2",
+    "map_locations": [
+     {
+      "map": "wom",
+      "x": 206,
+      "y": 770
+     }
+    ],
+    "sections": [
+     {
+      "name": "WOM - Life Drain 2",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7106033"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "WOM - Life Drain 3",
+    "map_locations": [
+     {
+      "map": "wom",
+      "x": 242,
+      "y": 770
+     }
+    ],
+    "sections": [
+     {
+      "name": "WOM - Life Drain 3",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7106034"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "WOM - Masterpiece 1",
+    "map_locations": [
+     {
+      "map": "wom",
+      "x": 906,
+      "y": 386
+     }
+    ],
+    "sections": [
+     {
+      "name": "WOM - Masterpiece 1",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7106016"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "WOM - Masterpiece 2",
+    "map_locations": [
+     {
+      "map": "wom",
+      "x": 942,
+      "y": 386
+     }
+    ],
+    "sections": [
+     {
+      "name": "WOM - Masterpiece 2",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7106017"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "WOM - Masterpiece 3",
+    "map_locations": [
+     {
+      "map": "wom",
+      "x": 978,
+      "y": 386
+     }
+    ],
+    "sections": [
+     {
+      "name": "WOM - Masterpiece 3",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7106018"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "WOM - Mirror Walk 1",
+    "map_locations": [
+     {
+      "map": "wom",
+      "x": 1274,
+      "y": 770
+     }
+    ],
+    "sections": [
+     {
+      "name": "WOM - Mirror Walk 1",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7106041"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "WOM - Mirror Walk 2",
+    "map_locations": [
+     {
+      "map": "wom",
+      "x": 1310,
+      "y": 770
+     }
+    ],
+    "sections": [
+     {
+      "name": "WOM - Mirror Walk 2",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7106042"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "WOM - Mirror Walk 3",
+    "map_locations": [
+     {
+      "map": "wom",
+      "x": 1346,
+      "y": 770
+     }
+    ],
+    "sections": [
+     {
+      "name": "WOM - Mirror Walk 3",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7106043"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "WOM - Petrifying Gaze 1",
+    "map_locations": [
+     {
+      "map": "wom",
+      "x": 170,
+      "y": 386
+     }
+    ],
+    "sections": [
+     {
+      "name": "WOM - Petrifying Gaze 1",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7106011"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "WOM - Petrifying Gaze 2",
+    "map_locations": [
+     {
+      "map": "wom",
+      "x": 206,
+      "y": 386
+     }
+    ],
+    "sections": [
+     {
+      "name": "WOM - Petrifying Gaze 2",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7106012"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "WOM - Soul Harvest 1",
+    "map_locations": [
+     {
+      "map": "wom",
+      "x": 170,
+      "y": 578
+     }
+    ],
+    "sections": [
+     {
+      "name": "WOM - Soul Harvest 1",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7106022"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "WOM - Soul Harvest 2",
+    "map_locations": [
+     {
+      "map": "wom",
+      "x": 206,
+      "y": 578
+     }
+    ],
+    "sections": [
+     {
+      "name": "WOM - Soul Harvest 2",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7106023"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "WOM - Soul Harvest 3",
+    "map_locations": [
+     {
+      "map": "wom",
+      "x": 242,
+      "y": 578
+     }
+    ],
+    "sections": [
+     {
+      "name": "WOM - Soul Harvest 3",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7106024"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "WOM - Stained-Glass Shield 1",
+    "map_locations": [
+     {
+      "map": "wom",
+      "x": 538,
+      "y": 770
+     }
+    ],
+    "sections": [
+     {
+      "name": "WOM - Stained-Glass Shield 1",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7106035"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "WOM - Stained-Glass Shield 2",
+    "map_locations": [
+     {
+      "map": "wom",
+      "x": 574,
+      "y": 770
+     }
+    ],
+    "sections": [
+     {
+      "name": "WOM - Stained-Glass Shield 2",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7106036"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "WOM - Stained-Glass Shield 3",
+    "map_locations": [
+     {
+      "map": "wom",
+      "x": 610,
+      "y": 770
+     }
+    ],
+    "sections": [
+     {
+      "name": "WOM - Stained-Glass Shield 3",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7106037"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "WOM - Wheel of Chaos 1",
+    "map_locations": [
+     {
+      "map": "wom",
+      "x": 538,
+      "y": 578
+     }
+    ],
+    "sections": [
+     {
+      "name": "WOM - Wheel of Chaos 1",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7106025"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "WOM - Wheel of Chaos 2",
+    "map_locations": [
+     {
+      "map": "wom",
+      "x": 574,
+      "y": 578
+     }
+    ],
+    "sections": [
+     {
+      "name": "WOM - Wheel of Chaos 2",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7106026"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "WOM - Wheel of Chaos 3",
+    "map_locations": [
+     {
+      "map": "wom",
+      "x": 610,
+      "y": 578
+     }
+    ],
+    "sections": [
+     {
+      "name": "WOM - Wheel of Chaos 3",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7106027"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]

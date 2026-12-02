@@ -1,0 +1,155 @@
+{
+  "items_panel": {
+    "type": "array",
+    "orientation": "horizontal",
+    "h_alignment": "left",
+    "content": [
+      {
+        "type": "group",
+        "header": "Skills / Eyes",
+        "content": {
+          "type": "itemgrid",
+          "item_size": "40",
+          "item_margin": "2,2",
+          "h_alignment": "left",
+          "rows": [
+            [
+              "arcane_whip",
+              "holy_light",
+              "aerial_rush",
+              "smash",
+              "double_jump"
+            ],
+            [
+              "oozing_eye",
+              "trembling_eye",
+              "thrilling_eye"
+            ]
+          ]
+        }
+      },
+      {
+        "type": "group",
+        "header": "Keys",
+        "content": {
+          "type": "itemgrid",
+          "item_size": "40",
+          "item_margin": "2,2",
+          "h_alignment": "left",
+          "rows": [
+            [
+              "fallen_key",
+              "warrior_key",
+              "prophetess_key"
+            ],
+            [
+              "paintbrush",
+              "obol",
+              "shadow_confronted"
+            ]
+          ]
+        }
+      },
+      {
+        "type": "group",
+        "header": "Virtues / Augs",
+        "content": {
+          "type": "itemgrid",
+          "item_size": "40",
+          "item_margin": "2,2",
+          "h_alignment": "left",
+          "rows": [
+            [
+              "virtue_courage",
+              "virtue_temperance",
+              "virtue_justice",
+              "virtue_prudence"
+            ],
+            [
+              "brave_heart",
+              "wise_heart",
+              "atk_book",
+              "def_book"
+            ]
+          ]
+        }
+      },
+      {
+        "type": "group",
+        "header": "Weapons",
+        "content": {
+          "type": "itemgrid",
+          "item_size": "40",
+          "item_margin": "2,2",
+          "h_alignment": "left",
+          "rows": [
+            [
+              "whip",
+              "thorn_whip",
+              "morning_star",
+              "vampire_killer",
+              "longsword",
+              "bastard_sword",
+              "joyeuse",
+              "valmanway",
+              "burnt_sword_of_fierbois",
+              "claymore",
+              "durandal",
+              "excalibur",
+              "pair_longswords",
+              "rapiers",
+              "almace",
+              "war_famine"
+            ],
+            [
+              "lance",
+              "halberd",
+              "gungnir",
+              "chauve_souris",
+              "cestus",
+              "jewel_knuckles",
+              "fists_of_talos",
+              "bernhard_s_wrath",
+              "rusted_harpe_and_aegis",
+              "fleuret_and_tower_shield",
+              "arondight_and_lancelot_s_shield",
+              "alucard_s_sword_and_shield"
+            ]
+          ]
+        }
+      },
+      {
+        "type": "group",
+        "header": "Tarot Cards",
+        "content": {
+          "type": "itemgrid",
+          "item_size": "40",
+          "item_margin": "2,2",
+          "h_alignment": "left",
+          "rows": [
+            [
+              "tarot_cursed",
+              "tarot_self",
+              "tarot_fallen",
+              "tarot_warrior",
+              "tarot_prophetess",
+              "tarot_builder",
+              "tarot_artist",
+              "tarot_occultist"
+            ],
+            [
+              "tarot_shadow",
+              "tarot_miser",
+              "tarot_whisperer",
+              "tarot_zealot",
+              "tarot_temptress",
+              "tarot_brittle_king",
+              "tarot_judge",
+              "tarot_sage"
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

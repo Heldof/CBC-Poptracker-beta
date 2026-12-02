@@ -1,0 +1,414 @@
+[
+  {
+    "name": "Arcane Whip",
+    "type": "toggle",
+    "img": "images/items/arcane_whip.png",
+    "codes": "arcane_whip"
+  },
+  {
+    "name": "Holy Light",
+    "type": "toggle",
+    "img": "images/items/holy_light.png",
+    "codes": "holy_light"
+  },
+  {
+    "name": "Aerial Rush",
+    "type": "toggle",
+    "img": "images/items/aerial_rush.png",
+    "codes": "aerial_rush"
+  },
+  {
+    "name": "Smash",
+    "type": "toggle",
+    "img": "images/items/smash.png",
+    "codes": "smash"
+  },
+  {
+    "name": "Double Jump",
+    "type": "toggle",
+    "img": "images/items/double_jump.png",
+    "codes": "double_jump"
+  },
+  {
+    "name": "The Fallen's Key",
+    "type": "toggle",
+    "img": "images/items/fallen_key.png",
+    "codes": "fallen_key"
+  },
+  {
+    "name": "The Warrior's Key",
+    "type": "toggle",
+    "img": "images/items/warrior_key.png",
+    "codes": "warrior_key"
+  },
+  {
+    "name": "The Prophetess's Key",
+    "type": "toggle",
+    "img": "images/items/prophetess_key.png",
+    "codes": "prophetess_key"
+  },
+  {
+    "name": "Brauner's Paintbrush",
+    "type": "toggle",
+    "img": "images/items/paintbrush.png",
+    "codes": "paintbrush"
+  },
+  {
+    "name": "Ferryman's Obol",
+    "type": "toggle",
+    "img": "images/items/obol.png",
+    "codes": "obol"
+  },
+  {
+    "name": "The Shadow Confronted",
+    "type": "toggle",
+    "img": "images/items/shadow_confronted.png",
+    "codes": "shadow_confronted"
+  },
+  {
+    "name": "Oozing Eye",
+    "type": "toggle",
+    "img": "images/items/oozing_eye.png",
+    "codes": "oozing_eye"
+  },
+  {
+    "name": "Trembling Eye",
+    "type": "toggle",
+    "img": "images/items/trembling_eye.png",
+    "codes": "trembling_eye"
+  },
+  {
+    "name": "Thrilling Eye",
+    "type": "toggle",
+    "img": "images/items/thrilling_eye.png",
+    "codes": "thrilling_eye"
+  },
+  {
+    "name": "Whip",
+    "type": "toggle",
+    "img": "images/items/whip.png",
+    "codes": "whip"
+  },
+  {
+    "name": "Thorn Whip",
+    "type": "toggle",
+    "img": "images/items/thorn_whip.png",
+    "codes": "thorn_whip"
+  },
+  {
+    "name": "Morning Star",
+    "type": "toggle",
+    "img": "images/items/morning_star.png",
+    "codes": "morning_star"
+  },
+  {
+    "name": "Vampire Killer",
+    "type": "toggle",
+    "img": "images/items/vampire_killer.png",
+    "codes": "vampire_killer"
+  },
+  {
+    "name": "Longsword",
+    "type": "toggle",
+    "img": "images/items/longsword.png",
+    "codes": "longsword"
+  },
+  {
+    "name": "Bastard Sword",
+    "type": "toggle",
+    "img": "images/items/bastard_sword.png",
+    "codes": "bastard_sword"
+  },
+  {
+    "name": "Joyeuse",
+    "type": "toggle",
+    "img": "images/items/joyeuse.png",
+    "codes": "joyeuse"
+  },
+  {
+    "name": "Valmanway",
+    "type": "toggle",
+    "img": "images/items/valmanway.png",
+    "codes": "valmanway"
+  },
+  {
+    "name": "Burnt Sword of Fierbois",
+    "type": "toggle",
+    "img": "images/items/burnt_sword_of_fierbois.png",
+    "codes": "burnt_sword_of_fierbois"
+  },
+  {
+    "name": "Claymore",
+    "type": "toggle",
+    "img": "images/items/claymore.png",
+    "codes": "claymore"
+  },
+  {
+    "name": "Durandal",
+    "type": "toggle",
+    "img": "images/items/durandal.png",
+    "codes": "durandal"
+  },
+  {
+    "name": "Excalibur",
+    "type": "toggle",
+    "img": "images/items/excalibur.png",
+    "codes": "excalibur"
+  },
+  {
+    "name": "Pair of Longswords",
+    "type": "toggle",
+    "img": "images/items/pair_longswords.png",
+    "codes": "pair_longswords"
+  },
+  {
+    "name": "Rapiers",
+    "type": "toggle",
+    "img": "images/items/rapiers.png",
+    "codes": "rapiers"
+  },
+  {
+    "name": "Almace and Hauteclaire",
+    "type": "toggle",
+    "img": "images/items/almace.png",
+    "codes": "almace"
+  },
+  {
+    "name": "War and Famine",
+    "type": "toggle",
+    "img": "images/items/war_famine.png",
+    "codes": "war_famine"
+  },
+  {
+    "name": "Lance",
+    "type": "toggle",
+    "img": "images/items/lance.png",
+    "codes": "lance"
+  },
+  {
+    "name": "Halberd",
+    "type": "toggle",
+    "img": "images/items/halberd.png",
+    "codes": "halberd"
+  },
+  {
+    "name": "Gungnir",
+    "type": "toggle",
+    "img": "images/items/gungnir.png",
+    "codes": "gungnir"
+  },
+  {
+    "name": "Chauve-Souris",
+    "type": "toggle",
+    "img": "images/items/chauve_souris.png",
+    "codes": "chauve_souris"
+  },
+  {
+    "name": "Cestus",
+    "type": "toggle",
+    "img": "images/items/cestus.png",
+    "codes": "cestus"
+  },
+  {
+    "name": "Jewel Knuckles",
+    "type": "toggle",
+    "img": "images/items/jewel_knuckles.png",
+    "codes": "jewel_knuckles"
+  },
+  {
+    "name": "Fists of Talos",
+    "type": "toggle",
+    "img": "images/items/fists_of_talos.png",
+    "codes": "fists_of_talos"
+  },
+  {
+    "name": "Bernhard's Wrath",
+    "type": "toggle",
+    "img": "images/items/bernhard_s_wrath.png",
+    "codes": "bernhard_s_wrath"
+  },
+  {
+    "name": "Rusted Harpe and Aegis",
+    "type": "toggle",
+    "img": "images/items/rusted_harpe_and_aegis.png",
+    "codes": "rusted_harpe_and_aegis"
+  },
+  {
+    "name": "Fleuret and Tower Shield",
+    "type": "toggle",
+    "img": "images/items/fleuret_and_tower_shield.png",
+    "codes": "fleuret_and_tower_shield"
+  },
+  {
+    "name": "Arondight and Lancelot's Shield",
+    "type": "toggle",
+    "img": "images/items/arondight_and_lancelot_s_shield.png",
+    "codes": "arondight_and_lancelot_s_shield"
+  },
+  {
+    "name": "Alucard's Sword and Shield",
+    "type": "toggle",
+    "img": "images/items/alucard_s_sword_and_shield.png",
+    "codes": "alucard_s_sword_and_shield"
+  },
+  {
+    "name": "Virtue of Courage",
+    "type": "toggle",
+    "img": "images/items/virtue_courage.png",
+    "codes": "virtue_courage"
+  },
+  {
+    "name": "Virtue of Temperance",
+    "type": "toggle",
+    "img": "images/items/virtue_temperance.png",
+    "codes": "virtue_temperance"
+  },
+  {
+    "name": "Virtue of Justice",
+    "type": "toggle",
+    "img": "images/items/virtue_justice.png",
+    "codes": "virtue_justice"
+  },
+  {
+    "name": "Virtue of Prudence",
+    "type": "toggle",
+    "img": "images/items/virtue_prudence.png",
+    "codes": "virtue_prudence"
+  },
+  {
+    "name": "Brave Heart Fragment",
+    "type": "consumable",
+    "img": "images/items/brave_heart.png",
+    "codes": "brave_heart",
+    "min_quantity": 0,
+    "max_quantity": 24,
+    "increment": 1,
+    "decrement": 1
+  },
+  {
+    "name": "Wise Heart Fragment",
+    "type": "consumable",
+    "img": "images/items/wise_heart.png",
+    "codes": "wise_heart",
+    "min_quantity": 0,
+    "max_quantity": 24,
+    "increment": 1,
+    "decrement": 1
+  },
+  {
+    "name": "ATK Book",
+    "type": "consumable",
+    "img": "images/items/atk_book.png",
+    "codes": "atk_book",
+    "min_quantity": 0,
+    "max_quantity": 14,
+    "increment": 1,
+    "decrement": 1
+  },
+  {
+    "name": "DEF Book",
+    "type": "consumable",
+    "img": "images/items/def_book.png",
+    "codes": "def_book",
+    "min_quantity": 0,
+    "max_quantity": 14,
+    "increment": 1,
+    "decrement": 1
+  },
+  {
+    "name": "The Cursed (Tarot)",
+    "type": "toggle",
+    "img": "images/items/tarot_cursed.png",
+    "codes": "tarot_cursed"
+  },
+  {
+    "name": "The Self (Tarot)",
+    "type": "toggle",
+    "img": "images/items/tarot_self.png",
+    "codes": "tarot_self"
+  },
+  {
+    "name": "The Fallen (Tarot)",
+    "type": "toggle",
+    "img": "images/items/tarot_fallen.png",
+    "codes": "tarot_fallen"
+  },
+  {
+    "name": "The Warrior (Tarot)",
+    "type": "toggle",
+    "img": "images/items/tarot_warrior.png",
+    "codes": "tarot_warrior"
+  },
+  {
+    "name": "The Prophetess (Tarot)",
+    "type": "toggle",
+    "img": "images/items/tarot_prophetess.png",
+    "codes": "tarot_prophetess"
+  },
+  {
+    "name": "The Builder (Tarot)",
+    "type": "toggle",
+    "img": "images/items/tarot_builder.png",
+    "codes": "tarot_builder"
+  },
+  {
+    "name": "The Artist (Tarot)",
+    "type": "toggle",
+    "img": "images/items/tarot_artist.png",
+    "codes": "tarot_artist"
+  },
+  {
+    "name": "The Occultist (Tarot)",
+    "type": "toggle",
+    "img": "images/items/tarot_occultist.png",
+    "codes": "tarot_occultist"
+  },
+  {
+    "name": "The Shadow (Tarot)",
+    "type": "toggle",
+    "img": "images/items/tarot_shadow.png",
+    "codes": "tarot_shadow"
+  },
+  {
+    "name": "The Miser (Tarot)",
+    "type": "toggle",
+    "img": "images/items/tarot_miser.png",
+    "codes": "tarot_miser"
+  },
+  {
+    "name": "The Whisperer (Tarot)",
+    "type": "toggle",
+    "img": "images/items/tarot_whisperer.png",
+    "codes": "tarot_whisperer"
+  },
+  {
+    "name": "The Zealot (Tarot)",
+    "type": "toggle",
+    "img": "images/items/tarot_zealot.png",
+    "codes": "tarot_zealot"
+  },
+  {
+    "name": "The Temptress (Tarot)",
+    "type": "toggle",
+    "img": "images/items/tarot_temptress.png",
+    "codes": "tarot_temptress"
+  },
+  {
+    "name": "The Brittle King (Tarot)",
+    "type": "toggle",
+    "img": "images/items/tarot_brittle_king.png",
+    "codes": "tarot_brittle_king"
+  },
+  {
+    "name": "The Judge (Tarot)",
+    "type": "toggle",
+    "img": "images/items/tarot_judge.png",
+    "codes": "tarot_judge"
+  },
+  {
+    "name": "The Sage (Tarot)",
+    "type": "toggle",
+    "img": "images/items/tarot_sage.png",
+    "codes": "tarot_sage"
+  }
+]

@@ -1,0 +1,714 @@
+[
+ {
+  "name": "Catacombs of Paris",
+  "children": [
+   {
+    "name": "CoP - Altar of Bones : Death Defeated",
+    "map_locations": [
+     {
+      "map": "cop",
+      "x": 1932,
+      "y": 2504
+     }
+    ],
+    "sections": [
+     {
+      "name": "CoP - Altar of Bones : Death Defeated",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7107015"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CoP - Antechamber of Sin",
+    "map_locations": [
+     {
+      "map": "cop",
+      "x": 969,
+      "y": 1486
+     }
+    ],
+    "sections": [
+     {
+      "name": "CoP - Antechamber of Sin : EXP Statue 1",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108045"
+      ]
+     },
+     {
+      "name": "CoP - Antechamber of Sin : EXP Statue 2",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108046"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CoP - Antechamber of Sin : Silver Chest",
+    "map_locations": [
+     {
+      "map": "cop",
+      "x": 1039,
+      "y": 1693
+     }
+    ],
+    "sections": [
+     {
+      "name": "CoP - Antechamber of Sin : Silver Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7101013"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CoP - Blood Pits : Brave Heart Fragment",
+    "map_locations": [
+     {
+      "map": "cop",
+      "x": 2604,
+      "y": 1972
+     }
+    ],
+    "sections": [
+     {
+      "name": "CoP - Blood Pits : Brave Heart Fragment",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105007"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CoP - Blood Pits : EXP Statue 1",
+    "map_locations": [
+     {
+      "map": "cop",
+      "x": 2798,
+      "y": 1969
+     }
+    ],
+    "sections": [
+     {
+      "name": "CoP - Blood Pits : EXP Statue 1",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108047"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CoP - Blood Pits : EXP Statue 2",
+    "map_locations": [
+     {
+      "map": "cop",
+      "x": 2602,
+      "y": 1908
+     }
+    ],
+    "sections": [
+     {
+      "name": "CoP - Blood Pits : EXP Statue 2",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108048"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CoP - Catacomb Entrance : Brave Heart Fragment",
+    "map_locations": [
+     {
+      "map": "cop",
+      "x": 1827,
+      "y": 549
+     }
+    ],
+    "sections": [
+     {
+      "name": "CoP - Catacomb Entrance : Brave Heart Fragment",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105008"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CoP - Catacomb Entrance : EXP Statue 1",
+    "map_locations": [
+     {
+      "map": "cop",
+      "x": 2068,
+      "y": 340
+     }
+    ],
+    "sections": [
+     {
+      "name": "CoP - Catacomb Entrance : EXP Statue 1",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108044"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CoP - Catacomb Entrance : EXP Statue 2",
+    "map_locations": [
+     {
+      "map": "cop",
+      "x": 1768,
+      "y": 414
+     }
+    ],
+    "sections": [
+     {
+      "name": "CoP - Catacomb Entrance : EXP Statue 2",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108049"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CoP - Catacomb Entrance : EXP Statue 3",
+    "map_locations": [
+     {
+      "map": "cop",
+      "x": 1734,
+      "y": 615
+     }
+    ],
+    "sections": [
+     {
+      "name": "CoP - Catacomb Entrance : EXP Statue 3",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108050"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CoP - Catacomb Entrance : Silver Chest",
+    "map_locations": [
+     {
+      "map": "cop",
+      "x": 1682,
+      "y": 616
+     }
+    ],
+    "sections": [
+     {
+      "name": "CoP - Catacomb Entrance : Silver Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7101035"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CoP - Chamber of Whispers : EXP Statue",
+    "map_locations": [
+     {
+      "map": "cop",
+      "x": 2118,
+      "y": 1096
+     }
+    ],
+    "sections": [
+     {
+      "name": "CoP - Chamber of Whispers : EXP Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108051"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CoP - Chamber of Whispers : Wise Heart Fragment",
+    "map_locations": [
+     {
+      "map": "cop",
+      "x": 2177,
+      "y": 1098
+     }
+    ],
+    "sections": [
+     {
+      "name": "CoP - Chamber of Whispers : Wise Heart Fragment",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105031"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CoP - Charnel Galleries : EXP Statue",
+    "map_locations": [
+     {
+      "map": "cop",
+      "x": 1729,
+      "y": 889
+     }
+    ],
+    "sections": [
+     {
+      "name": "CoP - Charnel Galleries : EXP Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108052"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CoP - Charnel Galleries : Ghost",
+    "map_locations": [
+     {
+      "map": "cop",
+      "x": 1569,
+      "y": 588
+     }
+    ],
+    "sections": [
+     {
+      "name": "CoP - Charnel Galleries : Ghost",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7103022"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CoP - Circle of Greed : Brave Heart Fragment",
+    "map_locations": [
+     {
+      "map": "cop",
+      "x": 492,
+      "y": 1618
+     }
+    ],
+    "sections": [
+     {
+      "name": "CoP - Circle of Greed : Brave Heart Fragment",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105009"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CoP - Circle of Greed : Mammon Altar",
+    "map_locations": [
+     {
+      "map": "cop",
+      "x": 408,
+      "y": 1864
+     }
+    ],
+    "sections": [
+     {
+      "name": "CoP - Circle of Greed : Mammon Altar",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7107017"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CoP",
+    "map_locations": [
+     {
+      "map": "cop",
+      "x": 717,
+      "y": 1631
+     }
+    ],
+    "sections": [
+     {
+      "name": "CoP - Circle of Greed : Note",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7103031"
+      ]
+     },
+     {
+      "name": "CoP - Mammon's Lair : Mammon Absorbed",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7104010"
+      ]
+     },
+     {
+      "name": "CoP - Mammon's Lair : Mammon Defeated",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7107005"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CoP - Collapsed Path of Orpheus : EXP Statue 1",
+    "map_locations": [
+     {
+      "map": "cop",
+      "x": 30,
+      "y": 30
+     }
+    ],
+    "sections": [
+     {
+      "name": "CoP - Collapsed Path of Orpheus : EXP Statue 1",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108053"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CoP - Collapsed Path of Orpheus",
+    "map_locations": [
+     {
+      "map": "cop",
+      "x": 1948,
+      "y": 1761
+     }
+    ],
+    "sections": [
+     {
+      "name": "CoP - Collapsed Path of Orpheus : EXP Statue 2",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108054"
+      ]
+     },
+     {
+      "name": "CoP - Collapsed Path of Orpheus : EXP Statue 3",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108055"
+      ]
+     },
+     {
+      "name": "CoP - Collapsed Path of Orpheus : Gold Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7102019"
+      ]
+     },
+     {
+      "name": "Ferryman's Wharf : Ferryman's Gift Absorbed",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7104011"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CoP - Collapsed Path of Orpheus : EXP Statue 4",
+    "map_locations": [
+     {
+      "map": "cop",
+      "x": 2003,
+      "y": 2208
+     }
+    ],
+    "sections": [
+     {
+      "name": "CoP - Collapsed Path of Orpheus : EXP Statue 4",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108056"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CoP - Crossroads of the Dead : Gold Chest",
+    "map_locations": [
+     {
+      "map": "cop",
+      "x": 2072,
+      "y": 990
+     }
+    ],
+    "sections": [
+     {
+      "name": "CoP - Crossroads of the Dead : Gold Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7102013"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CoP - Gallery of Teeth : EXP Statue 1",
+    "map_locations": [
+     {
+      "map": "cop",
+      "x": 1574,
+      "y": 1100
+     }
+    ],
+    "sections": [
+     {
+      "name": "CoP - Gallery of Teeth : EXP Statue 1",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108057"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CoP - Gallery of Teeth : EXP Statue 2",
+    "map_locations": [
+     {
+      "map": "cop",
+      "x": 1701,
+      "y": 1039
+     }
+    ],
+    "sections": [
+     {
+      "name": "CoP - Gallery of Teeth : EXP Statue 2",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108058"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CoP - Hall of the Fallen Angels : Gold Chest",
+    "map_locations": [
+     {
+      "map": "cop",
+      "x": 2626,
+      "y": 2182
+     }
+    ],
+    "sections": [
+     {
+      "name": "CoP - Hall of the Fallen Angels : Gold Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7102001"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CoP - Hall of the Fallen Angels : Wise Heart Fragment",
+    "map_locations": [
+     {
+      "map": "cop",
+      "x": 2919,
+      "y": 2237
+     }
+    ],
+    "sections": [
+     {
+      "name": "CoP - Hall of the Fallen Angels : Wise Heart Fragment",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105032"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CoP - Jaws of Limbo : EXP Statue",
+    "map_locations": [
+     {
+      "map": "cop",
+      "x": 1499,
+      "y": 1477
+     }
+    ],
+    "sections": [
+     {
+      "name": "CoP - Jaws of Limbo : EXP Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108059"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CoP - Jaws of Limbo : Silver Chest",
+    "map_locations": [
+     {
+      "map": "cop",
+      "x": 1710,
+      "y": 1333
+     }
+    ],
+    "sections": [
+     {
+      "name": "CoP - Jaws of Limbo : Silver Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7101024"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CoP - Path of the Abyss : EXP Statue",
+    "map_locations": [
+     {
+      "map": "cop",
+      "x": 2774,
+      "y": 852
+     }
+    ],
+    "sections": [
+     {
+      "name": "CoP - Path of the Abyss : EXP Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108060"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CoP - Path of the Abyss : Silver Chest",
+    "map_locations": [
+     {
+      "map": "cop",
+      "x": 2708,
+      "y": 725
+     }
+    ],
+    "sections": [
+     {
+      "name": "CoP - Path of the Abyss : Silver Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7101023"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CoP - Realm of Old Night : EXP Statue 1",
+    "map_locations": [
+     {
+      "map": "cop",
+      "x": 1510,
+      "y": 1781
+     }
+    ],
+    "sections": [
+     {
+      "name": "CoP - Realm of Old Night : EXP Statue 1",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108061"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CoP - Realm of Old Night : EXP Statue 2",
+    "map_locations": [
+     {
+      "map": "cop",
+      "x": 1203,
+      "y": 1815
+     }
+    ],
+    "sections": [
+     {
+      "name": "CoP - Realm of Old Night : EXP Statue 2",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108062"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CoP - Realm of Old Night : EXP Statue 3",
+    "map_locations": [
+     {
+      "map": "cop",
+      "x": 1447,
+      "y": 1785
+     }
+    ],
+    "sections": [
+     {
+      "name": "CoP - Realm of Old Night : EXP Statue 3",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108063"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CoP - Throat of Hell : Silver Chest",
+    "map_locations": [
+     {
+      "map": "cop",
+      "x": 1854,
+      "y": 1612
+     }
+    ],
+    "sections": [
+     {
+      "name": "CoP - Throat of Hell : Silver Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7101011"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CoP - Throat of Hell : Wise Heart Fragment",
+    "map_locations": [
+     {
+      "map": "cop",
+      "x": 1809,
+      "y": 1665
+     }
+    ],
+    "sections": [
+     {
+      "name": "CoP - Throat of Hell : Wise Heart Fragment",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105033"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]

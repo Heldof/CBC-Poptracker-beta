@@ -1,0 +1,1181 @@
+[
+ {
+  "name": "Paris Streets",
+  "children": [
+   {
+    "name": "PS - Abandoned Sewers : DEF Book",
+    "map_locations": [
+     {
+      "map": "ps",
+      "x": 2932,
+      "y": 1102
+     }
+    ],
+    "sections": [
+     {
+      "name": "PS - Abandoned Sewers : DEF Book",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105063"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PS - Abandoned Sewers : EXP Statue 1",
+    "map_locations": [
+     {
+      "map": "ps",
+      "x": 2646,
+      "y": 1085
+     }
+    ],
+    "sections": [
+     {
+      "name": "PS - Abandoned Sewers : EXP Statue 1",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108001"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PS - Abandoned Sewers : EXP Statue 2",
+    "map_locations": [
+     {
+      "map": "ps",
+      "x": 2712,
+      "y": 1035
+     }
+    ],
+    "sections": [
+     {
+      "name": "PS - Abandoned Sewers : EXP Statue 2",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108002"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PS - Bank of the River Seine",
+    "map_locations": [
+     {
+      "map": "ps",
+      "x": 147,
+      "y": 970
+     }
+    ],
+    "sections": [
+     {
+      "name": "PS - Bank of the River Seine : Starting Clue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7103001"
+      ]
+     },
+     {
+      "name": "PS - Bank of the River Seine : Starting Relic (DLC)",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7101042"
+      ]
+     },
+     {
+      "name": "PS - Bank of the River Seine : Starting Tarot Card",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7104001"
+      ]
+     },
+     {
+      "name": "PS - Bank of the River Seine : Starting Weapon",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7102005"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PS - Gate of the Catacombs",
+    "map_locations": [
+     {
+      "map": "ps",
+      "x": 2403,
+      "y": 1145
+     }
+    ],
+    "sections": [
+     {
+      "name": "PS - Gate of the Catacombs : Leon Belmont Absorbed - Key",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7107001"
+      ]
+     },
+     {
+      "name": "PS - Gate of the Catacombs : Leon Belmont Absorbed - Tarot",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7104003"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PS - Gate of the Catacombs : Leon Belmont Absorbed - Skill",
+    "map_locations": [
+     {
+      "map": "ps",
+      "x": 2510,
+      "y": 1140
+     }
+    ],
+    "sections": [
+     {
+      "name": "PS - Gate of the Catacombs : Leon Belmont Absorbed - Skill",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7107006"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PS - Path of the Rat : EXP Statue",
+    "map_locations": [
+     {
+      "map": "ps",
+      "x": 2062,
+      "y": 1017
+     }
+    ],
+    "sections": [
+     {
+      "name": "PS - Path of the Rat : EXP Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108004"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PS - Path of the Rat : Ghost",
+    "map_locations": [
+     {
+      "map": "ps",
+      "x": 2317,
+      "y": 1104
+     }
+    ],
+    "sections": [
+     {
+      "name": "PS - Path of the Rat : Ghost",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7103003"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PS - Ruined Market : DEF Book",
+    "map_locations": [
+     {
+      "map": "ps",
+      "x": 1176,
+      "y": 771
+     }
+    ],
+    "sections": [
+     {
+      "name": "PS - Ruined Market : DEF Book",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105064"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PS - Ruined Market : EXP Statue",
+    "map_locations": [
+     {
+      "map": "ps",
+      "x": 1619,
+      "y": 809
+     }
+    ],
+    "sections": [
+     {
+      "name": "PS - Ruined Market : EXP Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108005"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PS - Ruined Market : Ghost",
+    "map_locations": [
+     {
+      "map": "ps",
+      "x": 1615,
+      "y": 764
+     }
+    ],
+    "sections": [
+     {
+      "name": "PS - Ruined Market : Ghost",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7103004"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PS - Ruined Market : Silver Chest",
+    "map_locations": [
+     {
+      "map": "ps",
+      "x": 1098,
+      "y": 772
+     }
+    ],
+    "sections": [
+     {
+      "name": "PS - Ruined Market : Silver Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7101009"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PS - Undercity : Brave Heart Fragment",
+    "map_locations": [
+     {
+      "map": "ps",
+      "x": 1384,
+      "y": 850
+     }
+    ],
+    "sections": [
+     {
+      "name": "PS - Undercity : Brave Heart Fragment",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105001"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PS - Undercity : EXP Statue",
+    "map_locations": [
+     {
+      "map": "ps",
+      "x": 1425,
+      "y": 864
+     }
+    ],
+    "sections": [
+     {
+      "name": "PS - Undercity : EXP Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108007"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PS - Bishop's Office",
+    "map_locations": [
+     {
+      "map": "ps",
+      "x": 3225,
+      "y": 811
+     }
+    ],
+    "sections": [
+     {
+      "name": "PS - Bishop's Office : Note 1",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7103028"
+      ]
+     },
+     {
+      "name": "PS - Bishop's Office : Note 2",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7103029"
+      ]
+     },
+     {
+      "name": "PS - Bishop's Office : Note 3",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7103030"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PS - Bridge of the Millers : EXP Statue",
+    "map_locations": [
+     {
+      "map": "ps",
+      "x": 2940,
+      "y": 867
+     }
+    ],
+    "sections": [
+     {
+      "name": "PS - Bridge of the Millers : EXP Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108008"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PS - Burned District : EXP Statue 1",
+    "map_locations": [
+     {
+      "map": "ps",
+      "x": 2225,
+      "y": 798
+     }
+    ],
+    "sections": [
+     {
+      "name": "PS - Burned District : EXP Statue 1",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108009"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PS - Burned District : EXP Statue 2",
+    "map_locations": [
+     {
+      "map": "ps",
+      "x": 2265,
+      "y": 773
+     }
+    ],
+    "sections": [
+     {
+      "name": "PS - Burned District : EXP Statue 2",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108010"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PS - Burned District : Ghost",
+    "map_locations": [
+     {
+      "map": "ps",
+      "x": 2499,
+      "y": 799
+     }
+    ],
+    "sections": [
+     {
+      "name": "PS - Burned District : Ghost",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7103005"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PS - Burned District : Silver Chest",
+    "map_locations": [
+     {
+      "map": "ps",
+      "x": 2200,
+      "y": 737
+     }
+    ],
+    "sections": [
+     {
+      "name": "PS - Burned District : Silver Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7101032"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PS - Central Sewer Drain : EXP Statue",
+    "map_locations": [
+     {
+      "map": "ps",
+      "x": 1627,
+      "y": 1016
+     }
+    ],
+    "sections": [
+     {
+      "name": "PS - Central Sewer Drain : EXP Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108003"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PS - Central Sewer Drain : Silver Chest",
+    "map_locations": [
+     {
+      "map": "ps",
+      "x": 1486,
+      "y": 904
+     }
+    ],
+    "sections": [
+     {
+      "name": "PS - Central Sewer Drain : Silver Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7101036"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PS - Court of Justice : Brave Heart Fragment",
+    "map_locations": [
+     {
+      "map": "ps",
+      "x": 2980,
+      "y": 724
+     }
+    ],
+    "sections": [
+     {
+      "name": "PS - Court of Justice : Brave Heart Fragment",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105002"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PS - Court of Miracles : EXP Statue 1",
+    "map_locations": [
+     {
+      "map": "ps",
+      "x": 2463,
+      "y": 851
+     }
+    ],
+    "sections": [
+     {
+      "name": "PS - Court of Miracles : EXP Statue 1",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108011"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PS - Court of Miracles : EXP Statue 2",
+    "map_locations": [
+     {
+      "map": "ps",
+      "x": 2604,
+      "y": 852
+     }
+    ],
+    "sections": [
+     {
+      "name": "PS - Court of Miracles : EXP Statue 2",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108012"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PS - Court of Miracles : EXP Statue 3",
+    "map_locations": [
+     {
+      "map": "ps",
+      "x": 2215,
+      "y": 862
+     }
+    ],
+    "sections": [
+     {
+      "name": "PS - Court of Miracles : EXP Statue 3",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108013"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PS - Guard Level : EXP Statue",
+    "map_locations": [
+     {
+      "map": "psi",
+      "x": 1890,
+      "y": 825
+     }
+    ],
+    "sections": [
+     {
+      "name": "PS - Guard Level : EXP Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108014"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PS - Guard Level : Silver Chest",
+    "map_locations": [
+     {
+      "map": "psi",
+      "x": 1341,
+      "y": 648
+     }
+    ],
+    "sections": [
+     {
+      "name": "PS - Guard Level : Silver Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7101026"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PS - Guard Storehouse : Wise Heart Fragment",
+    "map_locations": [
+     {
+      "map": "ps",
+      "x": 1655,
+      "y": 765
+     }
+    ],
+    "sections": [
+     {
+      "name": "PS - Guard Storehouse : Wise Heart Fragment",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105025"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PS - Hospital",
+    "map_locations": [
+     {
+      "map": "ps",
+      "x": 845,
+      "y": 842
+     }
+    ],
+    "sections": [
+     {
+      "name": "PS - Hospital : Ghost",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7103032"
+      ]
+     },
+     {
+      "name": "PS - Hospital : Mammon Altar",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7107019"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PS - Justice District Sewers : Gold Chest",
+    "map_locations": [
+     {
+      "map": "ps",
+      "x": 3170,
+      "y": 860
+     }
+    ],
+    "sections": [
+     {
+      "name": "PS - Justice District Sewers : Gold Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7102006"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PS - Morgue",
+    "map_locations": [
+     {
+      "map": "ps",
+      "x": 1006,
+      "y": 773
+     }
+    ],
+    "sections": [
+     {
+      "name": "PS - Morgue : EXP Statue 1",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108015"
+      ]
+     },
+     {
+      "name": "PS - Morgue : EXP Statue 2",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108016"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PS - Palace of Justice",
+    "map_locations": [
+     {
+      "map": "ps",
+      "x": 3118,
+      "y": 706
+     }
+    ],
+    "sections": [
+     {
+      "name": "PS - Palace of Justice : Saint Louis",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7102008"
+      ]
+     },
+     {
+      "name": "PS - Palace of Justice : Saint Louis Absorbed",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7104015"
+      ]
+     },
+     {
+      "name": "PS - Palace of Justice : Stele",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7103036"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PS - Prison Tower : ATK Book",
+    "map_locations": [
+     {
+      "map": "ps",
+      "x": 1757,
+      "y": 753
+     }
+    ],
+    "sections": [
+     {
+      "name": "PS - Prison Tower : ATK Book",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105050"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PS - Prison Tower : Brave Heart Fragment",
+    "map_locations": [
+     {
+      "map": "ps",
+      "x": 2078,
+      "y": 762
+     }
+    ],
+    "sections": [
+     {
+      "name": "PS - Prison Tower : Brave Heart Fragment",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105003"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PS - Prison Tower : EXP Statue 1",
+    "map_locations": [
+     {
+      "map": "ps",
+      "x": 1832,
+      "y": 881
+     }
+    ],
+    "sections": [
+     {
+      "name": "PS - Prison Tower : EXP Statue 1",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108017"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PS - Prison Tower : EXP Statue 2",
+    "map_locations": [
+     {
+      "map": "ps",
+      "x": 2072,
+      "y": 881
+     }
+    ],
+    "sections": [
+     {
+      "name": "PS - Prison Tower : EXP Statue 2",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108018"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PS - Prison Tower : EXP Statue 3",
+    "map_locations": [
+     {
+      "map": "ps",
+      "x": 1972,
+      "y": 772
+     }
+    ],
+    "sections": [
+     {
+      "name": "PS - Prison Tower : EXP Statue 3",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108019"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PS - Prison Tower : EXP Statue 4",
+    "map_locations": [
+     {
+      "map": "ps",
+      "x": 1945,
+      "y": 865
+     }
+    ],
+    "sections": [
+     {
+      "name": "PS - Prison Tower : EXP Statue 4",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108020"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PS - Prison Tower : EXP Statue 5",
+    "map_locations": [
+     {
+      "map": "ps",
+      "x": 2136,
+      "y": 634
+     }
+    ],
+    "sections": [
+     {
+      "name": "PS - Prison Tower : EXP Statue 5",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108021"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PS - Roof of the Tower",
+    "map_locations": [
+     {
+      "map": "psi",
+      "x": 443,
+      "y": 219
+     }
+    ],
+    "sections": [
+     {
+      "name": "PS - Roof of the Tower : Jeanne d'Arc Absorbed - Key",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7107002"
+      ]
+     },
+     {
+      "name": "PS - Roof of the Tower : Jeanne d'Arc Absorbed - Skill",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7107007"
+      ]
+     },
+     {
+      "name": "PS - Roof of the Tower : Jeanne d'Arc Absorbed - Tarot",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7104004"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PS - Roof of the Tower : Jeanne d'Arc Defeated",
+    "map_locations": [
+     {
+      "map": "psi",
+      "x": 521,
+      "y": 468
+     }
+    ],
+    "sections": [
+     {
+      "name": "PS - Roof of the Tower : Jeanne d'Arc Defeated",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7102009"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PS - Seer's Hovel",
+    "map_locations": [
+     {
+      "map": "ps",
+      "x": 2406,
+      "y": 775
+     }
+    ],
+    "sections": [
+     {
+      "name": "PS - Seer's Hovel : EXP Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108022"
+      ]
+     },
+     {
+      "name": "PS - Seer's Hovel : Silver Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7101006"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PS - Sewer Reservoir : ATK Book",
+    "map_locations": [
+     {
+      "map": "ps",
+      "x": 1956,
+      "y": 1053
+     }
+    ],
+    "sections": [
+     {
+      "name": "PS - Sewer Reservoir : ATK Book",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105049"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PS - Sewer Reservoir : EXP Statue 1",
+    "map_locations": [
+     {
+      "map": "ps",
+      "x": 1770,
+      "y": 911
+     }
+    ],
+    "sections": [
+     {
+      "name": "PS - Sewer Reservoir : EXP Statue 1",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108023"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PS - Sewer Reservoir : EXP Statue 2",
+    "map_locations": [
+     {
+      "map": "ps",
+      "x": 1858,
+      "y": 1008
+     }
+    ],
+    "sections": [
+     {
+      "name": "PS - Sewer Reservoir : EXP Statue 2",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108006"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PS - Sewer Reservoir : Gold Chest",
+    "map_locations": [
+     {
+      "map": "ps",
+      "x": 1945,
+      "y": 926
+     }
+    ],
+    "sections": [
+     {
+      "name": "PS - Sewer Reservoir : Gold Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7102021"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PS - Stairs to the Tower Roof : ATK Book",
+    "map_locations": [
+     {
+      "map": "psi",
+      "x": 596,
+      "y": 739
+     }
+    ],
+    "sections": [
+     {
+      "name": "PS - Stairs to the Tower Roof : ATK Book",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105051"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PS - Street of the Tomb Masons : EXP Statue 1",
+    "map_locations": [
+     {
+      "map": "ps",
+      "x": 988,
+      "y": 847
+     }
+    ],
+    "sections": [
+     {
+      "name": "PS - Street of the Tomb Masons : EXP Statue 1",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108024"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PS - Street of the Tomb Masons : EXP Statue 2",
+    "map_locations": [
+     {
+      "map": "ps",
+      "x": 907,
+      "y": 870
+     }
+    ],
+    "sections": [
+     {
+      "name": "PS - Street of the Tomb Masons : EXP Statue 2",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108025"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PS - Street of the Tomb Masons : EXP Statue 3",
+    "map_locations": [
+     {
+      "map": "ps",
+      "x": 869,
+      "y": 763
+     }
+    ],
+    "sections": [
+     {
+      "name": "PS - Street of the Tomb Masons : EXP Statue 3",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108026"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PS - Street of the Tomb Masons : EXP Statue 4",
+    "map_locations": [
+     {
+      "map": "ps",
+      "x": 872,
+      "y": 800
+     }
+    ],
+    "sections": [
+     {
+      "name": "PS - Street of the Tomb Masons : EXP Statue 4",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108027"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PS - Street of the Tomb Masons : Wise Heart Fragment",
+    "map_locations": [
+     {
+      "map": "ps",
+      "x": 1001,
+      "y": 794
+     }
+    ],
+    "sections": [
+     {
+      "name": "PS - Street of the Tomb Masons : Wise Heart Fragment",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105026"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PS - Torture Level : Wise Heart Fragment",
+    "map_locations": [
+     {
+      "map": "psi",
+      "x": 1651,
+      "y": 296
+     }
+    ],
+    "sections": [
+     {
+      "name": "PS - Torture Level : Wise Heart Fragment",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105027"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PS - Upper Tower : DEF Book",
+    "map_locations": [
+     {
+      "map": "ps",
+      "x": 1908,
+      "y": 297
+     }
+    ],
+    "sections": [
+     {
+      "name": "PS - Upper Tower : DEF Book",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105065"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PS - Upper Tower : EXP Statue",
+    "map_locations": [
+     {
+      "map": "ps",
+      "x": 2033,
+      "y": 375
+     }
+    ],
+    "sections": [
+     {
+      "name": "PS - Upper Tower : EXP Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108028"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PS - Upper Tower : Ghost",
+    "map_locations": [
+     {
+      "map": "ps",
+      "x": 1892,
+      "y": 395
+     }
+    ],
+    "sections": [
+     {
+      "name": "PS - Upper Tower : Ghost",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7103006"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]

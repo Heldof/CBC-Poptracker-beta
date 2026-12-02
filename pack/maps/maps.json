@@ -1,0 +1,74 @@
+[
+  {
+    "name": "ps",
+    "location_size": 30,
+    "location_border_thickness": 2,
+    "img": "images/maps/ps.png"
+  },
+  {
+    "name": "psi",
+    "location_size": 30,
+    "location_border_thickness": 2,
+    "img": "images/maps/psi.png"
+  },
+  {
+    "name": "hic",
+    "location_size": 30,
+    "location_border_thickness": 2,
+    "img": "images/maps/hic.png"
+  },
+  {
+    "name": "cop",
+    "location_size": 30,
+    "location_border_thickness": 2,
+    "img": "images/maps/cop.png"
+  },
+  {
+    "name": "mh",
+    "location_size": 30,
+    "location_border_thickness": 2,
+    "img": "images/maps/mh.png"
+  },
+  {
+    "name": "mhi",
+    "location_size": 30,
+    "location_border_thickness": 2,
+    "img": "images/maps/mhi.png"
+  },
+  {
+    "name": "l",
+    "location_size": 30,
+    "location_border_thickness": 2,
+    "img": "images/maps/l.png"
+  },
+  {
+    "name": "nd",
+    "location_size": 30,
+    "location_border_thickness": 2,
+    "img": "images/maps/nd.png"
+  },
+  {
+    "name": "ct",
+    "location_size": 30,
+    "location_border_thickness": 2,
+    "img": "images/maps/ct.png"
+  },
+  {
+    "name": "hom",
+    "location_size": 30,
+    "location_border_thickness": 2,
+    "img": "images/maps/hom.png"
+  },
+  {
+    "name": "mq",
+    "location_size": 30,
+    "location_border_thickness": 2,
+    "img": "images/maps/mq.png"
+  },
+  {
+    "name": "wom",
+    "location_size": 22,
+    "location_border_thickness": 2,
+    "img": "images/maps/wom.png"
+  }
+]

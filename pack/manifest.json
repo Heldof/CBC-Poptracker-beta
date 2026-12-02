@@ -1,0 +1,16 @@
+{
+  "name": "Castlevania: Belmont's Curse",
+  "game_name": "Castlevania: Belmont's Curse",
+  "package_version": "0.1.0",
+  "package_uid": "cbc_archipelago_tracker",
+  "author": "Heldof",
+  "variants": {
+    "map_tracker": {
+      "display_name": "Map Tracker",
+      "flags": [
+        "ap",
+        "uat"
+      ]
+    }
+  }
+}

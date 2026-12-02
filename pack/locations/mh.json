@@ -1,0 +1,926 @@
+[
+ {
+  "name": "Main Hall",
+  "children": [
+   {
+    "name": "MH - Abandoned Staircase : Silver Chest",
+    "map_locations": [
+     {
+      "map": "mh",
+      "x": 3120,
+      "y": 303
+     }
+    ],
+    "sections": [
+     {
+      "name": "MH - Abandoned Staircase : Silver Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7101004"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "MH - Abandoned Workshop : Silver Chest",
+    "map_locations": [
+     {
+      "map": "mh",
+      "x": 3572,
+      "y": 721
+     }
+    ],
+    "sections": [
+     {
+      "name": "MH - Abandoned Workshop : Silver Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7101014"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "MH - Abandoned Workshop : Spy Statue",
+    "map_locations": [
+     {
+      "map": "mh",
+      "x": 3570,
+      "y": 763
+     }
+    ],
+    "sections": [
+     {
+      "name": "MH - Abandoned Workshop : Spy Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7103011"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "MH - Alucard's Tower : Unique Reward",
+    "map_locations": [
+     {
+      "map": "mh",
+      "x": 3859,
+      "y": 140
+     }
+    ],
+    "sections": [
+     {
+      "name": "MH - Alucard's Tower : Unique Reward",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7102028"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "MH - Archives : Silver Chest",
+    "map_locations": [
+     {
+      "map": "mhi",
+      "x": 2173,
+      "y": 376
+     }
+    ],
+    "sections": [
+     {
+      "name": "MH - Archives : Silver Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7101005"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "MH - Armoury : Brave Heart Fragment",
+    "map_locations": [
+     {
+      "map": "mhi",
+      "x": 2267,
+      "y": 698
+     }
+    ],
+    "sections": [
+     {
+      "name": "MH - Armoury : Brave Heart Fragment",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105010"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "MH - Armoury : EXP Statue",
+    "map_locations": [
+     {
+      "map": "mhi",
+      "x": 1616,
+      "y": 467
+     }
+    ],
+    "sections": [
+     {
+      "name": "MH - Armoury : EXP Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108064"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "MH - Balcony : Brave Heart Fragment",
+    "map_locations": [
+     {
+      "map": "mh",
+      "x": 4052,
+      "y": 808
+     }
+    ],
+    "sections": [
+     {
+      "name": "MH - Balcony : Brave Heart Fragment",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105011"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "MH - Balcony : Wise Heart Fragment",
+    "map_locations": [
+     {
+      "map": "mh",
+      "x": 4009,
+      "y": 808
+     }
+    ],
+    "sections": [
+     {
+      "name": "MH - Balcony : Wise Heart Fragment",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105034"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "MH - Ballrooms : EXP Statue 1",
+    "map_locations": [
+     {
+      "map": "mh",
+      "x": 3803,
+      "y": 652
+     }
+    ],
+    "sections": [
+     {
+      "name": "MH - Ballrooms : EXP Statue 1",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108065"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "MH - Ballrooms : EXP Statue 2",
+    "map_locations": [
+     {
+      "map": "mh",
+      "x": 3891,
+      "y": 661
+     }
+    ],
+    "sections": [
+     {
+      "name": "MH - Ballrooms : EXP Statue 2",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108066"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "MH - Boudoirs : EXP Statue",
+    "map_locations": [
+     {
+      "map": "mh",
+      "x": 3154,
+      "y": 867
+     }
+    ],
+    "sections": [
+     {
+      "name": "MH - Boudoirs : EXP Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108067"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "MH - Brauner's Atelier",
+    "map_locations": [
+     {
+      "map": "mh",
+      "x": 3042,
+      "y": 609
+     }
+    ],
+    "sections": [
+     {
+      "name": "MH - Brauner's Atelier : Brauner Absorbed",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7104007"
+      ]
+     },
+     {
+      "name": "MH - Brauner's Atelier : Note 1",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7103016"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "MH - Brauner's Atelier : Note 2",
+    "map_locations": [
+     {
+      "map": "mh",
+      "x": 3170,
+      "y": 527
+     }
+    ],
+    "sections": [
+     {
+      "name": "MH - Brauner's Atelier : Note 2",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7103018"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "MH - Crematorium : Silver Chest",
+    "map_locations": [
+     {
+      "map": "mhi",
+      "x": 2484,
+      "y": 640
+     }
+    ],
+    "sections": [
+     {
+      "name": "MH - Crematorium : Silver Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7101016"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "MH - Dungeon : EXP Statue 1",
+    "map_locations": [
+     {
+      "map": "mhi",
+      "x": 2912,
+      "y": 404
+     }
+    ],
+    "sections": [
+     {
+      "name": "MH - Dungeon : EXP Statue 1",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108068"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "MH - Dungeon : EXP Statue 2",
+    "map_locations": [
+     {
+      "map": "mhi",
+      "x": 3020,
+      "y": 621
+     }
+    ],
+    "sections": [
+     {
+      "name": "MH - Dungeon : EXP Statue 2",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108069"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "MH - Dungeon : EXP Statue 3",
+    "map_locations": [
+     {
+      "map": "mhi",
+      "x": 2666,
+      "y": 198
+     }
+    ],
+    "sections": [
+     {
+      "name": "MH - Dungeon : EXP Statue 3",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108070"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "MH - Dungeon : EXP Statue 4",
+    "map_locations": [
+     {
+      "map": "mhi",
+      "x": 2990,
+      "y": 767
+     }
+    ],
+    "sections": [
+     {
+      "name": "MH - Dungeon : EXP Statue 4",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108071"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "MH - Dungeon : EXP Statue 5",
+    "map_locations": [
+     {
+      "map": "mhi",
+      "x": 3095,
+      "y": 95
+     }
+    ],
+    "sections": [
+     {
+      "name": "MH - Dungeon : EXP Statue 5",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108072"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "MH - Elevated Tower : Spy Statue",
+    "map_locations": [
+     {
+      "map": "mh",
+      "x": 3082,
+      "y": 157
+     }
+    ],
+    "sections": [
+     {
+      "name": "MH - Elevated Tower : Spy Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7103014"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "MH - Entrance Corridor : EXP Statue 1",
+    "map_locations": [
+     {
+      "map": "mh",
+      "x": 2332,
+      "y": 730
+     }
+    ],
+    "sections": [
+     {
+      "name": "MH - Entrance Corridor : EXP Statue 1",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108073"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "MH - Entrance Corridor : EXP Statue 2",
+    "map_locations": [
+     {
+      "map": "mh",
+      "x": 2887,
+      "y": 730
+     }
+    ],
+    "sections": [
+     {
+      "name": "MH - Entrance Corridor : EXP Statue 2",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108074"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "MH - Entrance Corridor : Wise Heart Fragment",
+    "map_locations": [
+     {
+      "map": "mh",
+      "x": 2938,
+      "y": 789
+     }
+    ],
+    "sections": [
+     {
+      "name": "MH - Entrance Corridor : Wise Heart Fragment",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105035"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "MH - Gallery of Eternal Night : Painting",
+    "map_locations": [
+     {
+      "map": "mh",
+      "x": 3100,
+      "y": 686
+     }
+    ],
+    "sections": [
+     {
+      "name": "MH - Gallery of Eternal Night : Painting",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7103015"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "MH - Grand Hall : EXP Statue 1",
+    "map_locations": [
+     {
+      "map": "mh",
+      "x": 3476,
+      "y": 645
+     }
+    ],
+    "sections": [
+     {
+      "name": "MH - Grand Hall : EXP Statue 1",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108075"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "MH - Grand Hall : EXP Statue 2",
+    "map_locations": [
+     {
+      "map": "mh",
+      "x": 3310,
+      "y": 826
+     }
+    ],
+    "sections": [
+     {
+      "name": "MH - Grand Hall : EXP Statue 2",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108076"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "MH - Grand Hall : EXP Statue 3",
+    "map_locations": [
+     {
+      "map": "mh",
+      "x": 3448,
+      "y": 559
+     }
+    ],
+    "sections": [
+     {
+      "name": "MH - Grand Hall : EXP Statue 3",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108077"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "MH - Grand Hall : EXP Statue 4",
+    "map_locations": [
+     {
+      "map": "mh",
+      "x": 3262,
+      "y": 516
+     }
+    ],
+    "sections": [
+     {
+      "name": "MH - Grand Hall : EXP Statue 4",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108078"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "MH - Grand Hall : EXP Statue 5",
+    "map_locations": [
+     {
+      "map": "mh",
+      "x": 3264,
+      "y": 393
+     }
+    ],
+    "sections": [
+     {
+      "name": "MH - Grand Hall : EXP Statue 5",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108079"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "MH - Inner Courtyard : Gold Chest",
+    "map_locations": [
+     {
+      "map": "mh",
+      "x": 1884,
+      "y": 700
+     }
+    ],
+    "sections": [
+     {
+      "name": "MH - Inner Courtyard : Gold Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7102003"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "MH - Mirror Rooms : Brave Heart Fragment",
+    "map_locations": [
+     {
+      "map": "mh",
+      "x": 3521,
+      "y": 945
+     }
+    ],
+    "sections": [
+     {
+      "name": "MH - Mirror Rooms : Brave Heart Fragment",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105012"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "MH - Mirror Rooms : DEF Book",
+    "map_locations": [
+     {
+      "map": "mh",
+      "x": 3596,
+      "y": 889
+     }
+    ],
+    "sections": [
+     {
+      "name": "MH - Mirror Rooms : DEF Book",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105068"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "MH - Old Gallery : ATK Book",
+    "map_locations": [
+     {
+      "map": "mh",
+      "x": 3657,
+      "y": 543
+     }
+    ],
+    "sections": [
+     {
+      "name": "MH - Old Gallery : ATK Book",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105054"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "MH - Old Gallery : Gold Chest",
+    "map_locations": [
+     {
+      "map": "mh",
+      "x": 3608,
+      "y": 516
+     }
+    ],
+    "sections": [
+     {
+      "name": "MH - Old Gallery : Gold Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7102022"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "MH - Old Gallery : Spy Statue",
+    "map_locations": [
+     {
+      "map": "mh",
+      "x": 3574,
+      "y": 578
+     }
+    ],
+    "sections": [
+     {
+      "name": "MH - Old Gallery : Spy Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7103013"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "MH - Servant's Quarters : Silver Chest",
+    "map_locations": [
+     {
+      "map": "mhi",
+      "x": 3149,
+      "y": 826
+     }
+    ],
+    "sections": [
+     {
+      "name": "MH - Servant's Quarters : Silver Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7101002"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "MH - Servants' Quarters : DEF Book",
+    "map_locations": [
+     {
+      "map": "mhi",
+      "x": 3838,
+      "y": 784
+     }
+    ],
+    "sections": [
+     {
+      "name": "MH - Servants' Quarters : DEF Book",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105069"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "MH - Torture Chambers : EXP Statue 1",
+    "map_locations": [
+     {
+      "map": "mhi",
+      "x": 3265,
+      "y": 1354
+     }
+    ],
+    "sections": [
+     {
+      "name": "MH - Torture Chambers : EXP Statue 1",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108080"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "MH - Torture Chambers : EXP Statue 2",
+    "map_locations": [
+     {
+      "map": "mhi",
+      "x": 3195,
+      "y": 1071
+     }
+    ],
+    "sections": [
+     {
+      "name": "MH - Torture Chambers : EXP Statue 2",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108081"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "MH - Torture Chambers : EXP Statue 3",
+    "map_locations": [
+     {
+      "map": "mhi",
+      "x": 3843,
+      "y": 1066
+     }
+    ],
+    "sections": [
+     {
+      "name": "MH - Torture Chambers : EXP Statue 3",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108082"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "MH - Watch Tower : Gold Chest",
+    "map_locations": [
+     {
+      "map": "mh",
+      "x": 2944,
+      "y": 398
+     }
+    ],
+    "sections": [
+     {
+      "name": "MH - Watch Tower : Gold Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7102014"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "MH - West Hall : EXP Statue",
+    "map_locations": [
+     {
+      "map": "mh",
+      "x": 2764,
+      "y": 479
+     }
+    ],
+    "sections": [
+     {
+      "name": "MH - West Hall : EXP Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108083"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "MH - West Hall : Silver Chest",
+    "map_locations": [
+     {
+      "map": "mh",
+      "x": 2676,
+      "y": 505
+     }
+    ],
+    "sections": [
+     {
+      "name": "MH - West Hall : Silver Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7101040"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "MH - Wine Cellar : ATK Book",
+    "map_locations": [
+     {
+      "map": "mhi",
+      "x": 1948,
+      "y": 857
+     }
+    ],
+    "sections": [
+     {
+      "name": "MH - Wine Cellar : ATK Book",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105055"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "MH - Wine Cellar : EXP Statue",
+    "map_locations": [
+     {
+      "map": "mhi",
+      "x": 2413,
+      "y": 930
+     }
+    ],
+    "sections": [
+     {
+      "name": "MH - Wine Cellar : EXP Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108084"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "MH - Wine Cellar : Silver Chest",
+    "map_locations": [
+     {
+      "map": "mhi",
+      "x": 2587,
+      "y": 787
+     }
+    ],
+    "sections": [
+     {
+      "name": "MH - Wine Cellar : Silver Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7101008"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "MH - Wine Cellar : Wise Heart Fragment",
+    "map_locations": [
+     {
+      "map": "mhi",
+      "x": 1828,
+      "y": 935
+     }
+    ],
+    "sections": [
+     {
+      "name": "MH - Wine Cellar : Wise Heart Fragment",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105036"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]

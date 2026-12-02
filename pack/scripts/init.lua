@@ -1,0 +1,21 @@
+-- Castlevania: Belmont's Curse PopTracker pack
+ScriptHost:LoadScript("scripts/logic/rules_data.lua")
+ScriptHost:LoadScript("scripts/logic/logic.lua")
+Tracker:AddItems("items/items.json")
+Tracker:AddMaps("maps/maps.json")
+Tracker:AddLocations("locations/ps.json")
+Tracker:AddLocations("locations/hic.json")
+Tracker:AddLocations("locations/cop.json")
+Tracker:AddLocations("locations/mh.json")
+Tracker:AddLocations("locations/l.json")
+Tracker:AddLocations("locations/nd.json")
+Tracker:AddLocations("locations/ct.json")
+Tracker:AddLocations("locations/hom.json")
+Tracker:AddLocations("locations/mq.json")
+Tracker:AddLocations("locations/wom.json")
+Tracker:AddLayouts("layouts/items.json")
+Tracker:AddLayouts("layouts/tracker.json")
+if PopVersion and PopVersion >= "0.18.0" then
+  ScriptHost:LoadScript("scripts/autotracking/archipelago.lua")
+  ScriptHost:LoadScript("scripts/autotracking/area_tabs.lua")
+end

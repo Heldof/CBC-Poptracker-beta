@@ -1,0 +1,59 @@
+[
+ {
+  "name": "Master's Quarters",
+  "children": [
+   {
+    "name": "MQ - Sanctuary of Solitude : Silver Chest",
+    "map_locations": [
+     {
+      "map": "mq",
+      "x": 1964,
+      "y": 336
+     }
+    ],
+    "sections": [
+     {
+      "name": "MQ - Sanctuary of Solitude : Silver Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7101015"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Endings",
+    "map_locations": [
+     {
+      "map": "mq",
+      "x": 255,
+      "y": 242
+     }
+    ],
+    "sections": [
+     {
+      "name": "Bad Ending",
+      "item_count": 1,
+      "access_rules": [
+       "$ending|1"
+      ]
+     },
+     {
+      "name": "Neutral Ending",
+      "item_count": 1,
+      "access_rules": [
+       "$ending|2"
+      ]
+     },
+     {
+      "name": "True Ending",
+      "item_count": 1,
+      "access_rules": [
+       "$ending|3"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]

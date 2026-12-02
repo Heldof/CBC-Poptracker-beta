@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Build:  dotnet build -c Release -p:GameDir="/path/to/Castlevania Belmont's Curse"
+       GameDir is the folder that contains the BepInEx folder. Nothing is downloaded: it compiles against the DLLs BepInEx
+       already generated in <GameDir>/BepInEx/core and <GameDir>/BepInEx/interop. -->
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <AssemblyName>CbcAreaBridge</AssemblyName>
+    <RootNamespace>CbcAreaBridge</RootNamespace>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <GameDir Condition="'$(GameDir)' == ''">..</GameDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(GameDir)/BepInEx/core/BepInEx.Core.dll" Private="false" Condition="Exists('$(GameDir)/BepInEx/core/BepInEx.Core.dll')" />
+    <Reference Include="$(GameDir)/BepInEx/core/BepInEx.Unity.IL2CPP.dll" Private="false" Condition="Exists('$(GameDir)/BepInEx/core/BepInEx.Unity.IL2CPP.dll')" />
+    <Reference Include="$(GameDir)/BepInEx/core/Il2CppInterop.Runtime.dll" Private="false" Condition="Exists('$(GameDir)/BepInEx/core/Il2CppInterop.Runtime.dll')" />
+    <Reference Include="$(GameDir)/BepInEx/core/Il2CppInterop.Common.dll" Private="false" Condition="Exists('$(GameDir)/BepInEx/core/Il2CppInterop.Common.dll')" />
+    <Reference Include="$(GameDir)/BepInEx/core/0Harmony.dll" Private="false" Condition="Exists('$(GameDir)/BepInEx/core/0Harmony.dll')" />
+    <Reference Include="$(GameDir)/BepInEx/interop/Il2Cppmscorlib.dll" Private="false" Condition="Exists('$(GameDir)/BepInEx/interop/Il2Cppmscorlib.dll')" />
+    <Reference Include="$(GameDir)/BepInEx/interop/UnityEngine.dll" Private="false" Condition="Exists('$(GameDir)/BepInEx/interop/UnityEngine.dll')" />
+    <Reference Include="$(GameDir)/BepInEx/interop/UnityEngine.CoreModule.dll" Private="false" Condition="Exists('$(GameDir)/BepInEx/interop/UnityEngine.CoreModule.dll')" />
+  </ItemGroup>
+</Project>

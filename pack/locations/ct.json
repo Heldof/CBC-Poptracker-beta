@@ -1,0 +1,681 @@
+[
+ {
+  "name": "Clock Tower",
+  "children": [
+   {
+    "name": "CT - Builder's Bureau : Note",
+    "map_locations": [
+     {
+      "map": "ct",
+      "x": 2885,
+      "y": 1392
+     }
+    ],
+    "sections": [
+     {
+      "name": "CT - Builder's Bureau : Note",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7103039"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CT - Builder's Bureau : Unique Reward",
+    "map_locations": [
+     {
+      "map": "ct",
+      "x": 2927,
+      "y": 1390
+     }
+    ],
+    "sections": [
+     {
+      "name": "CT - Builder's Bureau : Unique Reward",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7102023"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CT - Central Fuel Reservoir : Wise Heart Fragment",
+    "map_locations": [
+     {
+      "map": "ct",
+      "x": 3157,
+      "y": 857
+     }
+    ],
+    "sections": [
+     {
+      "name": "CT - Central Fuel Reservoir : Wise Heart Fragment",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105046"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CT - Counterweight Chamber : ATK Book",
+    "map_locations": [
+     {
+      "map": "ct",
+      "x": 2938,
+      "y": 509
+     }
+    ],
+    "sections": [
+     {
+      "name": "CT - Counterweight Chamber : ATK Book",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105062"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CT - Daedalus Crossing",
+    "map_locations": [
+     {
+      "map": "ct",
+      "x": 371,
+      "y": 1040
+     }
+    ],
+    "sections": [
+     {
+      "name": "CT - Daedalus Crossing : DEF Book",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105075"
+      ]
+     },
+     {
+      "name": "CT - Daedalus Crossing : EXP Statue 1",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108134"
+      ]
+     },
+     {
+      "name": "CT - Daedalus Crossing : EXP Statue 3",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108136"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CT - Daedalus Crossing : EXP Statue 2",
+    "map_locations": [
+     {
+      "map": "ct",
+      "x": 340,
+      "y": 839
+     }
+    ],
+    "sections": [
+     {
+      "name": "CT - Daedalus Crossing : EXP Statue 2",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108135"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CT - Daedalus Crossing : Note",
+    "map_locations": [
+     {
+      "map": "ct",
+      "x": 533,
+      "y": 1086
+     }
+    ],
+    "sections": [
+     {
+      "name": "CT - Daedalus Crossing : Note",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7103012"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CT - East Daedalus Crossing : Silver Chest",
+    "map_locations": [
+     {
+      "map": "ct",
+      "x": 495,
+      "y": 842
+     }
+    ],
+    "sections": [
+     {
+      "name": "CT - East Daedalus Crossing : Silver Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7101038"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CT - Eastern Access Shaft",
+    "map_locations": [
+     {
+      "map": "ct",
+      "x": 3201,
+      "y": 317
+     }
+    ],
+    "sections": [
+     {
+      "name": "CT - Eastern Access Shaft : EXP Statue 1",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108137"
+      ]
+     },
+     {
+      "name": "CT - Eastern Access Shaft : EXP Statue 3",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108139"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CT - Eastern Access Shaft : EXP Statue 2",
+    "map_locations": [
+     {
+      "map": "ct",
+      "x": 3061,
+      "y": 239
+     }
+    ],
+    "sections": [
+     {
+      "name": "CT - Eastern Access Shaft : EXP Statue 2",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108138"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CT - Eastern Access Shaft : EXP Statue 4",
+    "map_locations": [
+     {
+      "map": "ct",
+      "x": 3137,
+      "y": 479
+     }
+    ],
+    "sections": [
+     {
+      "name": "CT - Eastern Access Shaft : EXP Statue 4",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108140"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CT - Eastern Access Shaft : EXP Statue 5",
+    "map_locations": [
+     {
+      "map": "ct",
+      "x": 3113,
+      "y": 243
+     }
+    ],
+    "sections": [
+     {
+      "name": "CT - Eastern Access Shaft : EXP Statue 5",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108141"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CT - Eastern Access Shaft : Silver Chest",
+    "map_locations": [
+     {
+      "map": "ct",
+      "x": 3049,
+      "y": 105
+     }
+    ],
+    "sections": [
+     {
+      "name": "CT - Eastern Access Shaft : Silver Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7101033"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CT - Eastern Steps : Brave Heart Fragment",
+    "map_locations": [
+     {
+      "map": "ct",
+      "x": 996,
+      "y": 1087
+     }
+    ],
+    "sections": [
+     {
+      "name": "CT - Eastern Steps : Brave Heart Fragment",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105022"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CT - Mechanic's Ascent : EXP Statue",
+    "map_locations": [
+     {
+      "map": "ct",
+      "x": 2496,
+      "y": 349
+     }
+    ],
+    "sections": [
+     {
+      "name": "CT - Mechanic's Ascent : EXP Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108142"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CT - Mechanic's Ascent : Gold Chest",
+    "map_locations": [
+     {
+      "map": "ct",
+      "x": 2440,
+      "y": 345
+     }
+    ],
+    "sections": [
+     {
+      "name": "CT - Mechanic's Ascent : Gold Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7102018"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CT - Mechanic's Ascent : Spy Statue",
+    "map_locations": [
+     {
+      "map": "ct",
+      "x": 2367,
+      "y": 360
+     }
+    ],
+    "sections": [
+     {
+      "name": "CT - Mechanic's Ascent : Spy Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7103033"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CT - Path of the Builder : EXP Statue",
+    "map_locations": [
+     {
+      "map": "ct",
+      "x": 3205,
+      "y": 988
+     }
+    ],
+    "sections": [
+     {
+      "name": "CT - Path of the Builder : EXP Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108143"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CT - Path of the Builder : Silver Chest",
+    "map_locations": [
+     {
+      "map": "ct",
+      "x": 3049,
+      "y": 1072
+     }
+    ],
+    "sections": [
+     {
+      "name": "CT - Path of the Builder : Silver Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7101022"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CT - Serpent Pinion : Brave Heart Fragment",
+    "map_locations": [
+     {
+      "map": "ct",
+      "x": 926,
+      "y": 1118
+     }
+    ],
+    "sections": [
+     {
+      "name": "CT - Serpent Pinion : Brave Heart Fragment",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105023"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CT - Serpent Pinion : EXP Statue",
+    "map_locations": [
+     {
+      "map": "ct",
+      "x": 2843,
+      "y": 177
+     }
+    ],
+    "sections": [
+     {
+      "name": "CT - Serpent Pinion : EXP Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108144"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CT - The Way of the Fist : Gold Chest",
+    "map_locations": [
+     {
+      "map": "ct",
+      "x": 1264,
+      "y": 853
+     }
+    ],
+    "sections": [
+     {
+      "name": "CT - The Way of the Fist : Gold Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7102010"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CT - Throne of the Builder : Talos Absorbed - Skill",
+    "map_locations": [
+     {
+      "map": "ct",
+      "x": 3005,
+      "y": 1246
+     }
+    ],
+    "sections": [
+     {
+      "name": "CT - Throne of the Builder : Talos Absorbed - Skill",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7107009"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CT - Throne of the Builder : Talos Absorbed - Tarot",
+    "map_locations": [
+     {
+      "map": "ct",
+      "x": 2740,
+      "y": 1201
+     }
+    ],
+    "sections": [
+     {
+      "name": "CT - Throne of the Builder : Talos Absorbed - Tarot",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7104006"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CT - Upper Gallery : Wise Heart Fragment",
+    "map_locations": [
+     {
+      "map": "ct",
+      "x": 757,
+      "y": 836
+     }
+    ],
+    "sections": [
+     {
+      "name": "CT - Upper Gallery : Wise Heart Fragment",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105047"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CT - West Daedalus Crossing : Silver Chest",
+    "map_locations": [
+     {
+      "map": "ct",
+      "x": 63,
+      "y": 913
+     }
+    ],
+    "sections": [
+     {
+      "name": "CT - West Daedalus Crossing : Silver Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7101018"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CT - West Tower Base : Wise Heart Fragment",
+    "map_locations": [
+     {
+      "map": "ct",
+      "x": 2207,
+      "y": 974
+     }
+    ],
+    "sections": [
+     {
+      "name": "CT - West Tower Base : Wise Heart Fragment",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105048"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CT - Western Ascent : Silver Chest",
+    "map_locations": [
+     {
+      "map": "ct",
+      "x": 2331,
+      "y": 692
+     }
+    ],
+    "sections": [
+     {
+      "name": "CT - Western Ascent : Silver Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7101028"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CT - Clock Keeper's Atrium : EXP Statue",
+    "map_locations": [
+     {
+      "map": "ct",
+      "x": 478,
+      "y": 596
+     }
+    ],
+    "sections": [
+     {
+      "name": "CT - Clock Keeper's Atrium : EXP Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108145"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CT - Eastern Summit : DEF Book",
+    "map_locations": [
+     {
+      "map": "ct",
+      "x": 1228,
+      "y": 606
+     }
+    ],
+    "sections": [
+     {
+      "name": "CT - Eastern Summit : DEF Book",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105076"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CT - Eastern Summit : EXP Statue 1",
+    "map_locations": [
+     {
+      "map": "ct",
+      "x": 1015,
+      "y": 514
+     }
+    ],
+    "sections": [
+     {
+      "name": "CT - Eastern Summit : EXP Statue 1",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108146"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CT - Eastern Summit : EXP Statue 2",
+    "map_locations": [
+     {
+      "map": "ct",
+      "x": 1278,
+      "y": 560
+     }
+    ],
+    "sections": [
+     {
+      "name": "CT - Eastern Summit : EXP Statue 2",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108147"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CT - Heart of the Clock",
+    "map_locations": [
+     {
+      "map": "ct",
+      "x": 756,
+      "y": 204
+     }
+    ],
+    "sections": [
+     {
+      "name": "CT - Heart of the Clock : Isaac Absorbed",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7104012"
+      ]
+     },
+     {
+      "name": "CT - Heart of the Clock : Isaac Defeated",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7102020"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CT - The Gauntlet : Brave Heart Fragment",
+    "map_locations": [
+     {
+      "map": "ct",
+      "x": 810,
+      "y": 332
+     }
+    ],
+    "sections": [
+     {
+      "name": "CT - The Gauntlet : Brave Heart Fragment",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105024"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]

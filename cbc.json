@@ -1,0 +1,8449 @@
+{
+ "locations": {
+  "CoP - Throat of Hell : Silver Chest": {
+   "id": 7101011,
+   "region": "Catacombs of Paris",
+   "vanilla": "Ebony Claw",
+   "cat": "RELIC",
+   "prereq": "Arcane Whip AND Holy Light AND Smash"
+  },
+  "CoP - Antechamber of Sin : Silver Chest": {
+   "id": 7101013,
+   "region": "Catacombs of Paris",
+   "vanilla": "Forsaken Ring",
+   "cat": "RELIC",
+   "prereq": "Smash AND Aerial Rush AND Arcane Whip AND Double Jump AND Holy Light AND Smash"
+  },
+  "CoP - Path of the Abyss : Silver Chest": {
+   "id": 7101023,
+   "region": "Catacombs of Paris",
+   "vanilla": "Mourning Bead",
+   "cat": "RELIC",
+   "prereq": "Arcane Whip AND Holy Light"
+  },
+  "CoP - Jaws of Limbo : Silver Chest": {
+   "id": 7101024,
+   "region": "Catacombs of Paris",
+   "vanilla": "Necro Charm",
+   "cat": "RELIC",
+   "prereq": "Arcane Whip AND Holy Light"
+  },
+  "CoP - Catacomb Entrance : Silver Chest": {
+   "id": 7101035,
+   "region": "Catacombs of Paris",
+   "vanilla": "Specter's Whisper",
+   "cat": "RELIC",
+   "prereq": "Nothing extra"
+  },
+  "CoP - Hall of the Fallen Angels : Gold Chest": {
+   "id": 7102001,
+   "region": "Catacombs of Paris",
+   "vanilla": "Whip",
+   "cat": "WEAPON",
+   "prereq": "Arcane Whip AND Holy Light"
+  },
+  "CoP - Crossroads of the Dead : Gold Chest": {
+   "id": 7102013,
+   "region": "Catacombs of Paris",
+   "vanilla": "Pair of Longswords",
+   "cat": "WEAPON",
+   "prereq": "Arcane Whip AND Holy Light"
+  },
+  "CoP - Collapsed Path of Orpheus : Gold Chest": {
+   "id": 7102019,
+   "region": "Catacombs of Paris",
+   "vanilla": "Gungnir",
+   "cat": "WEAPON",
+   "prereq": "Arcane Whip AND Holy Light AND Smash"
+  },
+  "CoP - Charnel Galleries : Ghost": {
+   "id": 7103022,
+   "region": "Catacombs of Paris",
+   "vanilla": "The Shadow First Clue",
+   "cat": "CLUE",
+   "prereq": "Nothing extra"
+  },
+  "CoP - Circle of Greed : Note": {
+   "id": 7103031,
+   "region": "Catacombs of Paris",
+   "vanilla": "The Miser Fourth Clue",
+   "cat": "CLUE",
+   "prereq": "Nothing extra"
+  },
+  "CoP - Blood Pits : Brave Heart Fragment": {
+   "id": 7105007,
+   "region": "Catacombs of Paris",
+   "vanilla": "Brave Heart Fragment",
+   "cat": "AUGMENTATION",
+   "prereq": "Arcane Whip AND Holy Light"
+  },
+  "CoP - Catacomb Entrance : Brave Heart Fragment": {
+   "id": 7105008,
+   "region": "Catacombs of Paris",
+   "vanilla": "Brave Heart Fragment",
+   "cat": "AUGMENTATION",
+   "prereq": "Arcane Whip AND Holy Light"
+  },
+  "CoP - Circle of Greed : Brave Heart Fragment": {
+   "id": 7105009,
+   "region": "Catacombs of Paris",
+   "vanilla": "Brave Heart Fragment",
+   "cat": "AUGMENTATION",
+   "prereq": "Aerial Rush AND Arcane Whip"
+  },
+  "CoP - Chamber of Whispers : Wise Heart Fragment": {
+   "id": 7105031,
+   "region": "Catacombs of Paris",
+   "vanilla": "Wise Heart Fragment",
+   "cat": "AUGMENTATION",
+   "prereq": "Arcane Whip AND Holy Light"
+  },
+  "CoP - Hall of the Fallen Angels : Wise Heart Fragment": {
+   "id": 7105032,
+   "region": "Catacombs of Paris",
+   "vanilla": "Wise Heart Fragment",
+   "cat": "AUGMENTATION",
+   "prereq": "Aerial Rush AND Arcane Whip AND Double Jump AND Holy Light AND Smash"
+  },
+  "CoP - Throat of Hell : Wise Heart Fragment": {
+   "id": 7105033,
+   "region": "Catacombs of Paris",
+   "vanilla": "Wise Heart Fragment",
+   "cat": "AUGMENTATION",
+   "prereq": "Arcane Whip AND Holy Light AND Smash"
+  },
+  "CoP - Altar of Bones : Death Defeated": {
+   "id": 7107015,
+   "region": "Catacombs of Paris",
+   "vanilla": "The Shadow Confronted",
+   "cat": "KIS",
+   "prereq": "Nothing extra"
+  },
+  "CoP - Circle of Greed : Mammon Altar": {
+   "id": 7107017,
+   "region": "Catacombs of Paris",
+   "vanilla": "Oozing Eye",
+   "cat": "KIS",
+   "prereq": "Aerial Rush AND Arcane Whip"
+  },
+  "CoP - Antechamber of Sin : EXP Statue 1": {
+   "id": 7108045,
+   "region": "Catacombs of Paris",
+   "vanilla": "Experience Statue 200",
+   "cat": "EXPS",
+   "prereq": "Smash AND Aerial Rush AND Arcane Whip"
+  },
+  "CoP - Antechamber of Sin : EXP Statue 2": {
+   "id": 7108046,
+   "region": "Catacombs of Paris",
+   "vanilla": "Experience Statue 200",
+   "cat": "EXPS",
+   "prereq": "Smash AND Aerial Rush AND Arcane Whip"
+  },
+  "CoP - Blood Pits : EXP Statue 1": {
+   "id": 7108047,
+   "region": "Catacombs of Paris",
+   "vanilla": "Experience Statue 200",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip AND Holy Light"
+  },
+  "CoP - Blood Pits : EXP Statue 2": {
+   "id": 7108048,
+   "region": "Catacombs of Paris",
+   "vanilla": "Experience Statue 200",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip AND Holy Light"
+  },
+  "CoP - Catacomb Entrance : EXP Statue 2": {
+   "id": 7108049,
+   "region": "Catacombs of Paris",
+   "vanilla": "Experience Statue 200",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip AND Holy Light"
+  },
+  "CoP - Catacomb Entrance : EXP Statue 3": {
+   "id": 7108050,
+   "region": "Catacombs of Paris",
+   "vanilla": "Experience Statue 200",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip AND Holy Light"
+  },
+  "CoP - Chamber of Whispers : EXP Statue": {
+   "id": 7108051,
+   "region": "Catacombs of Paris",
+   "vanilla": "Experience Statue 200",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip AND Holy Light"
+  },
+  "CoP - Charnel Galleries : EXP Statue": {
+   "id": 7108052,
+   "region": "Catacombs of Paris",
+   "vanilla": "Experience Statue 200",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip AND Holy Light"
+  },
+  "CoP - Collapsed Path of Orpheus : EXP Statue 1": {
+   "id": 7108053,
+   "region": "Catacombs of Paris",
+   "vanilla": "Experience Statue 200",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip AND Holy Light"
+  },
+  "CoP - Collapsed Path of Orpheus : EXP Statue 2": {
+   "id": 7108054,
+   "region": "Catacombs of Paris",
+   "vanilla": "Experience Statue 200",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip AND Holy Light AND Smash"
+  },
+  "CoP - Collapsed Path of Orpheus : EXP Statue 3": {
+   "id": 7108055,
+   "region": "Catacombs of Paris",
+   "vanilla": "Experience Statue 200",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip AND Holy Light AND Smash"
+  },
+  "CoP - Collapsed Path of Orpheus : EXP Statue 4": {
+   "id": 7108056,
+   "region": "Catacombs of Paris",
+   "vanilla": "Experience Statue 200",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip AND Holy Light"
+  },
+  "CoP - Gallery of Teeth : EXP Statue 1": {
+   "id": 7108057,
+   "region": "Catacombs of Paris",
+   "vanilla": "Experience Statue 200",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip AND Holy Light"
+  },
+  "CoP - Gallery of Teeth : EXP Statue 2": {
+   "id": 7108058,
+   "region": "Catacombs of Paris",
+   "vanilla": "Experience Statue 200",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip AND Holy Light"
+  },
+  "CoP - Jaws of Limbo : EXP Statue": {
+   "id": 7108059,
+   "region": "Catacombs of Paris",
+   "vanilla": "Experience Statue 200",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip AND Holy Light"
+  },
+  "CoP - Path of the Abyss : EXP Statue": {
+   "id": 7108060,
+   "region": "Catacombs of Paris",
+   "vanilla": "Experience Statue 200",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip AND Holy Light"
+  },
+  "CoP - Realm of Old Night : EXP Statue 1": {
+   "id": 7108061,
+   "region": "Catacombs of Paris",
+   "vanilla": "Experience Statue 200",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip AND Holy Light"
+  },
+  "CoP - Realm of Old Night : EXP Statue 2": {
+   "id": 7108062,
+   "region": "Catacombs of Paris",
+   "vanilla": "Experience Statue 200",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip AND Holy Light"
+  },
+  "CoP - Realm of Old Night : EXP Statue 3": {
+   "id": 7108063,
+   "region": "Catacombs of Paris",
+   "vanilla": "Experience Statue 200",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "CoP - Catacomb Entrance : EXP Statue 1": {
+   "id": 7108044,
+   "region": "Catacombs of Paris (Entrance)",
+   "vanilla": "Experience Statue 200",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "CT - West Daedalus Crossing : Silver Chest": {
+   "id": 7101018,
+   "region": "Clock Tower",
+   "vanilla": "Hollow Bone",
+   "cat": "RELIC",
+   "prereq": "Tarot : The Zealot"
+  },
+  "CT - Path of the Builder : Silver Chest": {
+   "id": 7101022,
+   "region": "Clock Tower",
+   "vanilla": "Moonlit Shard",
+   "cat": "RELIC",
+   "prereq": "Double Jump"
+  },
+  "CT - Western Ascent : Silver Chest": {
+   "id": 7101028,
+   "region": "Clock Tower",
+   "vanilla": "Phantom Ring",
+   "cat": "RELIC",
+   "prereq": "Smash"
+  },
+  "CT - Eastern Access Shaft : Silver Chest": {
+   "id": 7101033,
+   "region": "Clock Tower",
+   "vanilla": "Sinister Rune",
+   "cat": "RELIC",
+   "prereq": "Nothing extra"
+  },
+  "CT - East Daedalus Crossing : Silver Chest": {
+   "id": 7101038,
+   "region": "Clock Tower",
+   "vanilla": "Vile Trinket",
+   "cat": "RELIC",
+   "prereq": "Smash"
+  },
+  "CT - The Way of the Fist : Gold Chest": {
+   "id": 7102010,
+   "region": "Clock Tower",
+   "vanilla": "Claymore",
+   "cat": "WEAPON",
+   "prereq": "Arcane Whip AND Holy Light"
+  },
+  "CT - Mechanic's Ascent : Gold Chest": {
+   "id": 7102018,
+   "region": "Clock Tower",
+   "vanilla": "Halberd",
+   "cat": "WEAPON",
+   "prereq": "Nothing extra"
+  },
+  "CT - Builder's Bureau : Unique Reward": {
+   "id": 7102023,
+   "region": "Clock Tower",
+   "vanilla": "Fists of Talos",
+   "cat": "WEAPON",
+   "prereq": "Nothing extra"
+  },
+  "CT - Daedalus Crossing : Note": {
+   "id": 7103012,
+   "region": "Clock Tower",
+   "vanilla": "The Builder Second Clue",
+   "cat": "CLUE",
+   "prereq": "Nothing extra"
+  },
+  "CT - Mechanic's Ascent : Spy Statue": {
+   "id": 7103033,
+   "region": "Clock Tower",
+   "vanilla": "The Zealot Clue",
+   "cat": "CLUE",
+   "prereq": "Nothing extra"
+  },
+  "CT - Builder's Bureau : Note": {
+   "id": 7103039,
+   "region": "Clock Tower",
+   "vanilla": "The Sage Third Clue",
+   "cat": "CLUE",
+   "prereq": "Nothing extra"
+  },
+  "CT - Throne of the Builder : Talos Absorbed - Tarot": {
+   "id": 7104006,
+   "region": "Clock Tower",
+   "vanilla": "Tarot : The Builder",
+   "cat": "TAROT",
+   "prereq": "Nothing extra"
+  },
+  "CT - Eastern Steps : Brave Heart Fragment": {
+   "id": 7105022,
+   "region": "Clock Tower",
+   "vanilla": "Brave Heart Fragment",
+   "cat": "AUGMENTATION",
+   "prereq": "Arcane Whip AND Holy Light"
+  },
+  "CT - Serpent Pinion : Brave Heart Fragment": {
+   "id": 7105023,
+   "region": "Clock Tower",
+   "vanilla": "Brave Heart Fragment",
+   "cat": "AUGMENTATION",
+   "prereq": "Nothing extra"
+  },
+  "CT - Central Fuel Reservoir : Wise Heart Fragment": {
+   "id": 7105046,
+   "region": "Clock Tower",
+   "vanilla": "Wise Heart Fragment",
+   "cat": "AUGMENTATION",
+   "prereq": "Aerial Rush AND Double Jump"
+  },
+  "CT - Upper Gallery : Wise Heart Fragment": {
+   "id": 7105047,
+   "region": "Clock Tower",
+   "vanilla": "Wise Heart Fragment",
+   "cat": "AUGMENTATION",
+   "prereq": "Nothing extra"
+  },
+  "CT - West Tower Base : Wise Heart Fragment": {
+   "id": 7105048,
+   "region": "Clock Tower",
+   "vanilla": "Wise Heart Fragment",
+   "cat": "AUGMENTATION",
+   "prereq": "Nothing extra"
+  },
+  "CT - Counterweight Chamber : ATK Book": {
+   "id": 7105062,
+   "region": "Clock Tower",
+   "vanilla": "ATK Book",
+   "cat": "AUGMENTATION",
+   "prereq": "Nothing extra"
+  },
+  "CT - Daedalus Crossing : DEF Book": {
+   "id": 7105075,
+   "region": "Clock Tower",
+   "vanilla": "DEF Book",
+   "cat": "AUGMENTATION",
+   "prereq": "Nothing extra"
+  },
+  "CT - Throne of the Builder : Talos Absorbed - Skill": {
+   "id": 7107009,
+   "region": "Clock Tower",
+   "vanilla": "Smash",
+   "cat": "KIS",
+   "prereq": "Nothing extra"
+  },
+  "CT - Daedalus Crossing : EXP Statue 1": {
+   "id": 7108134,
+   "region": "Clock Tower",
+   "vanilla": "Experience Statue 350",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "CT - Daedalus Crossing : EXP Statue 2": {
+   "id": 7108135,
+   "region": "Clock Tower",
+   "vanilla": "Experience Statue 350",
+   "cat": "EXPS",
+   "prereq": "Double Jump"
+  },
+  "CT - Daedalus Crossing : EXP Statue 3": {
+   "id": 7108136,
+   "region": "Clock Tower",
+   "vanilla": "Experience Statue 350",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "CT - Eastern Access Shaft : EXP Statue 1": {
+   "id": 7108137,
+   "region": "Clock Tower",
+   "vanilla": "Experience Statue 350",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "CT - Eastern Access Shaft : EXP Statue 2": {
+   "id": 7108138,
+   "region": "Clock Tower",
+   "vanilla": "Experience Statue 350",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "CT - Eastern Access Shaft : EXP Statue 3": {
+   "id": 7108139,
+   "region": "Clock Tower",
+   "vanilla": "Experience Statue 350",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "CT - Eastern Access Shaft : EXP Statue 4": {
+   "id": 7108140,
+   "region": "Clock Tower",
+   "vanilla": "Experience Statue 350",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "CT - Eastern Access Shaft : EXP Statue 5": {
+   "id": 7108141,
+   "region": "Clock Tower",
+   "vanilla": "Experience Statue 350",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "CT - Mechanic's Ascent : EXP Statue": {
+   "id": 7108142,
+   "region": "Clock Tower",
+   "vanilla": "Experience Statue 350",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "CT - Path of the Builder : EXP Statue": {
+   "id": 7108143,
+   "region": "Clock Tower",
+   "vanilla": "Experience Statue 350",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "CT - Serpent Pinion : EXP Statue": {
+   "id": 7108144,
+   "region": "Clock Tower",
+   "vanilla": "Experience Statue 350",
+   "cat": "EXPS",
+   "prereq": "Aerial Rush"
+  },
+  "CT - Heart of the Clock : Isaac Defeated": {
+   "id": 7102020,
+   "region": "Clock Tower (Upper)",
+   "vanilla": "Chauve-Souris",
+   "cat": "WEAPON",
+   "prereq": "Nothing extra"
+  },
+  "CT - Heart of the Clock : Isaac Absorbed": {
+   "id": 7104012,
+   "region": "Clock Tower (Upper)",
+   "vanilla": "Tarot : The Zealot",
+   "cat": "TAROT",
+   "prereq": "Nothing extra"
+  },
+  "CT - The Gauntlet : Brave Heart Fragment": {
+   "id": 7105024,
+   "region": "Clock Tower (Upper)",
+   "vanilla": "Brave Heart Fragment",
+   "cat": "AUGMENTATION",
+   "prereq": "Nothing extra"
+  },
+  "CT - Eastern Summit : DEF Book": {
+   "id": 7105076,
+   "region": "Clock Tower (Upper)",
+   "vanilla": "DEF Book",
+   "cat": "AUGMENTATION",
+   "prereq": "Nothing extra"
+  },
+  "CT - Clock Keeper's Atrium : EXP Statue": {
+   "id": 7108145,
+   "region": "Clock Tower (Upper)",
+   "vanilla": "Experience Statue 350",
+   "cat": "EXPS",
+   "prereq": "Smash"
+  },
+  "CT - Eastern Summit : EXP Statue 1": {
+   "id": 7108146,
+   "region": "Clock Tower (Upper)",
+   "vanilla": "Experience Statue 350",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "CT - Eastern Summit : EXP Statue 2": {
+   "id": 7108147,
+   "region": "Clock Tower (Upper)",
+   "vanilla": "Experience Statue 350",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "Ferryman's Wharf : Ferryman's Gift Absorbed": {
+   "id": 7104011,
+   "region": "Ferryman's Wharf",
+   "vanilla": "Tarot : The Whisperer",
+   "cat": "TAROT",
+   "prereq": "Ferryman's Obol"
+  },
+  "HoM - Dead-end Tower : Silver Chest": {
+   "id": 7101007,
+   "region": "Hall of Mirrors",
+   "vanilla": "Crystallized Blood",
+   "cat": "RELIC",
+   "prereq": "Nothing extra"
+  },
+  "HoM - Delived Level : Silver Chest": {
+   "id": 7101010,
+   "region": "Hall of Mirrors",
+   "vanilla": "Dusk Amulet",
+   "cat": "RELIC",
+   "prereq": "Smash"
+  },
+  "HoM - Steps of Misdirection : Silver Chest": {
+   "id": 7101017,
+   "region": "Hall of Mirrors",
+   "vanilla": "Haunting Relic",
+   "cat": "RELIC",
+   "prereq": "Nothing extra"
+  },
+  "HoM - Servant's Refectory : Silver Chest": {
+   "id": 7101031,
+   "region": "Hall of Mirrors",
+   "vanilla": "Sand Charm",
+   "cat": "RELIC",
+   "prereq": "Nothing extra"
+  },
+  "HoM - Level Deviled : Unique Reward": {
+   "id": 7102024,
+   "region": "Hall of Mirrors",
+   "vanilla": "Bernhard's Wrath",
+   "cat": "WEAPON",
+   "prereq": "Nothing extra"
+  },
+  "HoM - Glass Gallery : Spy Statue": {
+   "id": 7103034,
+   "region": "Hall of Mirrors",
+   "vanilla": "The Temptress Clue",
+   "cat": "CLUE",
+   "prereq": "Nothing extra"
+  },
+  "HoM - Heart of the Maze : Note": {
+   "id": 7103037,
+   "region": "Hall of Mirrors",
+   "vanilla": "The Sage First Clue",
+   "cat": "CLUE",
+   "prereq": "Nothing extra"
+  },
+  "HoM - Looping Hallways : Spy Statue": {
+   "id": 7103038,
+   "region": "Hall of Mirrors",
+   "vanilla": "The Sage Second Clue",
+   "cat": "CLUE",
+   "prereq": "Nothing extra"
+  },
+  "HoM - Steps of Misdirection : Spy Statue": {
+   "id": 7103040,
+   "region": "Hall of Mirrors",
+   "vanilla": "The Sage Fourth Clue",
+   "cat": "CLUE",
+   "prereq": "Nothing extra"
+  },
+  "HoM - Belmont Manor : Succubus Absorbed": {
+   "id": 7104013,
+   "region": "Hall of Mirrors",
+   "vanilla": "Tarot : The Temptress",
+   "cat": "TAROT",
+   "prereq": "Nothing extra"
+  },
+  "HoM - Looping Hallways : Brave Heart Fragment": {
+   "id": 7105019,
+   "region": "Hall of Mirrors",
+   "vanilla": "Brave Heart Fragment",
+   "cat": "AUGMENTATION",
+   "prereq": "Nothing extra"
+  },
+  "HoM - Nightmare Atrium : Brave Heart Fragment": {
+   "id": 7105020,
+   "region": "Hall of Mirrors",
+   "vanilla": "Brave Heart Fragment",
+   "cat": "AUGMENTATION",
+   "prereq": "Smash"
+  },
+  "HoM - Steps of Misdirection : Brave Heart Fragment": {
+   "id": 7105021,
+   "region": "Hall of Mirrors",
+   "vanilla": "Brave Heart Fragment",
+   "cat": "AUGMENTATION",
+   "prereq": "Nothing extra"
+  },
+  "HoM - Ballroom of Terror : Wise Heart Fragment": {
+   "id": 7105043,
+   "region": "Hall of Mirrors",
+   "vanilla": "Wise Heart Fragment",
+   "cat": "AUGMENTATION",
+   "prereq": "Nothing extra"
+  },
+  "HoM - Boudoir of Bewilderment : Wise Heart Fragment": {
+   "id": 7105044,
+   "region": "Hall of Mirrors",
+   "vanilla": "Wise Heart Fragment",
+   "cat": "AUGMENTATION",
+   "prereq": "Nothing extra"
+  },
+  "HoM - Chamber of  Secrecy : Wise Heart Fragment": {
+   "id": 7105045,
+   "region": "Hall of Mirrors",
+   "vanilla": "Wise Heart Fragment",
+   "cat": "AUGMENTATION",
+   "prereq": "Nothing extra"
+  },
+  "HoM - Ballroom of Terror : ATK Book": {
+   "id": 7105060,
+   "region": "Hall of Mirrors",
+   "vanilla": "ATK Book",
+   "cat": "AUGMENTATION",
+   "prereq": "Nothing extra"
+  },
+  "HoM - Looping Hallways : ATK Book": {
+   "id": 7105061,
+   "region": "Hall of Mirrors",
+   "vanilla": "ATK Book",
+   "cat": "AUGMENTATION",
+   "prereq": "Nothing extra"
+  },
+  "HoM - Corridor of D\u00e9j\u00e0 Vu : DEF Book": {
+   "id": 7105073,
+   "region": "Hall of Mirrors",
+   "vanilla": "DEF Book",
+   "cat": "AUGMENTATION",
+   "prereq": "Nothing extra"
+  },
+  "HoM - Passage of Perplexity : DEF Book": {
+   "id": 7105074,
+   "region": "Hall of Mirrors",
+   "vanilla": "DEF Book",
+   "cat": "AUGMENTATION",
+   "prereq": "Nothing extra"
+  },
+  "HoM - Boudoir of Bewilderment : EXP Statue": {
+   "id": 7108113,
+   "region": "Hall of Mirrors",
+   "vanilla": "Experience Statue 300",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "HoM - Dead-end Tower : EXP Statue": {
+   "id": 7108114,
+   "region": "Hall of Mirrors",
+   "vanilla": "Experience Statue 300",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "HoM - Familiar Way : EXP Statue": {
+   "id": 7108115,
+   "region": "Hall of Mirrors",
+   "vanilla": "Experience Statue 300",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "HoM - Gallery of Glass : EXP Statue": {
+   "id": 7108116,
+   "region": "Hall of Mirrors",
+   "vanilla": "Experience Statue 300",
+   "cat": "EXPS",
+   "prereq": "Smash"
+  },
+  "HoM - Level Deviled : EXP Statue": {
+   "id": 7108117,
+   "region": "Hall of Mirrors",
+   "vanilla": "Experience Statue 300",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "HoM - Looping Hallways : EXP Statue 1": {
+   "id": 7108118,
+   "region": "Hall of Mirrors",
+   "vanilla": "Experience Statue 300",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "HoM - Looping Hallways : EXP Statue 2": {
+   "id": 7108119,
+   "region": "Hall of Mirrors",
+   "vanilla": "Experience Statue 300",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "HoM - Nightmare Atrium : EXP Statue": {
+   "id": 7108120,
+   "region": "Hall of Mirrors",
+   "vanilla": "Experience Statue 300",
+   "cat": "EXPS",
+   "prereq": "Smash"
+  },
+  "HoM - Passage of Perplexity : EXP Statue": {
+   "id": 7108121,
+   "region": "Hall of Mirrors",
+   "vanilla": "Experience Statue 300",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "HoM - Servants' Refectory : EXP Statue": {
+   "id": 7108122,
+   "region": "Hall of Mirrors",
+   "vanilla": "Experience Statue 300",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "HoM - Steps of Misdirection : EXP Statue 1": {
+   "id": 7108123,
+   "region": "Hall of Mirrors",
+   "vanilla": "Experience Statue 300",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "HoM - Steps of Misdirection : EXP Statue 2": {
+   "id": 7108124,
+   "region": "Hall of Mirrors",
+   "vanilla": "Experience Statue 300",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "HoM - Threshold of Vision : EXP Statue": {
+   "id": 7108125,
+   "region": "Hall of Mirrors",
+   "vanilla": "Experience Statue 300",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "HoM - Tower of Worldly Reflection : EXP Statue 1": {
+   "id": 7108126,
+   "region": "Hall of Mirrors",
+   "vanilla": "Experience Statue 300",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "HoM - Tower of Worldly Reflection : EXP Statue 2": {
+   "id": 7108127,
+   "region": "Hall of Mirrors",
+   "vanilla": "Experience Statue 300",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "HoM - Tower of Worldly Reflection : EXP Statue 3": {
+   "id": 7108128,
+   "region": "Hall of Mirrors",
+   "vanilla": "Experience Statue 300",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "HoM - Tower of Worldly Reflection : EXP Statue 4": {
+   "id": 7108129,
+   "region": "Hall of Mirrors",
+   "vanilla": "Experience Statue 300",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "HoM - Tower of Worldly Reflection : EXP Statue 5": {
+   "id": 7108130,
+   "region": "Hall of Mirrors",
+   "vanilla": "Experience Statue 300",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "HoM - Tower of Worldly Reflection : EXP Statue 6": {
+   "id": 7108131,
+   "region": "Hall of Mirrors",
+   "vanilla": "Experience Statue 300",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "HoM - Tower of Worldly Reflection : EXP Statue 7": {
+   "id": 7108132,
+   "region": "Hall of Mirrors",
+   "vanilla": "Experience Statue 300",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "HoM - Tower of Worldly Reflection : EXP Statue 8": {
+   "id": 7108133,
+   "region": "Hall of Mirrors",
+   "vanilla": "Experience Statue 300",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "HIC - Cemetery Entrance : Silver Chest": {
+   "id": 7101001,
+   "region": "Holy Innocents' Cemetery",
+   "vanilla": "Abyssal Eye",
+   "cat": "RELIC",
+   "prereq": "Arcane Whip AND Holy Light"
+  },
+  "HIC - Pillaged Tombs : Silver Chest": {
+   "id": 7101025,
+   "region": "Holy Innocents' Cemetery",
+   "vanilla": "Nightshade",
+   "cat": "RELIC",
+   "prereq": "Arcane Whip"
+  },
+  "HIC - Hot Springs : Silver Chest": {
+   "id": 7101027,
+   "region": "Holy Innocents' Cemetery",
+   "vanilla": "Pale Thorn",
+   "cat": "RELIC",
+   "prereq": "(Arcane Whip AND Double Jump AND Holy Light) OR (Aerial Rush AND Arcane Whip AND Holy Light)"
+  },
+  "HIC - Mass Grave : Silver Chest": {
+   "id": 7101029,
+   "region": "Holy Innocents' Cemetery",
+   "vanilla": "Raven's Feather",
+   "cat": "RELIC",
+   "prereq": "Arcane Whip"
+  },
+  "HIC - Fountain of the Innocents : Silver Chest": {
+   "id": 7101037,
+   "region": "Holy Innocents' Cemetery",
+   "vanilla": "Vampire Fang",
+   "cat": "RELIC",
+   "prereq": "Arcane Whip"
+  },
+  "HIC - Flooded Crypt : Gold Chest": {
+   "id": 7102015,
+   "region": "Holy Innocents' Cemetery",
+   "vanilla": "Almace and Hauteclaire",
+   "cat": "WEAPON",
+   "prereq": "Arcane Whip AND Smash"
+  },
+  "HIC - Fountain of the Innocents : Gold Chest": {
+   "id": 7102017,
+   "region": "Holy Innocents' Cemetery",
+   "vanilla": "Lance",
+   "cat": "WEAPON",
+   "prereq": "Arcane Whip"
+  },
+  "HIC - Ossuary of the Innocents : Medusa Defeated": {
+   "id": 7102025,
+   "region": "Holy Innocents' Cemetery",
+   "vanilla": "Rusted Harpe and Aegis",
+   "cat": "WEAPON",
+   "prereq": "Nothing extra"
+  },
+  "HIC - Fountain of the Innocents : Ghost": {
+   "id": 7103007,
+   "region": "Holy Innocents' Cemetery",
+   "vanilla": "The Prophetess First Clue",
+   "cat": "CLUE",
+   "prereq": "Nothing extra"
+  },
+  "HIC - Pauper's Grave : Ghost": {
+   "id": 7103008,
+   "region": "Holy Innocents' Cemetery",
+   "vanilla": "The Prophetess Second Clue",
+   "cat": "CLUE",
+   "prereq": "Arcane Whip"
+  },
+  "HIC - Sepulcher of the Knight : Ghost": {
+   "id": 7103009,
+   "region": "Holy Innocents' Cemetery",
+   "vanilla": "The Prophetess Third Clue",
+   "cat": "CLUE",
+   "prereq": "Arcane Whip"
+  },
+  "HIC - Roman Baths : Ghost": {
+   "id": 7103010,
+   "region": "Holy Innocents' Cemetery",
+   "vanilla": "The Prophetess Fourth Clue",
+   "cat": "CLUE",
+   "prereq": "Nothing extra"
+  },
+  "HIC - Ossuary of the Innocents : Medusa Absorbed - Tarot": {
+   "id": 7104005,
+   "region": "Holy Innocents' Cemetery",
+   "vanilla": "Tarot : The Prophetess",
+   "cat": "TAROT",
+   "prereq": "Nothing extra"
+  },
+  "HIC - Mausoleum of the Queens : Ali\u00e9nor Absorbed": {
+   "id": 7104016,
+   "region": "Holy Innocents' Cemetery",
+   "vanilla": "Tarot : The Sage",
+   "cat": "TAROT",
+   "prereq": "Nothing extra"
+  },
+  "HIC - Ancient Sewers : Brave Heart Fragment": {
+   "id": 7105004,
+   "region": "Holy Innocents' Cemetery",
+   "vanilla": "Brave Heart Fragment",
+   "cat": "AUGMENTATION",
+   "prereq": "Arcane Whip AND Smash"
+  },
+  "HIC - Mausoleum of the Kings : Brave Heart Fragment": {
+   "id": 7105005,
+   "region": "Holy Innocents' Cemetery",
+   "vanilla": "Brave Heart Fragment",
+   "cat": "AUGMENTATION",
+   "prereq": "Aerial Rush AND Arcane Whip AND Double Jump AND Holy Light AND Smash"
+  },
+  "HIC - Ossuary of the Innocents : Brave Heart Fragment": {
+   "id": 7105006,
+   "region": "Holy Innocents' Cemetery",
+   "vanilla": "Brave Heart Fragment",
+   "cat": "AUGMENTATION",
+   "prereq": "Arcane Whip"
+  },
+  "HIC - Cloister : Wise Heart Fragment": {
+   "id": 7105028,
+   "region": "Holy Innocents' Cemetery",
+   "vanilla": "Wise Heart Fragment",
+   "cat": "AUGMENTATION",
+   "prereq": "Arcane Whip"
+  },
+  "HIC - Mausoleum of the Kings : Wise Heart Fragment": {
+   "id": 7105029,
+   "region": "Holy Innocents' Cemetery",
+   "vanilla": "Wise Heart Fragment",
+   "cat": "AUGMENTATION",
+   "prereq": "Aerial Rush AND Arcane Whip AND Double Jump AND Holy Light AND Smash"
+  },
+  "HIC - Roman Baths : Wise Heart Fragment": {
+   "id": 7105030,
+   "region": "Holy Innocents' Cemetery",
+   "vanilla": "Wise Heart Fragment",
+   "cat": "AUGMENTATION",
+   "prereq": "Arcane Whip"
+  },
+  "HIC - Ossuary of the Innocents : ATK Book": {
+   "id": 7105052,
+   "region": "Holy Innocents' Cemetery",
+   "vanilla": "ATK Book",
+   "cat": "AUGMENTATION",
+   "prereq": "Arcane Whip"
+  },
+  "HIC - Overgrown Crypt : ATK Book": {
+   "id": 7105053,
+   "region": "Holy Innocents' Cemetery",
+   "vanilla": "ATK Book",
+   "cat": "AUGMENTATION",
+   "prereq": "Aerial Rush AND Arcane Whip AND Double Jump AND Holy Light AND Smash"
+  },
+  "HIC - Ancient Sewers : DEF Book": {
+   "id": 7105066,
+   "region": "Holy Innocents' Cemetery",
+   "vanilla": "DEF Book",
+   "cat": "AUGMENTATION",
+   "prereq": "Arcane Whip"
+  },
+  "HIC - Flooded Crypt : DEF Book": {
+   "id": 7105067,
+   "region": "Holy Innocents' Cemetery",
+   "vanilla": "DEF Book",
+   "cat": "AUGMENTATION",
+   "prereq": "Arcane Whip AND Smash"
+  },
+  "HIC - Ossuary of the Innocents : Medusa Absorbed - Key": {
+   "id": 7107003,
+   "region": "Holy Innocents' Cemetery",
+   "vanilla": "The Prophetess's Key",
+   "cat": "KIS",
+   "prereq": "Nothing extra"
+  },
+  "HIC - Pillaged Tombs : Mammon Altar": {
+   "id": 7107018,
+   "region": "Holy Innocents' Cemetery",
+   "vanilla": "Trembling Eye",
+   "cat": "KIS",
+   "prereq": "Arcane Whip AND Holy Light AND Smash AND Double Jump AND The Shadow Confronted"
+  },
+  "HIC - Ancient Sewers : EXP Statue": {
+   "id": 7108029,
+   "region": "Holy Innocents' Cemetery",
+   "vanilla": "Experience Statue 150",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "HIC - Cemetery Entrance : EXP Statue": {
+   "id": 7108030,
+   "region": "Holy Innocents' Cemetery",
+   "vanilla": "Experience Statue 150",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip"
+  },
+  "HIC - Fountain of the Innocents : EXP Statue": {
+   "id": 7108031,
+   "region": "Holy Innocents' Cemetery",
+   "vanilla": "Experience Statue 150",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip"
+  },
+  "HIC - Hot Springs : EXP Statue": {
+   "id": 7108032,
+   "region": "Holy Innocents' Cemetery",
+   "vanilla": "Experience Statue 150",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip"
+  },
+  "HIC - Memorial for the Dead : EXP Statue 1": {
+   "id": 7108033,
+   "region": "Holy Innocents' Cemetery",
+   "vanilla": "Experience Statue 150",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip"
+  },
+  "HIC - Memorial for the Dead : EXP Statue 2": {
+   "id": 7108034,
+   "region": "Holy Innocents' Cemetery",
+   "vanilla": "Experience Statue 150",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip"
+  },
+  "HIC - Memorial for the Dead : EXP Statue 3": {
+   "id": 7108035,
+   "region": "Holy Innocents' Cemetery",
+   "vanilla": "Experience Statue 150",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip"
+  },
+  "HIC - Overgrown Crypt : EXP Statue 1": {
+   "id": 7108036,
+   "region": "Holy Innocents' Cemetery",
+   "vanilla": "Experience Statue 150",
+   "cat": "EXPS",
+   "prereq": "Aerial Rush AND Arcane Whip AND Double Jump AND Holy Light AND Smash"
+  },
+  "HIC - Overgrown Crypt : EXP Statue 2": {
+   "id": 7108037,
+   "region": "Holy Innocents' Cemetery",
+   "vanilla": "Experience Statue 150",
+   "cat": "EXPS",
+   "prereq": "Aerial Rush AND Arcane Whip AND Double Jump AND Holy Light AND Smash"
+  },
+  "HIC - Pauper's Grave : EXP Statue": {
+   "id": 7108038,
+   "region": "Holy Innocents' Cemetery",
+   "vanilla": "Experience Statue 150",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip"
+  },
+  "HIC - Roman Baths : EXP Statue 1": {
+   "id": 7108039,
+   "region": "Holy Innocents' Cemetery",
+   "vanilla": "Experience Statue 150",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip"
+  },
+  "HIC - Roman Baths : EXP Statue 2": {
+   "id": 7108040,
+   "region": "Holy Innocents' Cemetery",
+   "vanilla": "Experience Statue 150",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip"
+  },
+  "HIC - Ruins Entrance : EXP Statue": {
+   "id": 7108041,
+   "region": "Holy Innocents' Cemetery",
+   "vanilla": "Experience Statue 150",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip"
+  },
+  "HIC - Sepulcher of the Knight : EXP Statue": {
+   "id": 7108042,
+   "region": "Holy Innocents' Cemetery",
+   "vanilla": "Experience Statue 150",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip"
+  },
+  "HIC - Serpents' Lair : EXP Statue": {
+   "id": 7108043,
+   "region": "Holy Innocents' Cemetery",
+   "vanilla": "Experience Statue 150",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip"
+  },
+  "L - Lower Rhetoric Shelves : Silver Chest": {
+   "id": 7101020,
+   "region": "Library",
+   "vanilla": "Lich's Mark",
+   "cat": "RELIC",
+   "prereq": "Nothing extra"
+  },
+  "L - Upper Rhetoric Shelves : Silver Chest": {
+   "id": 7101021,
+   "region": "Library",
+   "vanilla": "Midnight Tear",
+   "cat": "RELIC",
+   "prereq": "Nothing extra"
+  },
+  "L - Curiosity Cabinet : Silver Chest": {
+   "id": 7101030,
+   "region": "Library",
+   "vanilla": "Revenant's Shard",
+   "cat": "RELIC",
+   "prereq": "Arcane Whip AND Smash"
+  },
+  "L - Study Room : Silver Chest": {
+   "id": 7101041,
+   "region": "Library",
+   "vanilla": "Wraith's Tear",
+   "cat": "RELIC",
+   "prereq": "Aerial Rush AND Arcane Whip AND Double Jump"
+  },
+  "L - Fine Arts Shelves : Gold Chest": {
+   "id": 7102002,
+   "region": "Library",
+   "vanilla": "Thorn Whip",
+   "cat": "WEAPON",
+   "prereq": "Nothing extra"
+  },
+  "L - Lisa's Laboratory : Gold Chest": {
+   "id": 7102011,
+   "region": "Library",
+   "vanilla": "Durandal",
+   "cat": "WEAPON",
+   "prereq": "Nothing extra"
+  },
+  "L - Condemned Shelves : Gold Chest": {
+   "id": 7102026,
+   "region": "Library",
+   "vanilla": "Fleuret and Tower Shield",
+   "cat": "WEAPON",
+   "prereq": "Nothing extra"
+  },
+  "L - Natural Philosophy Shelves : Note": {
+   "id": 7103017,
+   "region": "Library",
+   "vanilla": "The Occultist First Clue",
+   "cat": "CLUE",
+   "prereq": "Nothing extra"
+  },
+  "L - Astronomer's Office : Note": {
+   "id": 7103019,
+   "region": "Library",
+   "vanilla": "The Occultist Third Clue",
+   "cat": "CLUE",
+   "prereq": "Nothing extra"
+  },
+  "L - Drawing Room : Note": {
+   "id": 7103020,
+   "region": "Library",
+   "vanilla": "The Occultist Fourth Clue",
+   "cat": "CLUE",
+   "prereq": "Nothing extra"
+  },
+  "L - Observation Tower : Spy Statue": {
+   "id": 7103021,
+   "region": "Library",
+   "vanilla": "The Occultist Fifth Clue",
+   "cat": "CLUE",
+   "prereq": "Nothing extra"
+  },
+  "L - Observatory : Carmilla Absorbed - Tarot": {
+   "id": 7104008,
+   "region": "Library",
+   "vanilla": "Tarot : The Occultist",
+   "cat": "TAROT",
+   "prereq": "Nothing extra"
+  },
+  "L - Library Foyer : Brave Heart Fragment": {
+   "id": 7105016,
+   "region": "Library",
+   "vanilla": "Brave Heart Fragment",
+   "cat": "AUGMENTATION",
+   "prereq": "Nothing extra"
+  },
+  "L - Planetarium : Brave Heart Fragment": {
+   "id": 7105017,
+   "region": "Library",
+   "vanilla": "Brave Heart Fragment",
+   "cat": "AUGMENTATION",
+   "prereq": "Nothing extra"
+  },
+  "L - Poetry Shelves : Brave Heart Fragment": {
+   "id": 7105018,
+   "region": "Library",
+   "vanilla": "Brave Heart Fragment",
+   "cat": "AUGMENTATION",
+   "prereq": "Nothing extra"
+  },
+  "L - Fine Arts Shelves : Wise Heart Fragment": {
+   "id": 7105040,
+   "region": "Library",
+   "vanilla": "Wise Heart Fragment",
+   "cat": "AUGMENTATION",
+   "prereq": "Aerial Rush AND Arcane Whip"
+  },
+  "L - Planetarium : Wise Heart Fragment": {
+   "id": 7105041,
+   "region": "Library",
+   "vanilla": "Wise Heart Fragment",
+   "cat": "AUGMENTATION",
+   "prereq": "Nothing extra"
+  },
+  "L - Rhetoric Shelves : Wise Heart Fragment": {
+   "id": 7105042,
+   "region": "Library",
+   "vanilla": "Wise Heart Fragment",
+   "cat": "AUGMENTATION",
+   "prereq": "Holy Light AND Smash"
+  },
+  "L - Observatory : Carmilla Defeated": {
+   "id": 7107004,
+   "region": "Library",
+   "vanilla": "Brauner's Paintbrush",
+   "cat": "KIS",
+   "prereq": "Nothing extra"
+  },
+  "L - Observatory : Carmilla Absorbed - Skill": {
+   "id": 7107008,
+   "region": "Library",
+   "vanilla": "Aerial Rush",
+   "cat": "KIS",
+   "prereq": "Nothing extra"
+  },
+  "L - Astronomer's Office : EXP Statue": {
+   "id": 7108104,
+   "region": "Library",
+   "vanilla": "Experience Statue 300",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "L - Exhibition Room : EXP Statue": {
+   "id": 7108105,
+   "region": "Library",
+   "vanilla": "Experience Statue 300",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "L - Library Foyer : EXP Statue": {
+   "id": 7108106,
+   "region": "Library",
+   "vanilla": "Experience Statue 300",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "L - Natural Philosophy Shelves : EXP Statue 1": {
+   "id": 7108107,
+   "region": "Library",
+   "vanilla": "Experience Statue 300",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "L - Natural Philosophy Shelves : EXP Statue 2": {
+   "id": 7108108,
+   "region": "Library",
+   "vanilla": "Experience Statue 300",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "L - Poetry Shelves : EXP Statue": {
+   "id": 7108109,
+   "region": "Library",
+   "vanilla": "Experience Statue 300",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "L - Study Room : EXP Statue 1": {
+   "id": 7108110,
+   "region": "Library",
+   "vanilla": "Experience Statue 300",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "L - Study Room : EXP Statue 2": {
+   "id": 7108111,
+   "region": "Library",
+   "vanilla": "Experience Statue 300",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "L - Trophy Room : EXP Statue": {
+   "id": 7108112,
+   "region": "Library",
+   "vanilla": "Experience Statue 300",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "MH - Servant's Quarters : Silver Chest": {
+   "id": 7101002,
+   "region": "Main Hall",
+   "vanilla": "Banshee's Wall",
+   "cat": "RELIC",
+   "prereq": "Arcane Whip AND Smash"
+  },
+  "MH - Abandoned Staircase : Silver Chest": {
+   "id": 7101004,
+   "region": "Main Hall",
+   "vanilla": "Blackened Heart",
+   "cat": "RELIC",
+   "prereq": "Aerial Rush AND Arcane Whip AND Double Jump"
+  },
+  "MH - Archives : Silver Chest": {
+   "id": 7101005,
+   "region": "Main Hall",
+   "vanilla": "Blood Vial",
+   "cat": "RELIC",
+   "prereq": "Arcane Whip AND Double Jump"
+  },
+  "MH - Wine Cellar : Silver Chest": {
+   "id": 7101008,
+   "region": "Main Hall",
+   "vanilla": "Cursed Coin",
+   "cat": "RELIC",
+   "prereq": "Arcane Whip"
+  },
+  "MH - Abandoned Workshop : Silver Chest": {
+   "id": 7101014,
+   "region": "Main Hall",
+   "vanilla": "Ghostly Pendant",
+   "cat": "RELIC",
+   "prereq": "Arcane Whip"
+  },
+  "MH - Crematorium : Silver Chest": {
+   "id": 7101016,
+   "region": "Main Hall",
+   "vanilla": "Grim Token",
+   "cat": "RELIC",
+   "prereq": "Aerial Rush AND Arcane Whip"
+  },
+  "MH - West Hall : Silver Chest": {
+   "id": 7101040,
+   "region": "Main Hall",
+   "vanilla": "Witch's Knot",
+   "cat": "RELIC",
+   "prereq": "Arcane Whip"
+  },
+  "MH - Inner Courtyard : Gold Chest": {
+   "id": 7102003,
+   "region": "Main Hall",
+   "vanilla": "Morning Star",
+   "cat": "WEAPON",
+   "prereq": "Aerial Rush AND Arcane Whip AND Double Jump"
+  },
+  "MH - Watch Tower : Gold Chest": {
+   "id": 7102014,
+   "region": "Main Hall",
+   "vanilla": "Rapiers",
+   "cat": "WEAPON",
+   "prereq": "Arcane Whip"
+  },
+  "MH - Old Gallery : Gold Chest": {
+   "id": 7102022,
+   "region": "Main Hall",
+   "vanilla": "Jewel Knuckles",
+   "cat": "WEAPON",
+   "prereq": "Arcane Whip"
+  },
+  "MH - Alucard's Tower : Unique Reward": {
+   "id": 7102028,
+   "region": "Main Hall",
+   "vanilla": "Alucard's Sword and Shield",
+   "cat": "WEAPON",
+   "prereq": "Nothing extra"
+  },
+  "MH - Abandoned Workshop : Spy Statue": {
+   "id": 7103011,
+   "region": "Main Hall",
+   "vanilla": "The Builder First Clue",
+   "cat": "CLUE",
+   "prereq": "Arcane Whip"
+  },
+  "MH - Old Gallery : Spy Statue": {
+   "id": 7103013,
+   "region": "Main Hall",
+   "vanilla": "The Artist First Clue",
+   "cat": "CLUE",
+   "prereq": "Nothing extra"
+  },
+  "MH - Elevated Tower : Spy Statue": {
+   "id": 7103014,
+   "region": "Main Hall",
+   "vanilla": "The Artist Second Clue",
+   "cat": "CLUE",
+   "prereq": "Nothing extra"
+  },
+  "MH - Gallery of Eternal Night : Painting": {
+   "id": 7103015,
+   "region": "Main Hall",
+   "vanilla": "The Artist Third Clue",
+   "cat": "CLUE",
+   "prereq": "Nothing extra"
+  },
+  "MH - Brauner's Atelier : Note 1": {
+   "id": 7103016,
+   "region": "Main Hall",
+   "vanilla": "The Artist Fourth Clue",
+   "cat": "CLUE",
+   "prereq": "Arcane Whip"
+  },
+  "MH - Brauner's Atelier : Note 2": {
+   "id": 7103018,
+   "region": "Main Hall",
+   "vanilla": "The Occultist Second Clue",
+   "cat": "CLUE",
+   "prereq": "Arcane Whip"
+  },
+  "MH - Brauner's Atelier : Brauner Absorbed": {
+   "id": 7104007,
+   "region": "Main Hall",
+   "vanilla": "Tarot : The Artist",
+   "cat": "TAROT",
+   "prereq": "Nothing extra"
+  },
+  "MH - Armoury : Brave Heart Fragment": {
+   "id": 7105010,
+   "region": "Main Hall",
+   "vanilla": "Brave Heart Fragment",
+   "cat": "AUGMENTATION",
+   "prereq": "Arcane Whip"
+  },
+  "MH - Balcony : Brave Heart Fragment": {
+   "id": 7105011,
+   "region": "Main Hall",
+   "vanilla": "Brave Heart Fragment",
+   "cat": "AUGMENTATION",
+   "prereq": "Aerial Rush AND Arcane Whip AND Double Jump AND Holy Light AND Smash"
+  },
+  "MH - Mirror Rooms : Brave Heart Fragment": {
+   "id": 7105012,
+   "region": "Main Hall",
+   "vanilla": "Brave Heart Fragment",
+   "cat": "AUGMENTATION",
+   "prereq": "Aerial Rush AND Double Jump"
+  },
+  "MH - Balcony : Wise Heart Fragment": {
+   "id": 7105034,
+   "region": "Main Hall",
+   "vanilla": "Wise Heart Fragment",
+   "cat": "AUGMENTATION",
+   "prereq": "Aerial Rush AND Arcane Whip AND Double Jump AND Holy Light AND Smash"
+  },
+  "MH - Entrance Corridor : Wise Heart Fragment": {
+   "id": 7105035,
+   "region": "Main Hall",
+   "vanilla": "Wise Heart Fragment",
+   "cat": "AUGMENTATION",
+   "prereq": "Arcane Whip OR Double Jump OR Aerial Rush"
+  },
+  "MH - Wine Cellar : Wise Heart Fragment": {
+   "id": 7105036,
+   "region": "Main Hall",
+   "vanilla": "Wise Heart Fragment",
+   "cat": "AUGMENTATION",
+   "prereq": "Arcane Whip OR Double Jump"
+  },
+  "MH - Old Gallery : ATK Book": {
+   "id": 7105054,
+   "region": "Main Hall",
+   "vanilla": "ATK Book",
+   "cat": "AUGMENTATION",
+   "prereq": "Arcane Whip"
+  },
+  "MH - Wine Cellar : ATK Book": {
+   "id": 7105055,
+   "region": "Main Hall",
+   "vanilla": "ATK Book",
+   "cat": "AUGMENTATION",
+   "prereq": "Aerial Rush AND Arcane Whip AND Double Jump"
+  },
+  "MH - Mirror Rooms : DEF Book": {
+   "id": 7105068,
+   "region": "Main Hall",
+   "vanilla": "DEF Book",
+   "cat": "AUGMENTATION",
+   "prereq": "Nothing extra"
+  },
+  "MH - Servants' Quarters : DEF Book": {
+   "id": 7105069,
+   "region": "Main Hall",
+   "vanilla": "DEF Book",
+   "cat": "AUGMENTATION",
+   "prereq": "Smash"
+  },
+  "MH - Armoury : EXP Statue": {
+   "id": 7108064,
+   "region": "Main Hall",
+   "vanilla": "Experience Statue 250",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip AND Double Jump"
+  },
+  "MH - Ballrooms : EXP Statue 1": {
+   "id": 7108065,
+   "region": "Main Hall",
+   "vanilla": "Experience Statue 250",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip"
+  },
+  "MH - Ballrooms : EXP Statue 2": {
+   "id": 7108066,
+   "region": "Main Hall",
+   "vanilla": "Experience Statue 250",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip"
+  },
+  "MH - Boudoirs : EXP Statue": {
+   "id": 7108067,
+   "region": "Main Hall",
+   "vanilla": "Experience Statue 250",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "MH - Dungeon : EXP Statue 1": {
+   "id": 7108068,
+   "region": "Main Hall",
+   "vanilla": "Experience Statue 250",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip"
+  },
+  "MH - Dungeon : EXP Statue 2": {
+   "id": 7108069,
+   "region": "Main Hall",
+   "vanilla": "Experience Statue 250",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip OR Double Jump"
+  },
+  "MH - Dungeon : EXP Statue 3": {
+   "id": 7108070,
+   "region": "Main Hall",
+   "vanilla": "Experience Statue 250",
+   "cat": "EXPS",
+   "prereq": "Aerial Rush AND Arcane Whip AND Double Jump"
+  },
+  "MH - Dungeon : EXP Statue 4": {
+   "id": 7108071,
+   "region": "Main Hall",
+   "vanilla": "Experience Statue 250",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip"
+  },
+  "MH - Dungeon : EXP Statue 5": {
+   "id": 7108072,
+   "region": "Main Hall",
+   "vanilla": "Experience Statue 250",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip"
+  },
+  "MH - Entrance Corridor : EXP Statue 1": {
+   "id": 7108073,
+   "region": "Main Hall",
+   "vanilla": "Experience Statue 250",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip OR Double Jump"
+  },
+  "MH - Entrance Corridor : EXP Statue 2": {
+   "id": 7108074,
+   "region": "Main Hall",
+   "vanilla": "Experience Statue 250",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip OR Double Jump"
+  },
+  "MH - Grand Hall : EXP Statue 1": {
+   "id": 7108075,
+   "region": "Main Hall",
+   "vanilla": "Experience Statue 250",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip"
+  },
+  "MH - Grand Hall : EXP Statue 2": {
+   "id": 7108076,
+   "region": "Main Hall",
+   "vanilla": "Experience Statue 250",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "MH - Grand Hall : EXP Statue 3": {
+   "id": 7108077,
+   "region": "Main Hall",
+   "vanilla": "Experience Statue 250",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip OR Double Jump"
+  },
+  "MH - Grand Hall : EXP Statue 4": {
+   "id": 7108078,
+   "region": "Main Hall",
+   "vanilla": "Experience Statue 250",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip"
+  },
+  "MH - Grand Hall : EXP Statue 5": {
+   "id": 7108079,
+   "region": "Main Hall",
+   "vanilla": "Experience Statue 250",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip"
+  },
+  "MH - Torture Chambers : EXP Statue 1": {
+   "id": 7108080,
+   "region": "Main Hall",
+   "vanilla": "Experience Statue 250",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip AND Holy Light"
+  },
+  "MH - Torture Chambers : EXP Statue 2": {
+   "id": 7108081,
+   "region": "Main Hall",
+   "vanilla": "Experience Statue 250",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip"
+  },
+  "MH - Torture Chambers : EXP Statue 3": {
+   "id": 7108082,
+   "region": "Main Hall",
+   "vanilla": "Experience Statue 250",
+   "cat": "EXPS",
+   "prereq": "Aerial Rush AND Arcane Whip AND Double Jump AND Holy Light AND Smash"
+  },
+  "MH - West Hall : EXP Statue": {
+   "id": 7108083,
+   "region": "Main Hall",
+   "vanilla": "Experience Statue 250",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip"
+  },
+  "MH - Wine Cellar : EXP Statue": {
+   "id": 7108084,
+   "region": "Main Hall",
+   "vanilla": "Experience Statue 250",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip"
+  },
+  "CoP - Mammon's Lair : Mammon Absorbed": {
+   "id": 7104010,
+   "region": "Mammon's Lair",
+   "vanilla": "Tarot : The Miser",
+   "cat": "TAROT",
+   "prereq": "Nothing extra"
+  },
+  "CoP - Mammon's Lair : Mammon Defeated": {
+   "id": 7107005,
+   "region": "Mammon's Lair",
+   "vanilla": "Ferryman's Obol",
+   "cat": "KIS",
+   "prereq": "Nothing extra"
+  },
+  "MQ - Sanctuary of Solitude : Silver Chest": {
+   "id": 7101015,
+   "region": "Master's Quarter",
+   "vanilla": "Gloomstone",
+   "cat": "RELIC",
+   "prereq": "Nothing extra"
+  },
+  "ND - Chapel of Patience : Silver Chest": {
+   "id": 7101003,
+   "region": "Notre-Dame",
+   "vanilla": "Beelzebub's Seal",
+   "cat": "RELIC",
+   "prereq": "Nothing extra"
+  },
+  "ND - East Gallery : Silver Chest": {
+   "id": 7101012,
+   "region": "Notre-Dame",
+   "vanilla": "Eldritch Talisman",
+   "cat": "RELIC",
+   "prereq": "Nothing extra"
+  },
+  "ND - Reliquary : Silver Chest": {
+   "id": 7101019,
+   "region": "Notre-Dame",
+   "vanilla": "Infernal Medallion",
+   "cat": "RELIC",
+   "prereq": "Aerial Rush AND Arcane Whip AND Double Jump AND Smash"
+  },
+  "ND - Nave : Silver Chest": {
+   "id": 7101034,
+   "region": "Notre-Dame",
+   "vanilla": "Soul Fragment",
+   "cat": "RELIC",
+   "prereq": "Nothing extra"
+  },
+  "ND - Transept : Silver Chest": {
+   "id": 7101039,
+   "region": "Notre-Dame",
+   "vanilla": "Witch's Brew",
+   "cat": "RELIC",
+   "prereq": "Aerial Rush AND Arcane Whip AND Double Jump AND Holy Light AND Smash"
+  },
+  "ND - Deacon's Quarter : Trevor Belmont": {
+   "id": 7102004,
+   "region": "Notre-Dame",
+   "vanilla": "Vampire Killer",
+   "cat": "WEAPON",
+   "prereq": "Nothing extra"
+  },
+  "ND - Path of the Penitent : Gold Chest": {
+   "id": 7102007,
+   "region": "Notre-Dame",
+   "vanilla": "Joyeuse",
+   "cat": "WEAPON",
+   "prereq": "Nothing extra"
+  },
+  "ND - Chapel : Arthur Defeated": {
+   "id": 7102012,
+   "region": "Notre-Dame",
+   "vanilla": "Excalibur",
+   "cat": "WEAPON",
+   "prereq": "Tarot : The Builder"
+  },
+  "ND - Great Organ Room : Unique Reward": {
+   "id": 7102016,
+   "region": "Notre-Dame",
+   "vanilla": "War and Famine",
+   "cat": "WEAPON",
+   "prereq": "Aerial Rush AND Double Jump AND Smash"
+  },
+  "ND - Tower Entrance : Gold Chest": {
+   "id": 7102027,
+   "region": "Notre-Dame",
+   "vanilla": "Arondight and Lancelot's Shield",
+   "cat": "WEAPON",
+   "prereq": "Nothing extra"
+  },
+  "ND - Gallery of the Four Virtues : Stele": {
+   "id": 7103002,
+   "region": "Notre-Dame",
+   "vanilla": "The Self Clue",
+   "cat": "CLUE",
+   "prereq": "Arcane Whip AND Holy Light AND Smash AND Aerial Rush AND Double Jump AND Tarot : The Judge AND Tarot : The Sage AND Tarot : The Whisperer AND Tarot : The Warrior"
+  },
+  "ND - La Fl\u00e8che : Note": {
+   "id": 7103023,
+   "region": "Notre-Dame",
+   "vanilla": "The Shadow Second Clue",
+   "cat": "CLUE",
+   "prereq": "Nothing extra"
+  },
+  "ND - Collapsed Crypt : Ghost": {
+   "id": 7103024,
+   "region": "Notre-Dame",
+   "vanilla": "The Shadow Third Clue",
+   "cat": "CLUE",
+   "prereq": "Nothing extra"
+  },
+  "ND - Great Organ Room : Note": {
+   "id": 7103025,
+   "region": "Notre-Dame",
+   "vanilla": "The Shadow Fourth Clue",
+   "cat": "CLUE",
+   "prereq": "Nothing extra"
+  },
+  "ND - Transept : Note": {
+   "id": 7103026,
+   "region": "Notre-Dame",
+   "vanilla": "The Shadow Fifth Clue",
+   "cat": "CLUE",
+   "prereq": "Nothing extra"
+  },
+  "ND - Sealed Scriptorium : Note": {
+   "id": 7103027,
+   "region": "Notre-Dame",
+   "vanilla": "The Shadow Sixth Clue",
+   "cat": "CLUE",
+   "prereq": "Nothing extra"
+  },
+  "ND - Chapel : Stele": {
+   "id": 7103035,
+   "region": "Notre-Dame",
+   "vanilla": "The Brittle King Clue",
+   "cat": "CLUE",
+   "prereq": "Nothing extra"
+  },
+  "ND - Gallery of the Four Virtues : Doppelganger Absorbed": {
+   "id": 7104002,
+   "region": "Notre-Dame",
+   "vanilla": "Tarot : The Self",
+   "cat": "TAROT",
+   "prereq": "Arcane Whip AND Holy Light AND Aerial Rush AND Smash AND Double Jump AND The Shadow Confronted AND Brauner's Paintbrush AND Tarot : The Artist AND Virtue of Courage AND Virtue of Temperance AND Virtue of Justice AND Virtue of Prudence"
+  },
+  "ND - Choir : Death Almost Absorbed - Tarot": {
+   "id": 7104009,
+   "region": "Notre-Dame",
+   "vanilla": "Tarot : The Shadow",
+   "cat": "TAROT",
+   "prereq": "Nothing extra"
+  },
+  "ND - Chapel : Arthur Absorbed": {
+   "id": 7104014,
+   "region": "Notre-Dame",
+   "vanilla": "Tarot : The Brittle King",
+   "cat": "TAROT",
+   "prereq": "Tarot : The Builder"
+  },
+  "ND - La Fl\u00e8che : Brave Heart Fragment": {
+   "id": 7105013,
+   "region": "Notre-Dame",
+   "vanilla": "Brave Heart Fragment",
+   "cat": "AUGMENTATION",
+   "prereq": "Nothing extra"
+  },
+  "ND - The Forest : Brave Heart Fragment": {
+   "id": 7105014,
+   "region": "Notre-Dame",
+   "vanilla": "Brave Heart Fragment",
+   "cat": "AUGMENTATION",
+   "prereq": "Nothing extra"
+  },
+  "ND - Tree of Saints : Brave Heart Fragment": {
+   "id": 7105015,
+   "region": "Notre-Dame",
+   "vanilla": "Brave Heart Fragment",
+   "cat": "AUGMENTATION",
+   "prereq": "Nothing extra"
+  },
+  "ND - Apse : Wise Heart Fragment": {
+   "id": 7105037,
+   "region": "Notre-Dame",
+   "vanilla": "Wise Heart Fragment",
+   "cat": "AUGMENTATION",
+   "prereq": "Aerial Rush AND Arcane Whip AND Double Jump AND Smash"
+  },
+  "ND - Chapel of Patience : Wise Heart Fragment": {
+   "id": 7105038,
+   "region": "Notre-Dame",
+   "vanilla": "Wise Heart Fragment",
+   "cat": "AUGMENTATION",
+   "prereq": "Nothing extra"
+  },
+  "ND - Tree of Saints : Wise Heart Fragment": {
+   "id": 7105039,
+   "region": "Notre-Dame",
+   "vanilla": "Wise Heart Fragment",
+   "cat": "AUGMENTATION",
+   "prereq": "Aerial Rush AND Arcane Whip AND Double Jump AND Holy Light AND Smash"
+  },
+  "ND - Narthex : ATK Book": {
+   "id": 7105056,
+   "region": "Notre-Dame",
+   "vanilla": "ATK Book",
+   "cat": "AUGMENTATION",
+   "prereq": "Aerial Rush AND Arcane Whip AND Double Jump AND Smash"
+  },
+  "ND - Tomb of the Chevaliers : ATK Book 1": {
+   "id": 7105057,
+   "region": "Notre-Dame",
+   "vanilla": "ATK Book",
+   "cat": "AUGMENTATION",
+   "prereq": "Nothing extra"
+  },
+  "ND - Tomb of the Chevaliers : ATK Book 2": {
+   "id": 7105058,
+   "region": "Notre-Dame",
+   "vanilla": "ATK Book",
+   "cat": "AUGMENTATION",
+   "prereq": "Nothing extra"
+  },
+  "ND - Tree of Saints : ATK Book": {
+   "id": 7105059,
+   "region": "Notre-Dame",
+   "vanilla": "ATK Book",
+   "cat": "AUGMENTATION",
+   "prereq": "Nothing extra"
+  },
+  "ND - East Triforium : DEF Book": {
+   "id": 7105070,
+   "region": "Notre-Dame",
+   "vanilla": "DEF Book",
+   "cat": "AUGMENTATION",
+   "prereq": "Nothing extra"
+  },
+  "ND - Great Organ Room : DEF Book": {
+   "id": 7105071,
+   "region": "Notre-Dame",
+   "vanilla": "DEF Book",
+   "cat": "AUGMENTATION",
+   "prereq": "Nothing extra"
+  },
+  "ND - Tree of Saints : DEF Book": {
+   "id": 7105072,
+   "region": "Notre-Dame",
+   "vanilla": "DEF Book",
+   "cat": "AUGMENTATION",
+   "prereq": "Aerial Rush AND Arcane Whip AND Double Jump AND Holy Light AND Smash"
+  },
+  "ND - Choir : Death Almost Absorbed - Skill": {
+   "id": 7107010,
+   "region": "Notre-Dame",
+   "vanilla": "Double Jump",
+   "cat": "KIS",
+   "prereq": "Nothing extra"
+  },
+  "ND - Courage of Gabriel : Bell Rang": {
+   "id": 7107011,
+   "region": "Notre-Dame",
+   "vanilla": "Virtue of Courage",
+   "cat": "KIS",
+   "prereq": "Tarot : The Warrior"
+  },
+  "ND - Temperance of Mary : Bell Rang": {
+   "id": 7107012,
+   "region": "Notre-Dame",
+   "vanilla": "Virtue of Temperance",
+   "cat": "KIS",
+   "prereq": "Tarot : The Whisperer"
+  },
+  "ND - Justice of Emmanuel : Bell Rang": {
+   "id": 7107013,
+   "region": "Notre-Dame",
+   "vanilla": "Virtue of Justice",
+   "cat": "KIS",
+   "prereq": "Tarot : The Judge"
+  },
+  "ND - Prudence of Denis : Bell Rang": {
+   "id": 7107014,
+   "region": "Notre-Dame",
+   "vanilla": "Virtue of Prudence",
+   "cat": "KIS",
+   "prereq": "Tarot : The Sage"
+  },
+  "ND - Apse : EXP Statue 1": {
+   "id": 7108085,
+   "region": "Notre-Dame",
+   "vanilla": "Experience Statue 300",
+   "cat": "EXPS",
+   "prereq": "Aerial Rush AND Arcane Whip AND Double Jump AND Smash"
+  },
+  "ND - Apse : EXP Statue 2": {
+   "id": 7108086,
+   "region": "Notre-Dame",
+   "vanilla": "Experience Statue 300",
+   "cat": "EXPS",
+   "prereq": "Aerial Rush AND Arcane Whip AND Double Jump AND Smash"
+  },
+  "ND - Boss Arthur : EXP Statue 1": {
+   "id": 7108087,
+   "region": "Notre-Dame",
+   "vanilla": "Experience Statue 300",
+   "cat": "EXPS",
+   "prereq": "Tarot : The Builder"
+  },
+  "ND - Boss Arthur : EXP Statue 2": {
+   "id": 7108088,
+   "region": "Notre-Dame",
+   "vanilla": "Experience Statue 300",
+   "cat": "EXPS",
+   "prereq": "Tarot : The Builder"
+  },
+  "ND - Chapel of Patience : EXP Statue": {
+   "id": 7108089,
+   "region": "Notre-Dame",
+   "vanilla": "Experience Statue 300",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "ND - East Gallery : EXP Statue 1": {
+   "id": 7108090,
+   "region": "Notre-Dame",
+   "vanilla": "Experience Statue 300",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "ND - East Gallery : EXP Statue 2": {
+   "id": 7108091,
+   "region": "Notre-Dame",
+   "vanilla": "Experience Statue 300",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "ND - Great Organ Room : EXP Statue": {
+   "id": 7108092,
+   "region": "Notre-Dame",
+   "vanilla": "Experience Statue 300",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "ND - Narthex : EXP Statue": {
+   "id": 7108093,
+   "region": "Notre-Dame",
+   "vanilla": "Experience Statue 300",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "ND - Nave : EXP Statue 1": {
+   "id": 7108094,
+   "region": "Notre-Dame",
+   "vanilla": "Experience Statue 300",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "ND - Nave : EXP Statue 2": {
+   "id": 7108095,
+   "region": "Notre-Dame",
+   "vanilla": "Experience Statue 300",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "ND - Notre-Dame Undercroft : EXP Statue": {
+   "id": 7108096,
+   "region": "Notre-Dame",
+   "vanilla": "Experience Statue 300",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "ND - Path of the Penitent : EXP Statue": {
+   "id": 7108097,
+   "region": "Notre-Dame",
+   "vanilla": "Experience Statue 300",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "ND - Reliquary : EXP Statue": {
+   "id": 7108098,
+   "region": "Notre-Dame",
+   "vanilla": "Experience Statue 300",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "ND - The Forest : EXP Statue": {
+   "id": 7108099,
+   "region": "Notre-Dame",
+   "vanilla": "Experience Statue 300",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "ND - Tomb of the Chevaliers : EXP Statue 1": {
+   "id": 7108100,
+   "region": "Notre-Dame",
+   "vanilla": "Experience Statue 300",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "ND - Tomb of the Chevaliers : EXP Statue 2": {
+   "id": 7108101,
+   "region": "Notre-Dame",
+   "vanilla": "Experience Statue 300",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "ND - Transept : EXP Statue": {
+   "id": 7108102,
+   "region": "Notre-Dame",
+   "vanilla": "Experience Statue 300",
+   "cat": "EXPS",
+   "prereq": "Aerial Rush AND Arcane Whip AND Double Jump AND Holy Light AND Smash"
+  },
+  "ND - West Triforium : EXP Statue": {
+   "id": 7108103,
+   "region": "Notre-Dame",
+   "vanilla": "Experience Statue 300",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "PS - Seer's Hovel : Silver Chest": {
+   "id": 7101006,
+   "region": "Paris Streets",
+   "vanilla": "Crypt Key",
+   "cat": "RELIC",
+   "prereq": "Arcane Whip"
+  },
+  "PS - Ruined Market : Silver Chest": {
+   "id": 7101009,
+   "region": "Paris Streets",
+   "vanilla": "Dark Sigil",
+   "cat": "RELIC",
+   "prereq": "Arcane Whip AND Double Jump"
+  },
+  "PS - Guard Level : Silver Chest": {
+   "id": 7101026,
+   "region": "Paris Streets",
+   "vanilla": "Obsidian Fang",
+   "cat": "RELIC",
+   "prereq": "Arcane Whip AND Holy Light"
+  },
+  "PS - Burned District : Silver Chest": {
+   "id": 7101032,
+   "region": "Paris Streets",
+   "vanilla": "Shadow Veil",
+   "cat": "RELIC",
+   "prereq": "Arcane Whip AND Holy Light"
+  },
+  "PS - Central Sewer Drain : Silver Chest": {
+   "id": 7101036,
+   "region": "Paris Streets",
+   "vanilla": "Twilight Gem",
+   "cat": "RELIC",
+   "prereq": "Double Jump OR Arcane Whip"
+  },
+  "PS - Justice District Sewers : Gold Chest": {
+   "id": 7102006,
+   "region": "Paris Streets",
+   "vanilla": "Bastard Sword",
+   "cat": "WEAPON",
+   "prereq": "Arcane Whip AND Holy Light"
+  },
+  "PS - Palace of Justice : Saint Louis": {
+   "id": 7102008,
+   "region": "Paris Streets",
+   "vanilla": "Valmanway",
+   "cat": "WEAPON",
+   "prereq": "24 x Heart Fragments"
+  },
+  "PS - Roof of the Tower : Jeanne d'Arc Defeated": {
+   "id": 7102009,
+   "region": "Paris Streets",
+   "vanilla": "Burnt Sword of Fierbois",
+   "cat": "WEAPON",
+   "prereq": "Nothing extra"
+  },
+  "PS - Sewer Reservoir : Gold Chest": {
+   "id": 7102021,
+   "region": "Paris Streets",
+   "vanilla": "Cestus",
+   "cat": "WEAPON",
+   "prereq": "Arcane Whip OR Double Jump"
+  },
+  "PS - Burned District : Ghost": {
+   "id": 7103005,
+   "region": "Paris Streets",
+   "vanilla": "The Warrior First Clue",
+   "cat": "CLUE",
+   "prereq": "Nothing extra"
+  },
+  "PS - Upper Tower : Ghost": {
+   "id": 7103006,
+   "region": "Paris Streets",
+   "vanilla": "The Warrior Second Clue",
+   "cat": "CLUE",
+   "prereq": "Arcane Whip"
+  },
+  "PS - Bishop's Office : Note 1": {
+   "id": 7103028,
+   "region": "Paris Streets",
+   "vanilla": "The Miser First Clue",
+   "cat": "CLUE",
+   "prereq": "The Shadow Confronted"
+  },
+  "PS - Bishop's Office : Note 2": {
+   "id": 7103029,
+   "region": "Paris Streets",
+   "vanilla": "The Miser Second Clue",
+   "cat": "CLUE",
+   "prereq": "The Shadow Confronted"
+  },
+  "PS - Bishop's Office : Note 3": {
+   "id": 7103030,
+   "region": "Paris Streets",
+   "vanilla": "The Miser Third Clue",
+   "cat": "CLUE",
+   "prereq": "The Shadow Confronted AND Arcane Whip"
+  },
+  "PS - Hospital : Ghost": {
+   "id": 7103032,
+   "region": "Paris Streets",
+   "vanilla": "The Whisperer Clue",
+   "cat": "CLUE",
+   "prereq": "The Shadow Confronted AND Arcane Whip AND Double Jump AND Smash"
+  },
+  "PS - Palace of Justice : Stele": {
+   "id": 7103036,
+   "region": "Paris Streets",
+   "vanilla": "The Judge Clue",
+   "cat": "CLUE",
+   "prereq": "Nothing extra"
+  },
+  "PS - Roof of the Tower : Jeanne d'Arc Absorbed - Tarot": {
+   "id": 7104004,
+   "region": "Paris Streets",
+   "vanilla": "Tarot : The Warrior",
+   "cat": "TAROT",
+   "prereq": "Nothing extra"
+  },
+  "PS - Palace of Justice : Saint Louis Absorbed": {
+   "id": 7104015,
+   "region": "Paris Streets",
+   "vanilla": "Tarot : The Judge",
+   "cat": "TAROT",
+   "prereq": "24 x Heart Fragments"
+  },
+  "PS - Court of Justice : Brave Heart Fragment": {
+   "id": 7105002,
+   "region": "Paris Streets",
+   "vanilla": "Brave Heart Fragment",
+   "cat": "AUGMENTATION",
+   "prereq": "Arcane Whip AND Holy Light"
+  },
+  "PS - Prison Tower : Brave Heart Fragment": {
+   "id": 7105003,
+   "region": "Paris Streets",
+   "vanilla": "Brave Heart Fragment",
+   "cat": "AUGMENTATION",
+   "prereq": "Arcane Whip"
+  },
+  "PS - Guard Storehouse : Wise Heart Fragment": {
+   "id": 7105025,
+   "region": "Paris Streets",
+   "vanilla": "Wise Heart Fragment",
+   "cat": "AUGMENTATION",
+   "prereq": "Arcane Whip AND Double Jump AND Holy Light AND Smash"
+  },
+  "PS - Street of the Tomb Masons : Wise Heart Fragment": {
+   "id": 7105026,
+   "region": "Paris Streets",
+   "vanilla": "Wise Heart Fragment",
+   "cat": "AUGMENTATION",
+   "prereq": "Arcane Whip OR (Arcane Whip AND Double Jump)"
+  },
+  "PS - Torture Level : Wise Heart Fragment": {
+   "id": 7105027,
+   "region": "Paris Streets",
+   "vanilla": "Wise Heart Fragment",
+   "cat": "AUGMENTATION",
+   "prereq": "Arcane Whip AND Holy Light"
+  },
+  "PS - Prison Tower : ATK Book": {
+   "id": 7105050,
+   "region": "Paris Streets",
+   "vanilla": "ATK Book",
+   "cat": "AUGMENTATION",
+   "prereq": "(Arcane Whip AND Double Jump) OR Arcane Whip"
+  },
+  "PS - Stairs to the Tower Roof : ATK Book": {
+   "id": 7105051,
+   "region": "Paris Streets",
+   "vanilla": "ATK Book",
+   "cat": "AUGMENTATION",
+   "prereq": "Arcane Whip AND Holy Light"
+  },
+  "PS - Upper Tower : DEF Book": {
+   "id": 7105065,
+   "region": "Paris Streets",
+   "vanilla": "DEF Book",
+   "cat": "AUGMENTATION",
+   "prereq": "Nothing extra"
+  },
+  "PS - Roof of the Tower : Jeanne d'Arc Absorbed - Key": {
+   "id": 7107002,
+   "region": "Paris Streets",
+   "vanilla": "The Warrior's Key",
+   "cat": "KIS",
+   "prereq": "Nothing extra"
+  },
+  "PS - Roof of the Tower : Jeanne d'Arc Absorbed - Skill": {
+   "id": 7107007,
+   "region": "Paris Streets",
+   "vanilla": "Holy Light",
+   "cat": "KIS",
+   "prereq": "Nothing extra"
+  },
+  "PS - Hospital : Mammon Altar": {
+   "id": 7107019,
+   "region": "Paris Streets",
+   "vanilla": "Thrilling Eye",
+   "cat": "KIS",
+   "prereq": "Arcane Whip AND Holy Light AND Smash AND Double Jump AND The Shadow Confronted"
+  },
+  "PS - Bridge of the Millers : EXP Statue": {
+   "id": 7108008,
+   "region": "Paris Streets",
+   "vanilla": "Experience Statue 100",
+   "cat": "EXPS",
+   "prereq": "The Shadow Confronted AND Arcane Whip"
+  },
+  "PS - Burned District : EXP Statue 1": {
+   "id": 7108009,
+   "region": "Paris Streets",
+   "vanilla": "Experience Statue 100",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "PS - Burned District : EXP Statue 2": {
+   "id": 7108010,
+   "region": "Paris Streets",
+   "vanilla": "Experience Statue 100",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip"
+  },
+  "PS - Court of Miracles : EXP Statue 1": {
+   "id": 7108011,
+   "region": "Paris Streets",
+   "vanilla": "Experience Statue 100",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip OR Double Jump"
+  },
+  "PS - Court of Miracles : EXP Statue 2": {
+   "id": 7108012,
+   "region": "Paris Streets",
+   "vanilla": "Experience Statue 100",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip OR Double Jump"
+  },
+  "PS - Court of Miracles : EXP Statue 3": {
+   "id": 7108013,
+   "region": "Paris Streets",
+   "vanilla": "Experience Statue 100",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip OR Double Jump"
+  },
+  "PS - Guard Level : EXP Statue": {
+   "id": 7108014,
+   "region": "Paris Streets",
+   "vanilla": "Experience Statue 100",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "PS - Morgue : EXP Statue 1": {
+   "id": 7108015,
+   "region": "Paris Streets",
+   "vanilla": "Experience Statue 100",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip"
+  },
+  "PS - Morgue : EXP Statue 2": {
+   "id": 7108016,
+   "region": "Paris Streets",
+   "vanilla": "Experience Statue 100",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip"
+  },
+  "PS - Prison Tower : EXP Statue 1": {
+   "id": 7108017,
+   "region": "Paris Streets",
+   "vanilla": "Experience Statue 100",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip OR Double Jump"
+  },
+  "PS - Prison Tower : EXP Statue 2": {
+   "id": 7108018,
+   "region": "Paris Streets",
+   "vanilla": "Experience Statue 100",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip"
+  },
+  "PS - Prison Tower : EXP Statue 3": {
+   "id": 7108019,
+   "region": "Paris Streets",
+   "vanilla": "Experience Statue 100",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip"
+  },
+  "PS - Prison Tower : EXP Statue 4": {
+   "id": 7108020,
+   "region": "Paris Streets",
+   "vanilla": "Experience Statue 100",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip"
+  },
+  "PS - Prison Tower : EXP Statue 5": {
+   "id": 7108021,
+   "region": "Paris Streets",
+   "vanilla": "Experience Statue 100",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip"
+  },
+  "PS - Seer's Hovel : EXP Statue": {
+   "id": 7108022,
+   "region": "Paris Streets",
+   "vanilla": "Experience Statue 100",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip"
+  },
+  "PS - Sewer Reservoir : EXP Statue 1": {
+   "id": 7108023,
+   "region": "Paris Streets",
+   "vanilla": "Experience Statue 100",
+   "cat": "EXPS",
+   "prereq": "Holy Light OR Double Jump OR Whip OR Thorn Whip OR Morning Star OR Vampire Killer OR Tarot : The Artist"
+  },
+  "PS - Street of the Tomb Masons : EXP Statue 1": {
+   "id": 7108024,
+   "region": "Paris Streets",
+   "vanilla": "Experience Statue 100",
+   "cat": "EXPS",
+   "prereq": "Double Jump OR Arcane Whip"
+  },
+  "PS - Street of the Tomb Masons : EXP Statue 2": {
+   "id": 7108025,
+   "region": "Paris Streets",
+   "vanilla": "Experience Statue 100",
+   "cat": "EXPS",
+   "prereq": "Double Jump OR Arcane Whip"
+  },
+  "PS - Street of the Tomb Masons : EXP Statue 3": {
+   "id": 7108026,
+   "region": "Paris Streets",
+   "vanilla": "Experience Statue 100",
+   "cat": "EXPS",
+   "prereq": "Smash"
+  },
+  "PS - Street of the Tomb Masons : EXP Statue 4": {
+   "id": 7108027,
+   "region": "Paris Streets",
+   "vanilla": "Experience Statue 100",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip OR Double Jump"
+  },
+  "PS - Upper Tower : EXP Statue": {
+   "id": 7108028,
+   "region": "Paris Streets",
+   "vanilla": "Experience Statue 100",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip"
+  },
+  "PS - Bank of the River Seine : Starting Relic (DLC)": {
+   "id": 7101042,
+   "region": "Paris Streets (Start)",
+   "vanilla": "Family's Grave",
+   "cat": "RELIC",
+   "prereq": "Nothing extra"
+  },
+  "PS - Bank of the River Seine : Starting Weapon": {
+   "id": 7102005,
+   "region": "Paris Streets (Start)",
+   "vanilla": "Longsword",
+   "cat": "WEAPON",
+   "prereq": "Nothing extra"
+  },
+  "PS - Bank of the River Seine : Starting Clue": {
+   "id": 7103001,
+   "region": "Paris Streets (Start)",
+   "vanilla": "The Cursed Clue",
+   "cat": "CLUE",
+   "prereq": "Nothing extra"
+  },
+  "PS - Path of the Rat : Ghost": {
+   "id": 7103003,
+   "region": "Paris Streets (Start)",
+   "vanilla": "The Fallen First Clue",
+   "cat": "CLUE",
+   "prereq": "Nothing extra"
+  },
+  "PS - Ruined Market : Ghost": {
+   "id": 7103004,
+   "region": "Paris Streets (Start)",
+   "vanilla": "The Fallen Second Clue",
+   "cat": "CLUE",
+   "prereq": "Nothing extra"
+  },
+  "PS - Bank of the River Seine : Starting Tarot Card": {
+   "id": 7104001,
+   "region": "Paris Streets (Start)",
+   "vanilla": "Tarot : The Cursed",
+   "cat": "TAROT",
+   "prereq": "Nothing extra"
+  },
+  "PS - Gate of the Catacombs : Leon Belmont Absorbed - Tarot": {
+   "id": 7104003,
+   "region": "Paris Streets (Start)",
+   "vanilla": "Tarot : The Fallen",
+   "cat": "TAROT",
+   "prereq": "Nothing extra"
+  },
+  "PS - Undercity : Brave Heart Fragment": {
+   "id": 7105001,
+   "region": "Paris Streets (Start)",
+   "vanilla": "Brave Heart Fragment",
+   "cat": "AUGMENTATION",
+   "prereq": "(Double Jump AND Holy Light) OR (Arcane Whip AND Holy Light) OR (Aerial Rush AND Holy Light)"
+  },
+  "PS - Sewer Reservoir : ATK Book": {
+   "id": 7105049,
+   "region": "Paris Streets (Start)",
+   "vanilla": "ATK Book",
+   "cat": "AUGMENTATION",
+   "prereq": "Arcane Whip OR (Aerial Rush AND Double Jump)"
+  },
+  "PS - Abandoned Sewers : DEF Book": {
+   "id": 7105063,
+   "region": "Paris Streets (Start)",
+   "vanilla": "DEF Book",
+   "cat": "AUGMENTATION",
+   "prereq": "(Double Jump AND Holy Light) OR (Arcane Whip AND Holy Light)"
+  },
+  "PS - Ruined Market : DEF Book": {
+   "id": 7105064,
+   "region": "Paris Streets (Start)",
+   "vanilla": "DEF Book",
+   "cat": "AUGMENTATION",
+   "prereq": "Double Jump OR Aerial Rush OR Arcane Whip"
+  },
+  "PS - Gate of the Catacombs : Leon Belmont Absorbed - Key": {
+   "id": 7107001,
+   "region": "Paris Streets (Start)",
+   "vanilla": "The Fallen's Key",
+   "cat": "KIS",
+   "prereq": "Nothing extra"
+  },
+  "PS - Gate of the Catacombs : Leon Belmont Absorbed - Skill": {
+   "id": 7107006,
+   "region": "Paris Streets (Start)",
+   "vanilla": "Arcane Whip",
+   "cat": "KIS",
+   "prereq": "Nothing extra"
+  },
+  "PS - Abandoned Sewers : EXP Statue 1": {
+   "id": 7108001,
+   "region": "Paris Streets (Start)",
+   "vanilla": "Experience Statue 100",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip OR Double Jump"
+  },
+  "PS - Abandoned Sewers : EXP Statue 2": {
+   "id": 7108002,
+   "region": "Paris Streets (Start)",
+   "vanilla": "Experience Statue 100",
+   "cat": "EXPS",
+   "prereq": "Double Jump OR Arcane Whip"
+  },
+  "PS - Central Sewer Drain : EXP Statue": {
+   "id": 7108003,
+   "region": "Paris Streets (Start)",
+   "vanilla": "Experience Statue 100",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "PS - Path of the Rat : EXP Statue": {
+   "id": 7108004,
+   "region": "Paris Streets (Start)",
+   "vanilla": "Experience Statue 100",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "PS - Ruined Market : EXP Statue": {
+   "id": 7108005,
+   "region": "Paris Streets (Start)",
+   "vanilla": "Experience Statue 100",
+   "cat": "EXPS",
+   "prereq": "Nothing extra"
+  },
+  "PS - Sewer Reservoir : EXP Statue 2": {
+   "id": 7108006,
+   "region": "Paris Streets (Start)",
+   "vanilla": "Experience Statue 100",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip OR Double Jump"
+  },
+  "PS - Undercity : EXP Statue": {
+   "id": 7108007,
+   "region": "Paris Streets (Start)",
+   "vanilla": "Experience Statue 100",
+   "cat": "EXPS",
+   "prereq": "Arcane Whip OR (Double Jump AND Holy Light) OR Double Jump"
+  },
+  "WOM - Cursed Flame 1": {
+   "id": 7106001,
+   "region": "Works of Mercy (virtual)",
+   "vanilla": "WOM Cursed Flame",
+   "cat": "WOMU",
+   "prereq": "Tarot : The Cursed"
+  },
+  "WOM - Absolution 1": {
+   "id": 7106002,
+   "region": "Works of Mercy (virtual)",
+   "vanilla": "WOM Absolution",
+   "cat": "WOMU",
+   "prereq": "Tarot : The Self"
+  },
+  "WOM - Absolution 2": {
+   "id": 7106003,
+   "region": "Works of Mercy (virtual)",
+   "vanilla": "WOM Absolution",
+   "cat": "WOMU",
+   "prereq": "Tarot : The Self AND Region: Master's Quarter AND Region: Clock Tower (Upper) AND Region: Hall of Mirrors AND Region: Catacombs of Paris AND Region: Notre-Dame"
+  },
+  "WOM - Absolution 3": {
+   "id": 7106004,
+   "region": "Works of Mercy (virtual)",
+   "vanilla": "WOM Absolution",
+   "cat": "WOMU",
+   "prereq": "Tarot : The Self"
+  },
+  "WOM - Holy Cross 1": {
+   "id": 7106005,
+   "region": "Works of Mercy (virtual)",
+   "vanilla": "WOM Holy Cross",
+   "cat": "WOMU",
+   "prereq": "Tarot : The Fallen AND ((3 of: Whip, Thorn Whip, Morning Star, Vampire Killer) OR 3 x Progressive Whip)"
+  },
+  "WOM - Holy Cross 2": {
+   "id": 7106006,
+   "region": "Works of Mercy (virtual)",
+   "vanilla": "WOM Holy Cross",
+   "cat": "WOMU",
+   "prereq": "Tarot : The Fallen"
+  },
+  "WOM - Holy Cross 3": {
+   "id": 7106007,
+   "region": "Works of Mercy (virtual)",
+   "vanilla": "WOM Holy Cross",
+   "cat": "WOMU",
+   "prereq": "Tarot : The Fallen AND ((1 of: Whip, Thorn Whip, Morning Star, Vampire Killer) OR 1 x Progressive Whip)"
+  },
+  "WOM - Infernal Pyre 1": {
+   "id": 7106008,
+   "region": "Works of Mercy (virtual)",
+   "vanilla": "WOM Infernal Pyre",
+   "cat": "WOMU",
+   "prereq": "Tarot : The Warrior AND Holy Light"
+  },
+  "WOM - Infernal Pyre 2": {
+   "id": 7106009,
+   "region": "Works of Mercy (virtual)",
+   "vanilla": "WOM Infernal Pyre",
+   "cat": "WOMU",
+   "prereq": "Tarot : The Warrior AND Region: Notre-Dame"
+  },
+  "WOM - Infernal Pyre 3": {
+   "id": 7106010,
+   "region": "Works of Mercy (virtual)",
+   "vanilla": "WOM Infernal Pyre",
+   "cat": "WOMU",
+   "prereq": "Tarot : The Warrior"
+  },
+  "WOM - Petrifying Gaze 1": {
+   "id": 7106011,
+   "region": "Works of Mercy (virtual)",
+   "vanilla": "WOM Petrifying Gaze",
+   "cat": "WOMU",
+   "prereq": "Tarot : The Prophetess"
+  },
+  "WOM - Petrifying Gaze 2": {
+   "id": 7106012,
+   "region": "Works of Mercy (virtual)",
+   "vanilla": "WOM Petrifying Gaze",
+   "cat": "WOMU",
+   "prereq": "Tarot : The Prophetess"
+  },
+  "WOM - Fist of Talos 1": {
+   "id": 7106013,
+   "region": "Works of Mercy (virtual)",
+   "vanilla": "WOM Fist of Talos",
+   "cat": "WOMU",
+   "prereq": "Tarot : The Builder"
+  },
+  "WOM - Fist of Talos 2": {
+   "id": 7106014,
+   "region": "Works of Mercy (virtual)",
+   "vanilla": "WOM Fist of Talos",
+   "cat": "WOMU",
+   "prereq": "Tarot : The Builder"
+  },
+  "WOM - Fist of Talos 3": {
+   "id": 7106015,
+   "region": "Works of Mercy (virtual)",
+   "vanilla": "WOM Fist of Talos",
+   "cat": "WOMU",
+   "prereq": "Tarot : The Builder AND Smash"
+  },
+  "WOM - Masterpiece 1": {
+   "id": 7106016,
+   "region": "Works of Mercy (virtual)",
+   "vanilla": "WOM Masterpiece",
+   "cat": "WOMU",
+   "prereq": "Tarot : The Artist"
+  },
+  "WOM - Masterpiece 2": {
+   "id": 7106017,
+   "region": "Works of Mercy (virtual)",
+   "vanilla": "WOM Masterpiece",
+   "cat": "WOMU",
+   "prereq": "Tarot : The Artist"
+  },
+  "WOM - Masterpiece 3": {
+   "id": 7106018,
+   "region": "Works of Mercy (virtual)",
+   "vanilla": "WOM Masterpiece",
+   "cat": "WOMU",
+   "prereq": "Tarot : The Artist AND All of region: Main Hall"
+  },
+  "WOM - Blood Spikes 1": {
+   "id": 7106019,
+   "region": "Works of Mercy (virtual)",
+   "vanilla": "WOM Blood Spikes",
+   "cat": "WOMU",
+   "prereq": "Tarot : The Occultist"
+  },
+  "WOM - Blood Spikes 2": {
+   "id": 7106020,
+   "region": "Works of Mercy (virtual)",
+   "vanilla": "WOM Blood Spikes",
+   "cat": "WOMU",
+   "prereq": "Tarot : The Occultist AND ((2 of: Pair of Longswords, Rapiers, Almace and Hauteclaire, War and Famine) OR 2 x Progressive Dual Blades)"
+  },
+  "WOM - Blood Spikes 3": {
+   "id": 7106021,
+   "region": "Works of Mercy (virtual)",
+   "vanilla": "WOM Blood Spikes",
+   "cat": "WOMU",
+   "prereq": "Tarot : The Occultist"
+  },
+  "WOM - Soul Harvest 1": {
+   "id": 7106022,
+   "region": "Works of Mercy (virtual)",
+   "vanilla": "WOM Soul Harvest",
+   "cat": "WOMU",
+   "prereq": "Tarot : The Shadow AND Region: Notre-Dame"
+  },
+  "WOM - Soul Harvest 2": {
+   "id": 7106023,
+   "region": "Works of Mercy (virtual)",
+   "vanilla": "WOM Soul Harvest",
+   "cat": "WOMU",
+   "prereq": "Tarot : The Shadow"
+  },
+  "WOM - Soul Harvest 3": {
+   "id": 7106024,
+   "region": "Works of Mercy (virtual)",
+   "vanilla": "WOM Soul Harvest",
+   "cat": "WOMU",
+   "prereq": "Tarot : The Shadow"
+  },
+  "WOM - Wheel of Chaos 1": {
+   "id": 7106025,
+   "region": "Works of Mercy (virtual)",
+   "vanilla": "WOM Wheel of Chaos",
+   "cat": "WOMU",
+   "prereq": "Tarot : The Miser"
+  },
+  "WOM - Wheel of Chaos 2": {
+   "id": 7106026,
+   "region": "Works of Mercy (virtual)",
+   "vanilla": "WOM Wheel of Chaos",
+   "cat": "WOMU",
+   "prereq": "Tarot : The Miser"
+  },
+  "WOM - Wheel of Chaos 3": {
+   "id": 7106027,
+   "region": "Works of Mercy (virtual)",
+   "vanilla": "WOM Wheel of Chaos",
+   "cat": "WOMU",
+   "prereq": "Tarot : The Miser"
+  },
+  "WOM - Freezing Path 1": {
+   "id": 7106028,
+   "region": "Works of Mercy (virtual)",
+   "vanilla": "WOM Freezing Path",
+   "cat": "WOMU",
+   "prereq": "Tarot : The Whisperer"
+  },
+  "WOM - Freezing Path 2": {
+   "id": 7106029,
+   "region": "Works of Mercy (virtual)",
+   "vanilla": "WOM Freezing Path",
+   "cat": "WOMU",
+   "prereq": "Tarot : The Whisperer"
+  },
+  "WOM - Chronomantic Dive 1": {
+   "id": 7106030,
+   "region": "Works of Mercy (virtual)",
+   "vanilla": "WOM Chronomantic Dive",
+   "cat": "WOMU",
+   "prereq": "Tarot : The Zealot"
+  },
+  "WOM - Chronomantic Dive 2": {
+   "id": 7106031,
+   "region": "Works of Mercy (virtual)",
+   "vanilla": "WOM Chronomantic Dive",
+   "cat": "WOMU",
+   "prereq": "Tarot : The Zealot AND All of region: Clock Tower AND All of region: Clock Tower (Upper)"
+  },
+  "WOM - Life Drain 1": {
+   "id": 7106032,
+   "region": "Works of Mercy (virtual)",
+   "vanilla": "WOM Life Drain",
+   "cat": "WOMU",
+   "prereq": "Tarot : The Temptress"
+  },
+  "WOM - Life Drain 2": {
+   "id": 7106033,
+   "region": "Works of Mercy (virtual)",
+   "vanilla": "WOM Life Drain",
+   "cat": "WOMU",
+   "prereq": "Tarot : The Temptress AND All of region: Hall of Mirrors"
+  },
+  "WOM - Life Drain 3": {
+   "id": 7106034,
+   "region": "Works of Mercy (virtual)",
+   "vanilla": "WOM Life Drain",
+   "cat": "WOMU",
+   "prereq": "Tarot : The Temptress"
+  },
+  "WOM - Stained-Glass Shield 1": {
+   "id": 7106035,
+   "region": "Works of Mercy (virtual)",
+   "vanilla": "WOM Stained-Glass Shield",
+   "cat": "WOMU",
+   "prereq": "Tarot : The Brittle King"
+  },
+  "WOM - Stained-Glass Shield 2": {
+   "id": 7106036,
+   "region": "Works of Mercy (virtual)",
+   "vanilla": "WOM Stained-Glass Shield",
+   "cat": "WOMU",
+   "prereq": "Tarot : The Brittle King"
+  },
+  "WOM - Stained-Glass Shield 3": {
+   "id": 7106037,
+   "region": "Works of Mercy (virtual)",
+   "vanilla": "WOM Stained-Glass Shield",
+   "cat": "WOMU",
+   "prereq": "Tarot : The Brittle King"
+  },
+  "WOM - Chains of Justice 1": {
+   "id": 7106038,
+   "region": "Works of Mercy (virtual)",
+   "vanilla": "WOM Chains of Justice",
+   "cat": "WOMU",
+   "prereq": "Tarot : The Judge"
+  },
+  "WOM - Chains of Justice 2": {
+   "id": 7106039,
+   "region": "Works of Mercy (virtual)",
+   "vanilla": "WOM Chains of Justice",
+   "cat": "WOMU",
+   "prereq": "Tarot : The Judge"
+  },
+  "WOM - Chains of Justice 3": {
+   "id": 7106040,
+   "region": "Works of Mercy (virtual)",
+   "vanilla": "WOM Chains of Justice",
+   "cat": "WOMU",
+   "prereq": "Tarot : The Judge AND 20 x Brave Heart Fragment AND 20 x Wise Heart Fragment"
+  },
+  "WOM - Mirror Walk 1": {
+   "id": 7106041,
+   "region": "Works of Mercy (virtual)",
+   "vanilla": "WOM Mirror Walk",
+   "cat": "WOMU",
+   "prereq": "Tarot : The Sage AND Region: Master's Quarter AND Region: Paris Streets AND Region: Holy Innocents' Cemetery AND Region: Catacombs of Paris AND Region: Main Hall AND Region: Library AND Region: Hall of Mirrors AND Region: Notre-Dame AND Region: Clock Tower"
+  },
+  "WOM - Mirror Walk 2": {
+   "id": 7106042,
+   "region": "Works of Mercy (virtual)",
+   "vanilla": "WOM Mirror Walk",
+   "cat": "WOMU",
+   "prereq": "Tarot : The Sage"
+  },
+  "WOM - Mirror Walk 3": {
+   "id": 7106043,
+   "region": "Works of Mercy (virtual)",
+   "vanilla": "WOM Mirror Walk",
+   "cat": "WOMU",
+   "prereq": "Tarot : The Sage"
+  }
+ },
+ "endings": {
+  "Bad Ending": {
+   "region": "Master's Quarter (Bad Ending)"
+  },
+  "Neutral Ending": {
+   "region": "Master's Quarter"
+  },
+  "True Ending": {
+   "region": "Master's Quarter"
+  }
+ },
+ "items": {
+  "Abyssal Eye": {
+   "id": 7001001,
+   "cls": "useful",
+   "cat": "RELIC",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Banshee's Wall": {
+   "id": 7001002,
+   "cls": "useful",
+   "cat": "RELIC",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Beelzebub's Seal": {
+   "id": 7001003,
+   "cls": "useful",
+   "cat": "RELIC",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Blackened Heart": {
+   "id": 7001004,
+   "cls": "useful",
+   "cat": "RELIC",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Blood Vial": {
+   "id": 7001005,
+   "cls": "useful",
+   "cat": "RELIC",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Crypt Key": {
+   "id": 7001006,
+   "cls": "useful",
+   "cat": "RELIC",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Crystallized Blood": {
+   "id": 7001007,
+   "cls": "useful",
+   "cat": "RELIC",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Cursed Coin": {
+   "id": 7001008,
+   "cls": "useful",
+   "cat": "RELIC",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Dark Sigil": {
+   "id": 7001009,
+   "cls": "useful",
+   "cat": "RELIC",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Dusk Amulet": {
+   "id": 7001010,
+   "cls": "useful",
+   "cat": "RELIC",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Ebony Claw": {
+   "id": 7001011,
+   "cls": "useful",
+   "cat": "RELIC",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Eldritch Talisman": {
+   "id": 7001012,
+   "cls": "useful",
+   "cat": "RELIC",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Forsaken Ring": {
+   "id": 7001013,
+   "cls": "useful",
+   "cat": "RELIC",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Ghostly Pendant": {
+   "id": 7001014,
+   "cls": "useful",
+   "cat": "RELIC",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Gloomstone": {
+   "id": 7001015,
+   "cls": "useful",
+   "cat": "RELIC",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Grim Token": {
+   "id": 7001016,
+   "cls": "useful",
+   "cat": "RELIC",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Haunting Relic": {
+   "id": 7001017,
+   "cls": "useful",
+   "cat": "RELIC",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Hollow Bone": {
+   "id": 7001018,
+   "cls": "useful",
+   "cat": "RELIC",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Infernal Medallion": {
+   "id": 7001019,
+   "cls": "useful",
+   "cat": "RELIC",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Lich's Mark": {
+   "id": 7001020,
+   "cls": "useful",
+   "cat": "RELIC",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Midnight Tear": {
+   "id": 7001021,
+   "cls": "useful",
+   "cat": "RELIC",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Moonlit Shard": {
+   "id": 7001022,
+   "cls": "useful",
+   "cat": "RELIC",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Mourning Bead": {
+   "id": 7001023,
+   "cls": "useful",
+   "cat": "RELIC",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Necro Charm": {
+   "id": 7001024,
+   "cls": "useful",
+   "cat": "RELIC",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Nightshade": {
+   "id": 7001025,
+   "cls": "useful",
+   "cat": "RELIC",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Obsidian Fang": {
+   "id": 7001026,
+   "cls": "useful",
+   "cat": "RELIC",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Pale Thorn": {
+   "id": 7001027,
+   "cls": "useful",
+   "cat": "RELIC",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Phantom Ring": {
+   "id": 7001028,
+   "cls": "useful",
+   "cat": "RELIC",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Raven's Feather": {
+   "id": 7001029,
+   "cls": "useful",
+   "cat": "RELIC",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Revenant's Shard": {
+   "id": 7001030,
+   "cls": "useful",
+   "cat": "RELIC",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Sand Charm": {
+   "id": 7001031,
+   "cls": "useful",
+   "cat": "RELIC",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Shadow Veil": {
+   "id": 7001032,
+   "cls": "useful",
+   "cat": "RELIC",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Sinister Rune": {
+   "id": 7001033,
+   "cls": "useful",
+   "cat": "RELIC",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Soul Fragment": {
+   "id": 7001034,
+   "cls": "useful",
+   "cat": "RELIC",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Specter's Whisper": {
+   "id": 7001035,
+   "cls": "useful",
+   "cat": "RELIC",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Twilight Gem": {
+   "id": 7001036,
+   "cls": "useful",
+   "cat": "RELIC",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Vampire Fang": {
+   "id": 7001037,
+   "cls": "useful",
+   "cat": "RELIC",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Vile Trinket": {
+   "id": 7001038,
+   "cls": "useful",
+   "cat": "RELIC",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Witch's Brew": {
+   "id": 7001039,
+   "cls": "useful",
+   "cat": "RELIC",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Witch's Knot": {
+   "id": 7001040,
+   "cls": "useful",
+   "cat": "RELIC",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Wraith's Tear": {
+   "id": 7001041,
+   "cls": "useful",
+   "cat": "RELIC",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Family's Grave": {
+   "id": 7001042,
+   "cls": "useful",
+   "cat": "RELIC",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Whip": {
+   "id": 7002001,
+   "cls": "progression",
+   "cat": "WEAPON",
+   "count": 1,
+   "group": "Whip",
+   "tier": 1
+  },
+  "Thorn Whip": {
+   "id": 7002002,
+   "cls": "progression",
+   "cat": "WEAPON",
+   "count": 1,
+   "group": "Whip",
+   "tier": 2
+  },
+  "Morning Star": {
+   "id": 7002003,
+   "cls": "progression",
+   "cat": "WEAPON",
+   "count": 1,
+   "group": "Whip",
+   "tier": 3
+  },
+  "Vampire Killer": {
+   "id": 7002004,
+   "cls": "progression",
+   "cat": "WEAPON",
+   "count": 1,
+   "group": "Whip",
+   "tier": 4
+  },
+  "Longsword": {
+   "id": 7002005,
+   "cls": "useful",
+   "cat": "WEAPON",
+   "count": 1,
+   "group": "OHSword",
+   "tier": 1
+  },
+  "Bastard Sword": {
+   "id": 7002006,
+   "cls": "useful",
+   "cat": "WEAPON",
+   "count": 1,
+   "group": "OHSword",
+   "tier": 2
+  },
+  "Joyeuse": {
+   "id": 7002007,
+   "cls": "useful",
+   "cat": "WEAPON",
+   "count": 1,
+   "group": "OHSword",
+   "tier": 3
+  },
+  "Valmanway": {
+   "id": 7002008,
+   "cls": "useful",
+   "cat": "WEAPON",
+   "count": 1,
+   "group": "OHSword",
+   "tier": 4
+  },
+  "Burnt Sword of Fierbois": {
+   "id": 7002009,
+   "cls": "useful",
+   "cat": "WEAPON",
+   "count": 1,
+   "group": "THSword",
+   "tier": 1
+  },
+  "Claymore": {
+   "id": 7002010,
+   "cls": "useful",
+   "cat": "WEAPON",
+   "count": 1,
+   "group": "THSword",
+   "tier": 2
+  },
+  "Durandal": {
+   "id": 7002011,
+   "cls": "useful",
+   "cat": "WEAPON",
+   "count": 1,
+   "group": "THSword",
+   "tier": 3
+  },
+  "Excalibur": {
+   "id": 7002012,
+   "cls": "useful",
+   "cat": "WEAPON",
+   "count": 1,
+   "group": "THSword",
+   "tier": 4
+  },
+  "Pair of Longswords": {
+   "id": 7002013,
+   "cls": "progression",
+   "cat": "WEAPON",
+   "count": 1,
+   "group": "Dual Blades",
+   "tier": 1
+  },
+  "Rapiers": {
+   "id": 7002014,
+   "cls": "progression",
+   "cat": "WEAPON",
+   "count": 1,
+   "group": "Dual Blades",
+   "tier": 2
+  },
+  "Almace and Hauteclaire": {
+   "id": 7002015,
+   "cls": "progression",
+   "cat": "WEAPON",
+   "count": 1,
+   "group": "Dual Blades",
+   "tier": 3
+  },
+  "War and Famine": {
+   "id": 7002016,
+   "cls": "progression",
+   "cat": "WEAPON",
+   "count": 1,
+   "group": "Dual Blades",
+   "tier": 4
+  },
+  "Lance": {
+   "id": 7002017,
+   "cls": "useful",
+   "cat": "WEAPON",
+   "count": 1,
+   "group": "Spear",
+   "tier": 1
+  },
+  "Halberd": {
+   "id": 7002018,
+   "cls": "useful",
+   "cat": "WEAPON",
+   "count": 1,
+   "group": "Spear",
+   "tier": 2
+  },
+  "Gungnir": {
+   "id": 7002019,
+   "cls": "useful",
+   "cat": "WEAPON",
+   "count": 1,
+   "group": "Spear",
+   "tier": 3
+  },
+  "Chauve-Souris": {
+   "id": 7002020,
+   "cls": "useful",
+   "cat": "WEAPON",
+   "count": 1,
+   "group": "Spear",
+   "tier": 4
+  },
+  "Cestus": {
+   "id": 7002021,
+   "cls": "useful",
+   "cat": "WEAPON",
+   "count": 1,
+   "group": "Fists",
+   "tier": 1
+  },
+  "Jewel Knuckles": {
+   "id": 7002022,
+   "cls": "useful",
+   "cat": "WEAPON",
+   "count": 1,
+   "group": "Fists",
+   "tier": 2
+  },
+  "Fists of Talos": {
+   "id": 7002023,
+   "cls": "useful",
+   "cat": "WEAPON",
+   "count": 1,
+   "group": "Fists",
+   "tier": 3
+  },
+  "Bernhard's Wrath": {
+   "id": 7002024,
+   "cls": "useful",
+   "cat": "WEAPON",
+   "count": 1,
+   "group": "Fists",
+   "tier": 4
+  },
+  "Rusted Harpe and Aegis": {
+   "id": 7002025,
+   "cls": "useful",
+   "cat": "WEAPON",
+   "count": 1,
+   "group": "Sword and Shield",
+   "tier": 1
+  },
+  "Fleuret and Tower Shield": {
+   "id": 7002026,
+   "cls": "useful",
+   "cat": "WEAPON",
+   "count": 1,
+   "group": "Sword and Shield",
+   "tier": 2
+  },
+  "Arondight and Lancelot's Shield": {
+   "id": 7002027,
+   "cls": "useful",
+   "cat": "WEAPON",
+   "count": 1,
+   "group": "Sword and Shield",
+   "tier": 3
+  },
+  "Alucard's Sword and Shield": {
+   "id": 7002028,
+   "cls": "useful",
+   "cat": "WEAPON",
+   "count": 1,
+   "group": "Sword and Shield",
+   "tier": 4
+  },
+  "Progressive Whip": {
+   "id": 7002029,
+   "cls": "progression",
+   "cat": "WEAPON",
+   "count": 0,
+   "group": "Whip",
+   "tier": null
+  },
+  "Progressive OHSword": {
+   "id": 7002030,
+   "cls": "useful",
+   "cat": "WEAPON",
+   "count": 0,
+   "group": "OHSword",
+   "tier": null
+  },
+  "Progressive THSword": {
+   "id": 7002031,
+   "cls": "useful",
+   "cat": "WEAPON",
+   "count": 0,
+   "group": "THSword",
+   "tier": null
+  },
+  "Progressive Dual Blades": {
+   "id": 7002032,
+   "cls": "progression",
+   "cat": "WEAPON",
+   "count": 0,
+   "group": "Dual Blades",
+   "tier": null
+  },
+  "Progressive Spear": {
+   "id": 7002033,
+   "cls": "useful",
+   "cat": "WEAPON",
+   "count": 0,
+   "group": "Spear",
+   "tier": null
+  },
+  "Progressive Fists": {
+   "id": 7002034,
+   "cls": "useful",
+   "cat": "WEAPON",
+   "count": 0,
+   "group": "Fists",
+   "tier": null
+  },
+  "Progressive Sword and Shield": {
+   "id": 7002035,
+   "cls": "useful",
+   "cat": "WEAPON",
+   "count": 0,
+   "group": "Sword and Shield",
+   "tier": null
+  },
+  "The Cursed Clue": {
+   "id": 7003001,
+   "cls": "filler",
+   "cat": "CLUE",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "The Self Clue": {
+   "id": 7003002,
+   "cls": "filler",
+   "cat": "CLUE",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "The Fallen First Clue": {
+   "id": 7003003,
+   "cls": "filler",
+   "cat": "CLUE",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "The Fallen Second Clue": {
+   "id": 7003004,
+   "cls": "filler",
+   "cat": "CLUE",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "The Warrior First Clue": {
+   "id": 7003005,
+   "cls": "filler",
+   "cat": "CLUE",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "The Warrior Second Clue": {
+   "id": 7003006,
+   "cls": "filler",
+   "cat": "CLUE",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "The Prophetess First Clue": {
+   "id": 7003007,
+   "cls": "filler",
+   "cat": "CLUE",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "The Prophetess Second Clue": {
+   "id": 7003008,
+   "cls": "filler",
+   "cat": "CLUE",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "The Prophetess Third Clue": {
+   "id": 7003009,
+   "cls": "filler",
+   "cat": "CLUE",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "The Prophetess Fourth Clue": {
+   "id": 7003010,
+   "cls": "filler",
+   "cat": "CLUE",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "The Builder First Clue": {
+   "id": 7003011,
+   "cls": "filler",
+   "cat": "CLUE",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "The Builder Second Clue": {
+   "id": 7003012,
+   "cls": "filler",
+   "cat": "CLUE",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "The Artist First Clue": {
+   "id": 7003013,
+   "cls": "filler",
+   "cat": "CLUE",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "The Artist Second Clue": {
+   "id": 7003014,
+   "cls": "filler",
+   "cat": "CLUE",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "The Artist Third Clue": {
+   "id": 7003015,
+   "cls": "filler",
+   "cat": "CLUE",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "The Artist Fourth Clue": {
+   "id": 7003016,
+   "cls": "filler",
+   "cat": "CLUE",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "The Occultist First Clue": {
+   "id": 7003017,
+   "cls": "filler",
+   "cat": "CLUE",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "The Occultist Second Clue": {
+   "id": 7003018,
+   "cls": "filler",
+   "cat": "CLUE",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "The Occultist Third Clue": {
+   "id": 7003019,
+   "cls": "filler",
+   "cat": "CLUE",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "The Occultist Fourth Clue": {
+   "id": 7003020,
+   "cls": "filler",
+   "cat": "CLUE",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "The Occultist Fifth Clue": {
+   "id": 7003021,
+   "cls": "filler",
+   "cat": "CLUE",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "The Shadow First Clue": {
+   "id": 7003022,
+   "cls": "filler",
+   "cat": "CLUE",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "The Shadow Second Clue": {
+   "id": 7003023,
+   "cls": "filler",
+   "cat": "CLUE",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "The Shadow Third Clue": {
+   "id": 7003024,
+   "cls": "filler",
+   "cat": "CLUE",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "The Shadow Fourth Clue": {
+   "id": 7003025,
+   "cls": "filler",
+   "cat": "CLUE",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "The Shadow Fifth Clue": {
+   "id": 7003026,
+   "cls": "filler",
+   "cat": "CLUE",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "The Shadow Sixth Clue": {
+   "id": 7003027,
+   "cls": "filler",
+   "cat": "CLUE",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "The Miser First Clue": {
+   "id": 7003028,
+   "cls": "filler",
+   "cat": "CLUE",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "The Miser Second Clue": {
+   "id": 7003029,
+   "cls": "filler",
+   "cat": "CLUE",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "The Miser Third Clue": {
+   "id": 7003030,
+   "cls": "filler",
+   "cat": "CLUE",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "The Miser Fourth Clue": {
+   "id": 7003031,
+   "cls": "filler",
+   "cat": "CLUE",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "The Whisperer Clue": {
+   "id": 7003032,
+   "cls": "filler",
+   "cat": "CLUE",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "The Zealot Clue": {
+   "id": 7003033,
+   "cls": "filler",
+   "cat": "CLUE",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "The Temptress Clue": {
+   "id": 7003034,
+   "cls": "filler",
+   "cat": "CLUE",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "The Brittle King Clue": {
+   "id": 7003035,
+   "cls": "filler",
+   "cat": "CLUE",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "The Judge Clue": {
+   "id": 7003036,
+   "cls": "filler",
+   "cat": "CLUE",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "The Sage First Clue": {
+   "id": 7003037,
+   "cls": "filler",
+   "cat": "CLUE",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "The Sage Second Clue": {
+   "id": 7003038,
+   "cls": "filler",
+   "cat": "CLUE",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "The Sage Third Clue": {
+   "id": 7003039,
+   "cls": "filler",
+   "cat": "CLUE",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "The Sage Fourth Clue": {
+   "id": 7003040,
+   "cls": "filler",
+   "cat": "CLUE",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Tarot : The Cursed": {
+   "id": 7004001,
+   "cls": "progression",
+   "cat": "TAROT",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Tarot : The Self": {
+   "id": 7004002,
+   "cls": "progression",
+   "cat": "TAROT",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Tarot : The Fallen": {
+   "id": 7004003,
+   "cls": "progression",
+   "cat": "TAROT",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Tarot : The Warrior": {
+   "id": 7004004,
+   "cls": "progression",
+   "cat": "TAROT",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Tarot : The Prophetess": {
+   "id": 7004005,
+   "cls": "progression",
+   "cat": "TAROT",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Tarot : The Builder": {
+   "id": 7004006,
+   "cls": "progression",
+   "cat": "TAROT",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Tarot : The Artist": {
+   "id": 7004007,
+   "cls": "progression",
+   "cat": "TAROT",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Tarot : The Occultist": {
+   "id": 7004008,
+   "cls": "progression",
+   "cat": "TAROT",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Tarot : The Shadow": {
+   "id": 7004009,
+   "cls": "progression",
+   "cat": "TAROT",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Tarot : The Miser": {
+   "id": 7004010,
+   "cls": "progression",
+   "cat": "TAROT",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Tarot : The Whisperer": {
+   "id": 7004011,
+   "cls": "progression",
+   "cat": "TAROT",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Tarot : The Zealot": {
+   "id": 7004012,
+   "cls": "progression",
+   "cat": "TAROT",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Tarot : The Temptress": {
+   "id": 7004013,
+   "cls": "progression",
+   "cat": "TAROT",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Tarot : The Brittle King": {
+   "id": 7004014,
+   "cls": "progression",
+   "cat": "TAROT",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Tarot : The Judge": {
+   "id": 7004015,
+   "cls": "progression",
+   "cat": "TAROT",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Tarot : The Sage": {
+   "id": 7004016,
+   "cls": "progression",
+   "cat": "TAROT",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Brave Heart Fragment": {
+   "id": 7005001,
+   "cls": "progression",
+   "cat": "AUGMENTATION",
+   "count": 24,
+   "group": null,
+   "tier": null
+  },
+  "Wise Heart Fragment": {
+   "id": 7005002,
+   "cls": "progression",
+   "cat": "AUGMENTATION",
+   "count": 24,
+   "group": null,
+   "tier": null
+  },
+  "ATK Book": {
+   "id": 7005003,
+   "cls": "useful",
+   "cat": "AUGMENTATION",
+   "count": 14,
+   "group": null,
+   "tier": null
+  },
+  "DEF Book": {
+   "id": 7005004,
+   "cls": "useful",
+   "cat": "AUGMENTATION",
+   "count": 14,
+   "group": null,
+   "tier": null
+  },
+  "WOM Cursed Flame": {
+   "id": 7006001,
+   "cls": "useful",
+   "cat": "WOMU",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "WOM Absolution": {
+   "id": 7006002,
+   "cls": "useful",
+   "cat": "WOMU",
+   "count": 3,
+   "group": null,
+   "tier": null
+  },
+  "WOM Holy Cross": {
+   "id": 7006003,
+   "cls": "useful",
+   "cat": "WOMU",
+   "count": 3,
+   "group": null,
+   "tier": null
+  },
+  "WOM Infernal Pyre": {
+   "id": 7006004,
+   "cls": "useful",
+   "cat": "WOMU",
+   "count": 3,
+   "group": null,
+   "tier": null
+  },
+  "WOM Petrifying Gaze": {
+   "id": 7006005,
+   "cls": "useful",
+   "cat": "WOMU",
+   "count": 2,
+   "group": null,
+   "tier": null
+  },
+  "WOM Fist of Talos": {
+   "id": 7006006,
+   "cls": "useful",
+   "cat": "WOMU",
+   "count": 3,
+   "group": null,
+   "tier": null
+  },
+  "WOM Masterpiece": {
+   "id": 7006007,
+   "cls": "useful",
+   "cat": "WOMU",
+   "count": 3,
+   "group": null,
+   "tier": null
+  },
+  "WOM Blood Spikes": {
+   "id": 7006008,
+   "cls": "useful",
+   "cat": "WOMU",
+   "count": 3,
+   "group": null,
+   "tier": null
+  },
+  "WOM Soul Harvest": {
+   "id": 7006009,
+   "cls": "useful",
+   "cat": "WOMU",
+   "count": 3,
+   "group": null,
+   "tier": null
+  },
+  "WOM Wheel of Chaos": {
+   "id": 7006010,
+   "cls": "useful",
+   "cat": "WOMU",
+   "count": 3,
+   "group": null,
+   "tier": null
+  },
+  "WOM Freezing Path": {
+   "id": 7006011,
+   "cls": "useful",
+   "cat": "WOMU",
+   "count": 2,
+   "group": null,
+   "tier": null
+  },
+  "WOM Chronomantic Dive": {
+   "id": 7006012,
+   "cls": "useful",
+   "cat": "WOMU",
+   "count": 2,
+   "group": null,
+   "tier": null
+  },
+  "WOM Life Drain": {
+   "id": 7006013,
+   "cls": "useful",
+   "cat": "WOMU",
+   "count": 3,
+   "group": null,
+   "tier": null
+  },
+  "WOM Stained-Glass Shield": {
+   "id": 7006014,
+   "cls": "useful",
+   "cat": "WOMU",
+   "count": 3,
+   "group": null,
+   "tier": null
+  },
+  "WOM Chains of Justice": {
+   "id": 7006015,
+   "cls": "useful",
+   "cat": "WOMU",
+   "count": 3,
+   "group": null,
+   "tier": null
+  },
+  "WOM Mirror Walk": {
+   "id": 7006016,
+   "cls": "useful",
+   "cat": "WOMU",
+   "count": 3,
+   "group": null,
+   "tier": null
+  },
+  "The Fallen's Key": {
+   "id": 7007001,
+   "cls": "progression",
+   "cat": "KIS",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "The Warrior's Key": {
+   "id": 7007002,
+   "cls": "progression",
+   "cat": "KIS",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "The Prophetess's Key": {
+   "id": 7007003,
+   "cls": "progression",
+   "cat": "KIS",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Brauner's Paintbrush": {
+   "id": 7007004,
+   "cls": "progression",
+   "cat": "KIS",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Ferryman's Obol": {
+   "id": 7007005,
+   "cls": "progression",
+   "cat": "KIS",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Arcane Whip": {
+   "id": 7007006,
+   "cls": "progression",
+   "cat": "KIS",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Holy Light": {
+   "id": 7007007,
+   "cls": "progression",
+   "cat": "KIS",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Aerial Rush": {
+   "id": 7007008,
+   "cls": "progression",
+   "cat": "KIS",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Smash": {
+   "id": 7007009,
+   "cls": "progression",
+   "cat": "KIS",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Double Jump": {
+   "id": 7007010,
+   "cls": "progression",
+   "cat": "KIS",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Virtue of Courage": {
+   "id": 7007011,
+   "cls": "progression",
+   "cat": "KIS",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Virtue of Temperance": {
+   "id": 7007012,
+   "cls": "progression",
+   "cat": "KIS",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Virtue of Justice": {
+   "id": 7007013,
+   "cls": "progression",
+   "cat": "KIS",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Virtue of Prudence": {
+   "id": 7007014,
+   "cls": "progression",
+   "cat": "KIS",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Progressive Virtue": {
+   "id": 7007015,
+   "cls": "progression",
+   "cat": "KIS",
+   "count": 0,
+   "group": null,
+   "tier": null
+  },
+  "The Shadow Confronted": {
+   "id": 7007016,
+   "cls": "progression",
+   "cat": "KIS",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Oozing Eye": {
+   "id": 7007018,
+   "cls": "progression",
+   "cat": "KIS",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Trembling Eye": {
+   "id": 7007019,
+   "cls": "progression",
+   "cat": "KIS",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Thrilling Eye": {
+   "id": 7007020,
+   "cls": "progression",
+   "cat": "KIS",
+   "count": 1,
+   "group": null,
+   "tier": null
+  },
+  "Experience Statue 100": {
+   "id": 7008001,
+   "cls": "filler",
+   "cat": "EXPS",
+   "count": 28,
+   "group": null,
+   "tier": null
+  },
+  "Experience Statue 150": {
+   "id": 7008002,
+   "cls": "filler",
+   "cat": "EXPS",
+   "count": 15,
+   "group": null,
+   "tier": null
+  },
+  "Experience Statue 200": {
+   "id": 7008003,
+   "cls": "filler",
+   "cat": "EXPS",
+   "count": 20,
+   "group": null,
+   "tier": null
+  },
+  "Experience Statue 250": {
+   "id": 7008004,
+   "cls": "filler",
+   "cat": "EXPS",
+   "count": 21,
+   "group": null,
+   "tier": null
+  },
+  "Experience Statue 300": {
+   "id": 7008005,
+   "cls": "filler",
+   "cat": "EXPS",
+   "count": 49,
+   "group": null,
+   "tier": null
+  },
+  "Experience Statue 350": {
+   "id": 7008006,
+   "cls": "filler",
+   "cat": "EXPS",
+   "count": 14,
+   "group": null,
+   "tier": null
+  },
+  "Burn Trap": {
+   "id": 7009001,
+   "cls": "trap",
+   "cat": "TRAP",
+   "count": 0,
+   "group": null,
+   "tier": null
+  },
+  "Bleed Trap": {
+   "id": 7009002,
+   "cls": "trap",
+   "cat": "TRAP",
+   "count": 0,
+   "group": null,
+   "tier": null
+  },
+  "Petrify Trap": {
+   "id": 7009003,
+   "cls": "trap",
+   "cat": "TRAP",
+   "count": 0,
+   "group": null,
+   "tier": null
+  },
+  "Turned to Gold Trap": {
+   "id": 7009004,
+   "cls": "trap",
+   "cat": "TRAP",
+   "count": 0,
+   "group": null,
+   "tier": null
+  },
+  "Stun Trap": {
+   "id": 7009005,
+   "cls": "trap",
+   "cat": "TRAP",
+   "count": 0,
+   "group": null,
+   "tier": null
+  },
+  "Plague Trap": {
+   "id": 7009006,
+   "cls": "trap",
+   "cat": "TRAP",
+   "count": 0,
+   "group": null,
+   "tier": null
+  }
+ },
+ "connections": [
+  [
+   "Menu",
+   "Paris Streets (Start)",
+   [
+    "true"
+   ]
+  ],
+  [
+   "Paris Streets (Start)",
+   "Paris Streets",
+   [
+    "or",
+    [
+     [
+      "item",
+      "Arcane Whip",
+      1
+     ],
+     [
+      "item",
+      "Double Jump",
+      1
+     ]
+    ]
+   ]
+  ],
+  [
+   "Paris Streets",
+   "Holy Innocents' Cemetery",
+   [
+    "or",
+    [
+     [
+      "item",
+      "Arcane Whip",
+      1
+     ],
+     [
+      "item",
+      "Double Jump",
+      1
+     ]
+    ]
+   ]
+  ],
+  [
+   "Paris Streets",
+   "Catacombs of Paris (Entrance)",
+   [
+    "and",
+    [
+     [
+      "item",
+      "The Fallen's Key",
+      1
+     ],
+     [
+      "item",
+      "The Warrior's Key",
+      1
+     ],
+     [
+      "item",
+      "The Prophetess's Key",
+      1
+     ]
+    ]
+   ]
+  ],
+  [
+   "Catacombs of Paris (Entrance)",
+   "Catacombs of Paris",
+   [
+    "and",
+    [
+     [
+      "item",
+      "Arcane Whip",
+      1
+     ],
+     [
+      "item",
+      "Holy Light",
+      1
+     ]
+    ]
+   ]
+  ],
+  [
+   "Catacombs of Paris",
+   "Mammon's Lair",
+   [
+    "and",
+    [
+     [
+      "item",
+      "Oozing Eye",
+      1
+     ],
+     [
+      "item",
+      "Trembling Eye",
+      1
+     ],
+     [
+      "item",
+      "Thrilling Eye",
+      1
+     ]
+    ]
+   ]
+  ],
+  [
+   "Catacombs of Paris",
+   "Ferryman's Wharf",
+   [
+    "item",
+    "The Shadow Confronted",
+    1
+   ]
+  ],
+  [
+   "Paris Streets",
+   "Main Hall",
+   [
+    "and",
+    [
+     [
+      "item",
+      "Arcane Whip",
+      1
+     ],
+     [
+      "item",
+      "The Shadow Confronted",
+      1
+     ]
+    ]
+   ]
+  ],
+  [
+   "Main Hall",
+   "Library",
+   [
+    "true"
+   ]
+  ],
+  [
+   "Main Hall",
+   "Clock Tower",
+   [
+    "true"
+   ]
+  ],
+  [
+   "Clock Tower",
+   "Clock Tower (Upper)",
+   [
+    "and",
+    [
+     [
+      "item",
+      "Tarot : The Shadow",
+      1
+     ],
+     [
+      "item",
+      "Arcane Whip",
+      1
+     ],
+     [
+      "item",
+      "Double Jump",
+      1
+     ],
+     [
+      "item",
+      "Smash",
+      1
+     ],
+     [
+      "item",
+      "Aerial Rush",
+      1
+     ]
+    ]
+   ]
+  ],
+  [
+   "Main Hall",
+   "Notre-Dame",
+   [
+    "and",
+    [
+     [
+      "item",
+      "Brauner's Paintbrush",
+      1
+     ],
+     [
+      "item",
+      "Tarot : The Artist",
+      1
+     ],
+     [
+      "item",
+      "Arcane Whip",
+      1
+     ],
+     [
+      "item",
+      "Holy Light",
+      1
+     ],
+     [
+      "item",
+      "Smash",
+      1
+     ],
+     [
+      "item",
+      "Aerial Rush",
+      1
+     ]
+    ]
+   ]
+  ],
+  [
+   "Main Hall",
+   "Hall of Mirrors",
+   [
+    "and",
+    [
+     [
+      "item",
+      "Brauner's Paintbrush",
+      1
+     ],
+     [
+      "item",
+      "Tarot : The Artist",
+      1
+     ],
+     [
+      "item",
+      "Arcane Whip",
+      1
+     ],
+     [
+      "item",
+      "Holy Light",
+      1
+     ],
+     [
+      "item",
+      "Smash",
+      1
+     ],
+     [
+      "item",
+      "Aerial Rush",
+      1
+     ],
+     [
+      "or",
+      [
+       [
+        "item",
+        "Double Jump",
+        1
+       ],
+       [
+        "item",
+        "Aerial Rush",
+        1
+       ],
+       [
+        "item",
+        "Whip",
+        1
+       ],
+       [
+        "item",
+        "Thorn Whip",
+        1
+       ],
+       [
+        "item",
+        "Morning Star",
+        1
+       ],
+       [
+        "item",
+        "Vampire Killer",
+        1
+       ]
+      ]
+     ]
+    ]
+   ]
+  ],
+  [
+   "Clock Tower",
+   "Master's Quarter (Bad Ending)",
+   [
+    "and",
+    [
+     [
+      "item",
+      "Arcane Whip",
+      1
+     ],
+     [
+      "item",
+      "Holy Light",
+      1
+     ]
+    ]
+   ]
+  ],
+  [
+   "Clock Tower (Upper)",
+   "Master's Quarter",
+   [
+    "true"
+   ]
+  ],
+  [
+   "Menu",
+   "Works of Mercy (virtual)",
+   [
+    "true"
+   ]
+  ]
+ ],
+ "location_rules": {
+  "HIC - Cemetery Entrance : Silver Chest": [
+   "and",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Holy Light",
+     1
+    ]
+   ]
+  ],
+  "MH - Servant's Quarters : Silver Chest": [
+   "and",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Smash",
+     1
+    ]
+   ]
+  ],
+  "ND - Chapel of Patience : Silver Chest": [
+   "true"
+  ],
+  "MH - Abandoned Staircase : Silver Chest": [
+   "and",
+   [
+    [
+     "item",
+     "Aerial Rush",
+     1
+    ],
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Double Jump",
+     1
+    ]
+   ]
+  ],
+  "MH - Archives : Silver Chest": [
+   "and",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Double Jump",
+     1
+    ]
+   ]
+  ],
+  "PS - Seer's Hovel : Silver Chest": [
+   "item",
+   "Arcane Whip",
+   1
+  ],
+  "HoM - Dead-end Tower : Silver Chest": [
+   "true"
+  ],
+  "MH - Wine Cellar : Silver Chest": [
+   "item",
+   "Arcane Whip",
+   1
+  ],
+  "PS - Ruined Market : Silver Chest": [
+   "and",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Double Jump",
+     1
+    ]
+   ]
+  ],
+  "HoM - Delived Level : Silver Chest": [
+   "item",
+   "Smash",
+   1
+  ],
+  "CoP - Throat of Hell : Silver Chest": [
+   "and",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Holy Light",
+     1
+    ],
+    [
+     "item",
+     "Smash",
+     1
+    ]
+   ]
+  ],
+  "ND - East Gallery : Silver Chest": [
+   "true"
+  ],
+  "CoP - Antechamber of Sin : Silver Chest": [
+   "and",
+   [
+    [
+     "item",
+     "Smash",
+     1
+    ],
+    [
+     "item",
+     "Aerial Rush",
+     1
+    ],
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Double Jump",
+     1
+    ],
+    [
+     "item",
+     "Holy Light",
+     1
+    ],
+    [
+     "item",
+     "Smash",
+     1
+    ]
+   ]
+  ],
+  "MH - Abandoned Workshop : Silver Chest": [
+   "item",
+   "Arcane Whip",
+   1
+  ],
+  "MQ - Sanctuary of Solitude : Silver Chest": [
+   "true"
+  ],
+  "MH - Crematorium : Silver Chest": [
+   "and",
+   [
+    [
+     "item",
+     "Aerial Rush",
+     1
+    ],
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ]
+   ]
+  ],
+  "HoM - Steps of Misdirection : Silver Chest": [
+   "true"
+  ],
+  "CT - West Daedalus Crossing : Silver Chest": [
+   "item",
+   "Tarot : The Zealot",
+   1
+  ],
+  "ND - Reliquary : Silver Chest": [
+   "and",
+   [
+    [
+     "item",
+     "Aerial Rush",
+     1
+    ],
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Double Jump",
+     1
+    ],
+    [
+     "item",
+     "Smash",
+     1
+    ]
+   ]
+  ],
+  "L - Lower Rhetoric Shelves : Silver Chest": [
+   "true"
+  ],
+  "L - Upper Rhetoric Shelves : Silver Chest": [
+   "true"
+  ],
+  "CT - Path of the Builder : Silver Chest": [
+   "item",
+   "Double Jump",
+   1
+  ],
+  "CoP - Path of the Abyss : Silver Chest": [
+   "and",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Holy Light",
+     1
+    ]
+   ]
+  ],
+  "CoP - Jaws of Limbo : Silver Chest": [
+   "and",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Holy Light",
+     1
+    ]
+   ]
+  ],
+  "HIC - Pillaged Tombs : Silver Chest": [
+   "item",
+   "Arcane Whip",
+   1
+  ],
+  "PS - Guard Level : Silver Chest": [
+   "and",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Holy Light",
+     1
+    ]
+   ]
+  ],
+  "HIC - Hot Springs : Silver Chest": [
+   "or",
+   [
+    [
+     "and",
+     [
+      [
+       "item",
+       "Arcane Whip",
+       1
+      ],
+      [
+       "item",
+       "Double Jump",
+       1
+      ],
+      [
+       "item",
+       "Holy Light",
+       1
+      ]
+     ]
+    ],
+    [
+     "and",
+     [
+      [
+       "item",
+       "Aerial Rush",
+       1
+      ],
+      [
+       "item",
+       "Arcane Whip",
+       1
+      ],
+      [
+       "item",
+       "Holy Light",
+       1
+      ]
+     ]
+    ]
+   ]
+  ],
+  "CT - Western Ascent : Silver Chest": [
+   "item",
+   "Smash",
+   1
+  ],
+  "HIC - Mass Grave : Silver Chest": [
+   "item",
+   "Arcane Whip",
+   1
+  ],
+  "L - Curiosity Cabinet : Silver Chest": [
+   "and",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Smash",
+     1
+    ]
+   ]
+  ],
+  "HoM - Servant's Refectory : Silver Chest": [
+   "true"
+  ],
+  "PS - Burned District : Silver Chest": [
+   "and",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Holy Light",
+     1
+    ]
+   ]
+  ],
+  "CT - Eastern Access Shaft : Silver Chest": [
+   "true"
+  ],
+  "ND - Nave : Silver Chest": [
+   "true"
+  ],
+  "CoP - Catacomb Entrance : Silver Chest": [
+   "true"
+  ],
+  "PS - Central Sewer Drain : Silver Chest": [
+   "or",
+   [
+    [
+     "item",
+     "Double Jump",
+     1
+    ],
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ]
+   ]
+  ],
+  "HIC - Fountain of the Innocents : Silver Chest": [
+   "item",
+   "Arcane Whip",
+   1
+  ],
+  "CT - East Daedalus Crossing : Silver Chest": [
+   "item",
+   "Smash",
+   1
+  ],
+  "ND - Transept : Silver Chest": [
+   "and",
+   [
+    [
+     "item",
+     "Aerial Rush",
+     1
+    ],
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Double Jump",
+     1
+    ],
+    [
+     "item",
+     "Holy Light",
+     1
+    ],
+    [
+     "item",
+     "Smash",
+     1
+    ]
+   ]
+  ],
+  "MH - West Hall : Silver Chest": [
+   "item",
+   "Arcane Whip",
+   1
+  ],
+  "L - Study Room : Silver Chest": [
+   "and",
+   [
+    [
+     "item",
+     "Aerial Rush",
+     1
+    ],
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Double Jump",
+     1
+    ]
+   ]
+  ],
+  "CoP - Hall of the Fallen Angels : Gold Chest": [
+   "and",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Holy Light",
+     1
+    ]
+   ]
+  ],
+  "L - Fine Arts Shelves : Gold Chest": [
+   "true"
+  ],
+  "MH - Inner Courtyard : Gold Chest": [
+   "and",
+   [
+    [
+     "item",
+     "Aerial Rush",
+     1
+    ],
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Double Jump",
+     1
+    ]
+   ]
+  ],
+  "ND - Deacon's Quarter : Trevor Belmont": [
+   "true"
+  ],
+  "PS - Justice District Sewers : Gold Chest": [
+   "and",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Holy Light",
+     1
+    ]
+   ]
+  ],
+  "ND - Path of the Penitent : Gold Chest": [
+   "true"
+  ],
+  "PS - Palace of Justice : Saint Louis": [
+   "group",
+   "Heart Fragments",
+   24
+  ],
+  "PS - Roof of the Tower : Jeanne d'Arc Defeated": [
+   "true"
+  ],
+  "CT - The Way of the Fist : Gold Chest": [
+   "and",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Holy Light",
+     1
+    ]
+   ]
+  ],
+  "L - Lisa's Laboratory : Gold Chest": [
+   "true"
+  ],
+  "ND - Chapel : Arthur Defeated": [
+   "item",
+   "Tarot : The Builder",
+   1
+  ],
+  "CoP - Crossroads of the Dead : Gold Chest": [
+   "and",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Holy Light",
+     1
+    ]
+   ]
+  ],
+  "MH - Watch Tower : Gold Chest": [
+   "item",
+   "Arcane Whip",
+   1
+  ],
+  "HIC - Flooded Crypt : Gold Chest": [
+   "and",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Smash",
+     1
+    ]
+   ]
+  ],
+  "ND - Great Organ Room : Unique Reward": [
+   "and",
+   [
+    [
+     "item",
+     "Aerial Rush",
+     1
+    ],
+    [
+     "item",
+     "Double Jump",
+     1
+    ],
+    [
+     "item",
+     "Smash",
+     1
+    ]
+   ]
+  ],
+  "HIC - Fountain of the Innocents : Gold Chest": [
+   "item",
+   "Arcane Whip",
+   1
+  ],
+  "CT - Mechanic's Ascent : Gold Chest": [
+   "true"
+  ],
+  "CoP - Collapsed Path of Orpheus : Gold Chest": [
+   "and",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Holy Light",
+     1
+    ],
+    [
+     "item",
+     "Smash",
+     1
+    ]
+   ]
+  ],
+  "CT - Heart of the Clock : Isaac Defeated": [
+   "true"
+  ],
+  "PS - Sewer Reservoir : Gold Chest": [
+   "or",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Double Jump",
+     1
+    ]
+   ]
+  ],
+  "MH - Old Gallery : Gold Chest": [
+   "item",
+   "Arcane Whip",
+   1
+  ],
+  "CT - Builder's Bureau : Unique Reward": [
+   "true"
+  ],
+  "HoM - Level Deviled : Unique Reward": [
+   "true"
+  ],
+  "HIC - Ossuary of the Innocents : Medusa Defeated": [
+   "true"
+  ],
+  "L - Condemned Shelves : Gold Chest": [
+   "true"
+  ],
+  "ND - Tower Entrance : Gold Chest": [
+   "true"
+  ],
+  "MH - Alucard's Tower : Unique Reward": [
+   "true"
+  ],
+  "ND - Gallery of the Four Virtues : Stele": [
+   "and",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Holy Light",
+     1
+    ],
+    [
+     "item",
+     "Smash",
+     1
+    ],
+    [
+     "item",
+     "Aerial Rush",
+     1
+    ],
+    [
+     "item",
+     "Double Jump",
+     1
+    ],
+    [
+     "item",
+     "Tarot : The Judge",
+     1
+    ],
+    [
+     "item",
+     "Tarot : The Sage",
+     1
+    ],
+    [
+     "item",
+     "Tarot : The Whisperer",
+     1
+    ],
+    [
+     "item",
+     "Tarot : The Warrior",
+     1
+    ]
+   ]
+  ],
+  "PS - Path of the Rat : Ghost": [
+   "true"
+  ],
+  "PS - Ruined Market : Ghost": [
+   "true"
+  ],
+  "PS - Burned District : Ghost": [
+   "true"
+  ],
+  "PS - Upper Tower : Ghost": [
+   "item",
+   "Arcane Whip",
+   1
+  ],
+  "HIC - Fountain of the Innocents : Ghost": [
+   "true"
+  ],
+  "HIC - Pauper's Grave : Ghost": [
+   "item",
+   "Arcane Whip",
+   1
+  ],
+  "HIC - Sepulcher of the Knight : Ghost": [
+   "item",
+   "Arcane Whip",
+   1
+  ],
+  "HIC - Roman Baths : Ghost": [
+   "true"
+  ],
+  "MH - Abandoned Workshop : Spy Statue": [
+   "item",
+   "Arcane Whip",
+   1
+  ],
+  "CT - Daedalus Crossing : Note": [
+   "true"
+  ],
+  "MH - Old Gallery : Spy Statue": [
+   "true"
+  ],
+  "MH - Elevated Tower : Spy Statue": [
+   "true"
+  ],
+  "MH - Gallery of Eternal Night : Painting": [
+   "true"
+  ],
+  "MH - Brauner's Atelier : Note 1": [
+   "item",
+   "Arcane Whip",
+   1
+  ],
+  "L - Natural Philosophy Shelves : Note": [
+   "true"
+  ],
+  "MH - Brauner's Atelier : Note 2": [
+   "item",
+   "Arcane Whip",
+   1
+  ],
+  "L - Astronomer's Office : Note": [
+   "true"
+  ],
+  "L - Drawing Room : Note": [
+   "true"
+  ],
+  "L - Observation Tower : Spy Statue": [
+   "true"
+  ],
+  "CoP - Charnel Galleries : Ghost": [
+   "true"
+  ],
+  "ND - La Fl\u00e8che : Note": [
+   "true"
+  ],
+  "ND - Collapsed Crypt : Ghost": [
+   "true"
+  ],
+  "ND - Great Organ Room : Note": [
+   "true"
+  ],
+  "ND - Transept : Note": [
+   "true"
+  ],
+  "ND - Sealed Scriptorium : Note": [
+   "true"
+  ],
+  "PS - Bishop's Office : Note 1": [
+   "item",
+   "The Shadow Confronted",
+   1
+  ],
+  "PS - Bishop's Office : Note 2": [
+   "item",
+   "The Shadow Confronted",
+   1
+  ],
+  "PS - Bishop's Office : Note 3": [
+   "and",
+   [
+    [
+     "item",
+     "The Shadow Confronted",
+     1
+    ],
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ]
+   ]
+  ],
+  "CoP - Circle of Greed : Note": [
+   "true"
+  ],
+  "PS - Hospital : Ghost": [
+   "and",
+   [
+    [
+     "item",
+     "The Shadow Confronted",
+     1
+    ],
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Double Jump",
+     1
+    ],
+    [
+     "item",
+     "Smash",
+     1
+    ]
+   ]
+  ],
+  "CT - Mechanic's Ascent : Spy Statue": [
+   "true"
+  ],
+  "HoM - Glass Gallery : Spy Statue": [
+   "true"
+  ],
+  "ND - Chapel : Stele": [
+   "true"
+  ],
+  "PS - Palace of Justice : Stele": [
+   "true"
+  ],
+  "HoM - Heart of the Maze : Note": [
+   "true"
+  ],
+  "HoM - Looping Hallways : Spy Statue": [
+   "true"
+  ],
+  "CT - Builder's Bureau : Note": [
+   "true"
+  ],
+  "HoM - Steps of Misdirection : Spy Statue": [
+   "true"
+  ],
+  "ND - Gallery of the Four Virtues : Doppelganger Absorbed": [
+   "and",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Holy Light",
+     1
+    ],
+    [
+     "item",
+     "Aerial Rush",
+     1
+    ],
+    [
+     "item",
+     "Smash",
+     1
+    ],
+    [
+     "item",
+     "Double Jump",
+     1
+    ],
+    [
+     "item",
+     "The Shadow Confronted",
+     1
+    ],
+    [
+     "item",
+     "Brauner's Paintbrush",
+     1
+    ],
+    [
+     "item",
+     "Tarot : The Artist",
+     1
+    ],
+    [
+     "item",
+     "Virtue of Courage",
+     1
+    ],
+    [
+     "item",
+     "Virtue of Temperance",
+     1
+    ],
+    [
+     "item",
+     "Virtue of Justice",
+     1
+    ],
+    [
+     "item",
+     "Virtue of Prudence",
+     1
+    ]
+   ]
+  ],
+  "PS - Gate of the Catacombs : Leon Belmont Absorbed - Tarot": [
+   "true"
+  ],
+  "PS - Roof of the Tower : Jeanne d'Arc Absorbed - Tarot": [
+   "true"
+  ],
+  "HIC - Ossuary of the Innocents : Medusa Absorbed - Tarot": [
+   "true"
+  ],
+  "CT - Throne of the Builder : Talos Absorbed - Tarot": [
+   "true"
+  ],
+  "MH - Brauner's Atelier : Brauner Absorbed": [
+   "true"
+  ],
+  "L - Observatory : Carmilla Absorbed - Tarot": [
+   "true"
+  ],
+  "ND - Choir : Death Almost Absorbed - Tarot": [
+   "true"
+  ],
+  "CoP - Mammon's Lair : Mammon Absorbed": [
+   "true"
+  ],
+  "Ferryman's Wharf : Ferryman's Gift Absorbed": [
+   "item",
+   "Ferryman's Obol",
+   1
+  ],
+  "CT - Heart of the Clock : Isaac Absorbed": [
+   "true"
+  ],
+  "HoM - Belmont Manor : Succubus Absorbed": [
+   "true"
+  ],
+  "ND - Chapel : Arthur Absorbed": [
+   "item",
+   "Tarot : The Builder",
+   1
+  ],
+  "PS - Palace of Justice : Saint Louis Absorbed": [
+   "group",
+   "Heart Fragments",
+   24
+  ],
+  "HIC - Mausoleum of the Queens : Ali\u00e9nor Absorbed": [
+   "true"
+  ],
+  "PS - Gate of the Catacombs : Leon Belmont Absorbed - Key": [
+   "true"
+  ],
+  "PS - Roof of the Tower : Jeanne d'Arc Absorbed - Key": [
+   "true"
+  ],
+  "HIC - Ossuary of the Innocents : Medusa Absorbed - Key": [
+   "true"
+  ],
+  "L - Observatory : Carmilla Defeated": [
+   "true"
+  ],
+  "CoP - Mammon's Lair : Mammon Defeated": [
+   "true"
+  ],
+  "PS - Gate of the Catacombs : Leon Belmont Absorbed - Skill": [
+   "true"
+  ],
+  "PS - Roof of the Tower : Jeanne d'Arc Absorbed - Skill": [
+   "true"
+  ],
+  "L - Observatory : Carmilla Absorbed - Skill": [
+   "true"
+  ],
+  "CT - Throne of the Builder : Talos Absorbed - Skill": [
+   "true"
+  ],
+  "ND - Choir : Death Almost Absorbed - Skill": [
+   "true"
+  ],
+  "ND - Courage of Gabriel : Bell Rang": [
+   "item",
+   "Tarot : The Warrior",
+   1
+  ],
+  "ND - Temperance of Mary : Bell Rang": [
+   "item",
+   "Tarot : The Whisperer",
+   1
+  ],
+  "ND - Justice of Emmanuel : Bell Rang": [
+   "item",
+   "Tarot : The Judge",
+   1
+  ],
+  "ND - Prudence of Denis : Bell Rang": [
+   "item",
+   "Tarot : The Sage",
+   1
+  ],
+  "CoP - Altar of Bones : Death Defeated": [
+   "true"
+  ],
+  "CoP - Circle of Greed : Mammon Altar": [
+   "and",
+   [
+    [
+     "item",
+     "Aerial Rush",
+     1
+    ],
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ]
+   ]
+  ],
+  "HIC - Pillaged Tombs : Mammon Altar": [
+   "and",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Holy Light",
+     1
+    ],
+    [
+     "item",
+     "Smash",
+     1
+    ],
+    [
+     "item",
+     "Double Jump",
+     1
+    ],
+    [
+     "item",
+     "The Shadow Confronted",
+     1
+    ]
+   ]
+  ],
+  "PS - Hospital : Mammon Altar": [
+   "and",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Holy Light",
+     1
+    ],
+    [
+     "item",
+     "Smash",
+     1
+    ],
+    [
+     "item",
+     "Double Jump",
+     1
+    ],
+    [
+     "item",
+     "The Shadow Confronted",
+     1
+    ]
+   ]
+  ],
+  "PS - Abandoned Sewers : EXP Statue 1": [
+   "or",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Double Jump",
+     1
+    ]
+   ]
+  ],
+  "PS - Abandoned Sewers : EXP Statue 2": [
+   "or",
+   [
+    [
+     "item",
+     "Double Jump",
+     1
+    ],
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ]
+   ]
+  ],
+  "PS - Central Sewer Drain : EXP Statue": [
+   "true"
+  ],
+  "PS - Path of the Rat : EXP Statue": [
+   "true"
+  ],
+  "PS - Ruined Market : EXP Statue": [
+   "true"
+  ],
+  "PS - Sewer Reservoir : EXP Statue 2": [
+   "or",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Double Jump",
+     1
+    ]
+   ]
+  ],
+  "PS - Undercity : EXP Statue": [
+   "or",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "and",
+     [
+      [
+       "item",
+       "Double Jump",
+       1
+      ],
+      [
+       "item",
+       "Holy Light",
+       1
+      ]
+     ]
+    ],
+    [
+     "item",
+     "Double Jump",
+     1
+    ]
+   ]
+  ],
+  "PS - Bridge of the Millers : EXP Statue": [
+   "and",
+   [
+    [
+     "item",
+     "The Shadow Confronted",
+     1
+    ],
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ]
+   ]
+  ],
+  "PS - Burned District : EXP Statue 1": [
+   "true"
+  ],
+  "PS - Burned District : EXP Statue 2": [
+   "item",
+   "Arcane Whip",
+   1
+  ],
+  "PS - Court of Miracles : EXP Statue 1": [
+   "or",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Double Jump",
+     1
+    ]
+   ]
+  ],
+  "PS - Court of Miracles : EXP Statue 2": [
+   "or",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Double Jump",
+     1
+    ]
+   ]
+  ],
+  "PS - Court of Miracles : EXP Statue 3": [
+   "or",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Double Jump",
+     1
+    ]
+   ]
+  ],
+  "PS - Guard Level : EXP Statue": [
+   "true"
+  ],
+  "PS - Morgue : EXP Statue 1": [
+   "item",
+   "Arcane Whip",
+   1
+  ],
+  "PS - Morgue : EXP Statue 2": [
+   "item",
+   "Arcane Whip",
+   1
+  ],
+  "PS - Prison Tower : EXP Statue 1": [
+   "or",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Double Jump",
+     1
+    ]
+   ]
+  ],
+  "PS - Prison Tower : EXP Statue 2": [
+   "item",
+   "Arcane Whip",
+   1
+  ],
+  "PS - Prison Tower : EXP Statue 3": [
+   "item",
+   "Arcane Whip",
+   1
+  ],
+  "PS - Prison Tower : EXP Statue 4": [
+   "item",
+   "Arcane Whip",
+   1
+  ],
+  "PS - Prison Tower : EXP Statue 5": [
+   "item",
+   "Arcane Whip",
+   1
+  ],
+  "PS - Seer's Hovel : EXP Statue": [
+   "item",
+   "Arcane Whip",
+   1
+  ],
+  "PS - Sewer Reservoir : EXP Statue 1": [
+   "or",
+   [
+    [
+     "item",
+     "Holy Light",
+     1
+    ],
+    [
+     "item",
+     "Double Jump",
+     1
+    ],
+    [
+     "item",
+     "Whip",
+     1
+    ],
+    [
+     "item",
+     "Thorn Whip",
+     1
+    ],
+    [
+     "item",
+     "Morning Star",
+     1
+    ],
+    [
+     "item",
+     "Vampire Killer",
+     1
+    ],
+    [
+     "item",
+     "Tarot : The Artist",
+     1
+    ]
+   ]
+  ],
+  "PS - Street of the Tomb Masons : EXP Statue 1": [
+   "or",
+   [
+    [
+     "item",
+     "Double Jump",
+     1
+    ],
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ]
+   ]
+  ],
+  "PS - Street of the Tomb Masons : EXP Statue 2": [
+   "or",
+   [
+    [
+     "item",
+     "Double Jump",
+     1
+    ],
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ]
+   ]
+  ],
+  "PS - Street of the Tomb Masons : EXP Statue 3": [
+   "item",
+   "Smash",
+   1
+  ],
+  "PS - Street of the Tomb Masons : EXP Statue 4": [
+   "or",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Double Jump",
+     1
+    ]
+   ]
+  ],
+  "PS - Upper Tower : EXP Statue": [
+   "item",
+   "Arcane Whip",
+   1
+  ],
+  "HIC - Ancient Sewers : EXP Statue": [
+   "true"
+  ],
+  "HIC - Cemetery Entrance : EXP Statue": [
+   "item",
+   "Arcane Whip",
+   1
+  ],
+  "HIC - Fountain of the Innocents : EXP Statue": [
+   "item",
+   "Arcane Whip",
+   1
+  ],
+  "HIC - Hot Springs : EXP Statue": [
+   "item",
+   "Arcane Whip",
+   1
+  ],
+  "HIC - Memorial for the Dead : EXP Statue 1": [
+   "item",
+   "Arcane Whip",
+   1
+  ],
+  "HIC - Memorial for the Dead : EXP Statue 2": [
+   "item",
+   "Arcane Whip",
+   1
+  ],
+  "HIC - Memorial for the Dead : EXP Statue 3": [
+   "item",
+   "Arcane Whip",
+   1
+  ],
+  "HIC - Overgrown Crypt : EXP Statue 1": [
+   "and",
+   [
+    [
+     "item",
+     "Aerial Rush",
+     1
+    ],
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Double Jump",
+     1
+    ],
+    [
+     "item",
+     "Holy Light",
+     1
+    ],
+    [
+     "item",
+     "Smash",
+     1
+    ]
+   ]
+  ],
+  "HIC - Overgrown Crypt : EXP Statue 2": [
+   "and",
+   [
+    [
+     "item",
+     "Aerial Rush",
+     1
+    ],
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Double Jump",
+     1
+    ],
+    [
+     "item",
+     "Holy Light",
+     1
+    ],
+    [
+     "item",
+     "Smash",
+     1
+    ]
+   ]
+  ],
+  "HIC - Pauper's Grave : EXP Statue": [
+   "item",
+   "Arcane Whip",
+   1
+  ],
+  "HIC - Roman Baths : EXP Statue 1": [
+   "item",
+   "Arcane Whip",
+   1
+  ],
+  "HIC - Roman Baths : EXP Statue 2": [
+   "item",
+   "Arcane Whip",
+   1
+  ],
+  "HIC - Ruins Entrance : EXP Statue": [
+   "item",
+   "Arcane Whip",
+   1
+  ],
+  "HIC - Sepulcher of the Knight : EXP Statue": [
+   "item",
+   "Arcane Whip",
+   1
+  ],
+  "HIC - Serpents' Lair : EXP Statue": [
+   "item",
+   "Arcane Whip",
+   1
+  ],
+  "CoP - Catacomb Entrance : EXP Statue 1": [
+   "true"
+  ],
+  "CoP - Antechamber of Sin : EXP Statue 1": [
+   "and",
+   [
+    [
+     "item",
+     "Smash",
+     1
+    ],
+    [
+     "item",
+     "Aerial Rush",
+     1
+    ],
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ]
+   ]
+  ],
+  "CoP - Antechamber of Sin : EXP Statue 2": [
+   "and",
+   [
+    [
+     "item",
+     "Smash",
+     1
+    ],
+    [
+     "item",
+     "Aerial Rush",
+     1
+    ],
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ]
+   ]
+  ],
+  "CoP - Blood Pits : EXP Statue 1": [
+   "and",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Holy Light",
+     1
+    ]
+   ]
+  ],
+  "CoP - Blood Pits : EXP Statue 2": [
+   "and",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Holy Light",
+     1
+    ]
+   ]
+  ],
+  "CoP - Catacomb Entrance : EXP Statue 2": [
+   "and",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Holy Light",
+     1
+    ]
+   ]
+  ],
+  "CoP - Catacomb Entrance : EXP Statue 3": [
+   "and",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Holy Light",
+     1
+    ]
+   ]
+  ],
+  "CoP - Chamber of Whispers : EXP Statue": [
+   "and",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Holy Light",
+     1
+    ]
+   ]
+  ],
+  "CoP - Charnel Galleries : EXP Statue": [
+   "and",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Holy Light",
+     1
+    ]
+   ]
+  ],
+  "CoP - Collapsed Path of Orpheus : EXP Statue 1": [
+   "and",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Holy Light",
+     1
+    ]
+   ]
+  ],
+  "CoP - Collapsed Path of Orpheus : EXP Statue 2": [
+   "and",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Holy Light",
+     1
+    ],
+    [
+     "item",
+     "Smash",
+     1
+    ]
+   ]
+  ],
+  "CoP - Collapsed Path of Orpheus : EXP Statue 3": [
+   "and",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Holy Light",
+     1
+    ],
+    [
+     "item",
+     "Smash",
+     1
+    ]
+   ]
+  ],
+  "CoP - Collapsed Path of Orpheus : EXP Statue 4": [
+   "and",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Holy Light",
+     1
+    ]
+   ]
+  ],
+  "CoP - Gallery of Teeth : EXP Statue 1": [
+   "and",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Holy Light",
+     1
+    ]
+   ]
+  ],
+  "CoP - Gallery of Teeth : EXP Statue 2": [
+   "and",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Holy Light",
+     1
+    ]
+   ]
+  ],
+  "CoP - Jaws of Limbo : EXP Statue": [
+   "and",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Holy Light",
+     1
+    ]
+   ]
+  ],
+  "CoP - Path of the Abyss : EXP Statue": [
+   "and",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Holy Light",
+     1
+    ]
+   ]
+  ],
+  "CoP - Realm of Old Night : EXP Statue 1": [
+   "and",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Holy Light",
+     1
+    ]
+   ]
+  ],
+  "CoP - Realm of Old Night : EXP Statue 2": [
+   "and",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Holy Light",
+     1
+    ]
+   ]
+  ],
+  "CoP - Realm of Old Night : EXP Statue 3": [
+   "true"
+  ],
+  "MH - Armoury : EXP Statue": [
+   "and",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Double Jump",
+     1
+    ]
+   ]
+  ],
+  "MH - Ballrooms : EXP Statue 1": [
+   "item",
+   "Arcane Whip",
+   1
+  ],
+  "MH - Ballrooms : EXP Statue 2": [
+   "item",
+   "Arcane Whip",
+   1
+  ],
+  "MH - Boudoirs : EXP Statue": [
+   "true"
+  ],
+  "MH - Dungeon : EXP Statue 1": [
+   "item",
+   "Arcane Whip",
+   1
+  ],
+  "MH - Dungeon : EXP Statue 2": [
+   "or",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Double Jump",
+     1
+    ]
+   ]
+  ],
+  "MH - Dungeon : EXP Statue 3": [
+   "and",
+   [
+    [
+     "item",
+     "Aerial Rush",
+     1
+    ],
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Double Jump",
+     1
+    ]
+   ]
+  ],
+  "MH - Dungeon : EXP Statue 4": [
+   "item",
+   "Arcane Whip",
+   1
+  ],
+  "MH - Dungeon : EXP Statue 5": [
+   "item",
+   "Arcane Whip",
+   1
+  ],
+  "MH - Entrance Corridor : EXP Statue 1": [
+   "or",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Double Jump",
+     1
+    ]
+   ]
+  ],
+  "MH - Entrance Corridor : EXP Statue 2": [
+   "or",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Double Jump",
+     1
+    ]
+   ]
+  ],
+  "MH - Grand Hall : EXP Statue 1": [
+   "item",
+   "Arcane Whip",
+   1
+  ],
+  "MH - Grand Hall : EXP Statue 2": [
+   "true"
+  ],
+  "MH - Grand Hall : EXP Statue 3": [
+   "or",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Double Jump",
+     1
+    ]
+   ]
+  ],
+  "MH - Grand Hall : EXP Statue 4": [
+   "item",
+   "Arcane Whip",
+   1
+  ],
+  "MH - Grand Hall : EXP Statue 5": [
+   "item",
+   "Arcane Whip",
+   1
+  ],
+  "MH - Torture Chambers : EXP Statue 1": [
+   "and",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Holy Light",
+     1
+    ]
+   ]
+  ],
+  "MH - Torture Chambers : EXP Statue 2": [
+   "item",
+   "Arcane Whip",
+   1
+  ],
+  "MH - Torture Chambers : EXP Statue 3": [
+   "and",
+   [
+    [
+     "item",
+     "Aerial Rush",
+     1
+    ],
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Double Jump",
+     1
+    ],
+    [
+     "item",
+     "Holy Light",
+     1
+    ],
+    [
+     "item",
+     "Smash",
+     1
+    ]
+   ]
+  ],
+  "MH - West Hall : EXP Statue": [
+   "item",
+   "Arcane Whip",
+   1
+  ],
+  "MH - Wine Cellar : EXP Statue": [
+   "item",
+   "Arcane Whip",
+   1
+  ],
+  "ND - Apse : EXP Statue 1": [
+   "and",
+   [
+    [
+     "item",
+     "Aerial Rush",
+     1
+    ],
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Double Jump",
+     1
+    ],
+    [
+     "item",
+     "Smash",
+     1
+    ]
+   ]
+  ],
+  "ND - Apse : EXP Statue 2": [
+   "and",
+   [
+    [
+     "item",
+     "Aerial Rush",
+     1
+    ],
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Double Jump",
+     1
+    ],
+    [
+     "item",
+     "Smash",
+     1
+    ]
+   ]
+  ],
+  "ND - Boss Arthur : EXP Statue 1": [
+   "item",
+   "Tarot : The Builder",
+   1
+  ],
+  "ND - Boss Arthur : EXP Statue 2": [
+   "item",
+   "Tarot : The Builder",
+   1
+  ],
+  "ND - Chapel of Patience : EXP Statue": [
+   "true"
+  ],
+  "ND - East Gallery : EXP Statue 1": [
+   "true"
+  ],
+  "ND - East Gallery : EXP Statue 2": [
+   "true"
+  ],
+  "ND - Great Organ Room : EXP Statue": [
+   "true"
+  ],
+  "ND - Narthex : EXP Statue": [
+   "true"
+  ],
+  "ND - Nave : EXP Statue 1": [
+   "true"
+  ],
+  "ND - Nave : EXP Statue 2": [
+   "true"
+  ],
+  "ND - Notre-Dame Undercroft : EXP Statue": [
+   "true"
+  ],
+  "ND - Path of the Penitent : EXP Statue": [
+   "true"
+  ],
+  "ND - Reliquary : EXP Statue": [
+   "true"
+  ],
+  "ND - The Forest : EXP Statue": [
+   "true"
+  ],
+  "ND - Tomb of the Chevaliers : EXP Statue 1": [
+   "true"
+  ],
+  "ND - Tomb of the Chevaliers : EXP Statue 2": [
+   "true"
+  ],
+  "ND - Transept : EXP Statue": [
+   "and",
+   [
+    [
+     "item",
+     "Aerial Rush",
+     1
+    ],
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Double Jump",
+     1
+    ],
+    [
+     "item",
+     "Holy Light",
+     1
+    ],
+    [
+     "item",
+     "Smash",
+     1
+    ]
+   ]
+  ],
+  "ND - West Triforium : EXP Statue": [
+   "true"
+  ],
+  "L - Astronomer's Office : EXP Statue": [
+   "true"
+  ],
+  "L - Exhibition Room : EXP Statue": [
+   "true"
+  ],
+  "L - Library Foyer : EXP Statue": [
+   "true"
+  ],
+  "L - Natural Philosophy Shelves : EXP Statue 1": [
+   "true"
+  ],
+  "L - Natural Philosophy Shelves : EXP Statue 2": [
+   "true"
+  ],
+  "L - Poetry Shelves : EXP Statue": [
+   "true"
+  ],
+  "L - Study Room : EXP Statue 1": [
+   "true"
+  ],
+  "L - Study Room : EXP Statue 2": [
+   "true"
+  ],
+  "L - Trophy Room : EXP Statue": [
+   "true"
+  ],
+  "HoM - Boudoir of Bewilderment : EXP Statue": [
+   "true"
+  ],
+  "HoM - Dead-end Tower : EXP Statue": [
+   "true"
+  ],
+  "HoM - Familiar Way : EXP Statue": [
+   "true"
+  ],
+  "HoM - Gallery of Glass : EXP Statue": [
+   "item",
+   "Smash",
+   1
+  ],
+  "HoM - Level Deviled : EXP Statue": [
+   "true"
+  ],
+  "HoM - Looping Hallways : EXP Statue 1": [
+   "true"
+  ],
+  "HoM - Looping Hallways : EXP Statue 2": [
+   "true"
+  ],
+  "HoM - Nightmare Atrium : EXP Statue": [
+   "item",
+   "Smash",
+   1
+  ],
+  "HoM - Passage of Perplexity : EXP Statue": [
+   "true"
+  ],
+  "HoM - Servants' Refectory : EXP Statue": [
+   "true"
+  ],
+  "HoM - Steps of Misdirection : EXP Statue 1": [
+   "true"
+  ],
+  "HoM - Steps of Misdirection : EXP Statue 2": [
+   "true"
+  ],
+  "HoM - Threshold of Vision : EXP Statue": [
+   "true"
+  ],
+  "HoM - Tower of Worldly Reflection : EXP Statue 1": [
+   "true"
+  ],
+  "HoM - Tower of Worldly Reflection : EXP Statue 2": [
+   "true"
+  ],
+  "HoM - Tower of Worldly Reflection : EXP Statue 3": [
+   "true"
+  ],
+  "HoM - Tower of Worldly Reflection : EXP Statue 4": [
+   "true"
+  ],
+  "HoM - Tower of Worldly Reflection : EXP Statue 5": [
+   "true"
+  ],
+  "HoM - Tower of Worldly Reflection : EXP Statue 6": [
+   "true"
+  ],
+  "HoM - Tower of Worldly Reflection : EXP Statue 7": [
+   "true"
+  ],
+  "HoM - Tower of Worldly Reflection : EXP Statue 8": [
+   "true"
+  ],
+  "CT - Daedalus Crossing : EXP Statue 1": [
+   "true"
+  ],
+  "CT - Daedalus Crossing : EXP Statue 2": [
+   "item",
+   "Double Jump",
+   1
+  ],
+  "CT - Daedalus Crossing : EXP Statue 3": [
+   "true"
+  ],
+  "CT - Eastern Access Shaft : EXP Statue 1": [
+   "true"
+  ],
+  "CT - Eastern Access Shaft : EXP Statue 2": [
+   "true"
+  ],
+  "CT - Eastern Access Shaft : EXP Statue 3": [
+   "true"
+  ],
+  "CT - Eastern Access Shaft : EXP Statue 4": [
+   "true"
+  ],
+  "CT - Eastern Access Shaft : EXP Statue 5": [
+   "true"
+  ],
+  "CT - Mechanic's Ascent : EXP Statue": [
+   "true"
+  ],
+  "CT - Path of the Builder : EXP Statue": [
+   "true"
+  ],
+  "CT - Serpent Pinion : EXP Statue": [
+   "item",
+   "Aerial Rush",
+   1
+  ],
+  "CT - Clock Keeper's Atrium : EXP Statue": [
+   "item",
+   "Smash",
+   1
+  ],
+  "CT - Eastern Summit : EXP Statue 1": [
+   "true"
+  ],
+  "CT - Eastern Summit : EXP Statue 2": [
+   "true"
+  ],
+  "PS - Undercity : Brave Heart Fragment": [
+   "or",
+   [
+    [
+     "and",
+     [
+      [
+       "item",
+       "Double Jump",
+       1
+      ],
+      [
+       "item",
+       "Holy Light",
+       1
+      ]
+     ]
+    ],
+    [
+     "and",
+     [
+      [
+       "item",
+       "Arcane Whip",
+       1
+      ],
+      [
+       "item",
+       "Holy Light",
+       1
+      ]
+     ]
+    ],
+    [
+     "and",
+     [
+      [
+       "item",
+       "Aerial Rush",
+       1
+      ],
+      [
+       "item",
+       "Holy Light",
+       1
+      ]
+     ]
+    ]
+   ]
+  ],
+  "PS - Court of Justice : Brave Heart Fragment": [
+   "and",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Holy Light",
+     1
+    ]
+   ]
+  ],
+  "PS - Prison Tower : Brave Heart Fragment": [
+   "item",
+   "Arcane Whip",
+   1
+  ],
+  "PS - Guard Storehouse : Wise Heart Fragment": [
+   "and",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Double Jump",
+     1
+    ],
+    [
+     "item",
+     "Holy Light",
+     1
+    ],
+    [
+     "item",
+     "Smash",
+     1
+    ]
+   ]
+  ],
+  "PS - Street of the Tomb Masons : Wise Heart Fragment": [
+   "or",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "and",
+     [
+      [
+       "item",
+       "Arcane Whip",
+       1
+      ],
+      [
+       "item",
+       "Double Jump",
+       1
+      ]
+     ]
+    ]
+   ]
+  ],
+  "PS - Torture Level : Wise Heart Fragment": [
+   "and",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Holy Light",
+     1
+    ]
+   ]
+  ],
+  "HIC - Ancient Sewers : Brave Heart Fragment": [
+   "and",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Smash",
+     1
+    ]
+   ]
+  ],
+  "HIC - Mausoleum of the Kings : Brave Heart Fragment": [
+   "and",
+   [
+    [
+     "item",
+     "Aerial Rush",
+     1
+    ],
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Double Jump",
+     1
+    ],
+    [
+     "item",
+     "Holy Light",
+     1
+    ],
+    [
+     "item",
+     "Smash",
+     1
+    ]
+   ]
+  ],
+  "HIC - Ossuary of the Innocents : Brave Heart Fragment": [
+   "item",
+   "Arcane Whip",
+   1
+  ],
+  "HIC - Cloister : Wise Heart Fragment": [
+   "item",
+   "Arcane Whip",
+   1
+  ],
+  "HIC - Mausoleum of the Kings : Wise Heart Fragment": [
+   "and",
+   [
+    [
+     "item",
+     "Aerial Rush",
+     1
+    ],
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Double Jump",
+     1
+    ],
+    [
+     "item",
+     "Holy Light",
+     1
+    ],
+    [
+     "item",
+     "Smash",
+     1
+    ]
+   ]
+  ],
+  "HIC - Roman Baths : Wise Heart Fragment": [
+   "item",
+   "Arcane Whip",
+   1
+  ],
+  "CoP - Blood Pits : Brave Heart Fragment": [
+   "and",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Holy Light",
+     1
+    ]
+   ]
+  ],
+  "CoP - Catacomb Entrance : Brave Heart Fragment": [
+   "and",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Holy Light",
+     1
+    ]
+   ]
+  ],
+  "CoP - Circle of Greed : Brave Heart Fragment": [
+   "and",
+   [
+    [
+     "item",
+     "Aerial Rush",
+     1
+    ],
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ]
+   ]
+  ],
+  "CoP - Chamber of Whispers : Wise Heart Fragment": [
+   "and",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Holy Light",
+     1
+    ]
+   ]
+  ],
+  "CoP - Hall of the Fallen Angels : Wise Heart Fragment": [
+   "and",
+   [
+    [
+     "item",
+     "Aerial Rush",
+     1
+    ],
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Double Jump",
+     1
+    ],
+    [
+     "item",
+     "Holy Light",
+     1
+    ],
+    [
+     "item",
+     "Smash",
+     1
+    ]
+   ]
+  ],
+  "CoP - Throat of Hell : Wise Heart Fragment": [
+   "and",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Holy Light",
+     1
+    ],
+    [
+     "item",
+     "Smash",
+     1
+    ]
+   ]
+  ],
+  "MH - Armoury : Brave Heart Fragment": [
+   "item",
+   "Arcane Whip",
+   1
+  ],
+  "MH - Balcony : Brave Heart Fragment": [
+   "and",
+   [
+    [
+     "item",
+     "Aerial Rush",
+     1
+    ],
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Double Jump",
+     1
+    ],
+    [
+     "item",
+     "Holy Light",
+     1
+    ],
+    [
+     "item",
+     "Smash",
+     1
+    ]
+   ]
+  ],
+  "MH - Mirror Rooms : Brave Heart Fragment": [
+   "and",
+   [
+    [
+     "item",
+     "Aerial Rush",
+     1
+    ],
+    [
+     "item",
+     "Double Jump",
+     1
+    ]
+   ]
+  ],
+  "MH - Balcony : Wise Heart Fragment": [
+   "and",
+   [
+    [
+     "item",
+     "Aerial Rush",
+     1
+    ],
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Double Jump",
+     1
+    ],
+    [
+     "item",
+     "Holy Light",
+     1
+    ],
+    [
+     "item",
+     "Smash",
+     1
+    ]
+   ]
+  ],
+  "MH - Entrance Corridor : Wise Heart Fragment": [
+   "or",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Double Jump",
+     1
+    ],
+    [
+     "item",
+     "Aerial Rush",
+     1
+    ]
+   ]
+  ],
+  "MH - Wine Cellar : Wise Heart Fragment": [
+   "or",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Double Jump",
+     1
+    ]
+   ]
+  ],
+  "ND - La Fl\u00e8che : Brave Heart Fragment": [
+   "true"
+  ],
+  "ND - The Forest : Brave Heart Fragment": [
+   "true"
+  ],
+  "ND - Tree of Saints : Brave Heart Fragment": [
+   "true"
+  ],
+  "ND - Apse : Wise Heart Fragment": [
+   "and",
+   [
+    [
+     "item",
+     "Aerial Rush",
+     1
+    ],
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Double Jump",
+     1
+    ],
+    [
+     "item",
+     "Smash",
+     1
+    ]
+   ]
+  ],
+  "ND - Chapel of Patience : Wise Heart Fragment": [
+   "true"
+  ],
+  "ND - Tree of Saints : Wise Heart Fragment": [
+   "and",
+   [
+    [
+     "item",
+     "Aerial Rush",
+     1
+    ],
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Double Jump",
+     1
+    ],
+    [
+     "item",
+     "Holy Light",
+     1
+    ],
+    [
+     "item",
+     "Smash",
+     1
+    ]
+   ]
+  ],
+  "L - Library Foyer : Brave Heart Fragment": [
+   "true"
+  ],
+  "L - Planetarium : Brave Heart Fragment": [
+   "true"
+  ],
+  "L - Poetry Shelves : Brave Heart Fragment": [
+   "true"
+  ],
+  "L - Fine Arts Shelves : Wise Heart Fragment": [
+   "and",
+   [
+    [
+     "item",
+     "Aerial Rush",
+     1
+    ],
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ]
+   ]
+  ],
+  "L - Planetarium : Wise Heart Fragment": [
+   "true"
+  ],
+  "L - Rhetoric Shelves : Wise Heart Fragment": [
+   "and",
+   [
+    [
+     "item",
+     "Holy Light",
+     1
+    ],
+    [
+     "item",
+     "Smash",
+     1
+    ]
+   ]
+  ],
+  "HoM - Looping Hallways : Brave Heart Fragment": [
+   "true"
+  ],
+  "HoM - Nightmare Atrium : Brave Heart Fragment": [
+   "item",
+   "Smash",
+   1
+  ],
+  "HoM - Steps of Misdirection : Brave Heart Fragment": [
+   "true"
+  ],
+  "HoM - Ballroom of Terror : Wise Heart Fragment": [
+   "true"
+  ],
+  "HoM - Boudoir of Bewilderment : Wise Heart Fragment": [
+   "true"
+  ],
+  "HoM - Chamber of  Secrecy : Wise Heart Fragment": [
+   "true"
+  ],
+  "CT - Eastern Steps : Brave Heart Fragment": [
+   "and",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Holy Light",
+     1
+    ]
+   ]
+  ],
+  "CT - Serpent Pinion : Brave Heart Fragment": [
+   "true"
+  ],
+  "CT - The Gauntlet : Brave Heart Fragment": [
+   "true"
+  ],
+  "CT - Central Fuel Reservoir : Wise Heart Fragment": [
+   "and",
+   [
+    [
+     "item",
+     "Aerial Rush",
+     1
+    ],
+    [
+     "item",
+     "Double Jump",
+     1
+    ]
+   ]
+  ],
+  "CT - Upper Gallery : Wise Heart Fragment": [
+   "true"
+  ],
+  "CT - West Tower Base : Wise Heart Fragment": [
+   "true"
+  ],
+  "PS - Sewer Reservoir : ATK Book": [
+   "or",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "and",
+     [
+      [
+       "item",
+       "Aerial Rush",
+       1
+      ],
+      [
+       "item",
+       "Double Jump",
+       1
+      ]
+     ]
+    ]
+   ]
+  ],
+  "PS - Prison Tower : ATK Book": [
+   "or",
+   [
+    [
+     "and",
+     [
+      [
+       "item",
+       "Arcane Whip",
+       1
+      ],
+      [
+       "item",
+       "Double Jump",
+       1
+      ]
+     ]
+    ],
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ]
+   ]
+  ],
+  "PS - Stairs to the Tower Roof : ATK Book": [
+   "and",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Holy Light",
+     1
+    ]
+   ]
+  ],
+  "PS - Abandoned Sewers : DEF Book": [
+   "or",
+   [
+    [
+     "and",
+     [
+      [
+       "item",
+       "Double Jump",
+       1
+      ],
+      [
+       "item",
+       "Holy Light",
+       1
+      ]
+     ]
+    ],
+    [
+     "and",
+     [
+      [
+       "item",
+       "Arcane Whip",
+       1
+      ],
+      [
+       "item",
+       "Holy Light",
+       1
+      ]
+     ]
+    ]
+   ]
+  ],
+  "PS - Ruined Market : DEF Book": [
+   "or",
+   [
+    [
+     "item",
+     "Double Jump",
+     1
+    ],
+    [
+     "item",
+     "Aerial Rush",
+     1
+    ],
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ]
+   ]
+  ],
+  "PS - Upper Tower : DEF Book": [
+   "true"
+  ],
+  "HIC - Ossuary of the Innocents : ATK Book": [
+   "item",
+   "Arcane Whip",
+   1
+  ],
+  "HIC - Overgrown Crypt : ATK Book": [
+   "and",
+   [
+    [
+     "item",
+     "Aerial Rush",
+     1
+    ],
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Double Jump",
+     1
+    ],
+    [
+     "item",
+     "Holy Light",
+     1
+    ],
+    [
+     "item",
+     "Smash",
+     1
+    ]
+   ]
+  ],
+  "HIC - Ancient Sewers : DEF Book": [
+   "item",
+   "Arcane Whip",
+   1
+  ],
+  "HIC - Flooded Crypt : DEF Book": [
+   "and",
+   [
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Smash",
+     1
+    ]
+   ]
+  ],
+  "MH - Old Gallery : ATK Book": [
+   "item",
+   "Arcane Whip",
+   1
+  ],
+  "MH - Wine Cellar : ATK Book": [
+   "and",
+   [
+    [
+     "item",
+     "Aerial Rush",
+     1
+    ],
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Double Jump",
+     1
+    ]
+   ]
+  ],
+  "MH - Mirror Rooms : DEF Book": [
+   "true"
+  ],
+  "MH - Servants' Quarters : DEF Book": [
+   "item",
+   "Smash",
+   1
+  ],
+  "ND - Narthex : ATK Book": [
+   "and",
+   [
+    [
+     "item",
+     "Aerial Rush",
+     1
+    ],
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Double Jump",
+     1
+    ],
+    [
+     "item",
+     "Smash",
+     1
+    ]
+   ]
+  ],
+  "ND - Tomb of the Chevaliers : ATK Book 1": [
+   "true"
+  ],
+  "ND - Tomb of the Chevaliers : ATK Book 2": [
+   "true"
+  ],
+  "ND - Tree of Saints : ATK Book": [
+   "true"
+  ],
+  "ND - East Triforium : DEF Book": [
+   "true"
+  ],
+  "ND - Great Organ Room : DEF Book": [
+   "true"
+  ],
+  "ND - Tree of Saints : DEF Book": [
+   "and",
+   [
+    [
+     "item",
+     "Aerial Rush",
+     1
+    ],
+    [
+     "item",
+     "Arcane Whip",
+     1
+    ],
+    [
+     "item",
+     "Double Jump",
+     1
+    ],
+    [
+     "item",
+     "Holy Light",
+     1
+    ],
+    [
+     "item",
+     "Smash",
+     1
+    ]
+   ]
+  ],
+  "HoM - Ballroom of Terror : ATK Book": [
+   "true"
+  ],
+  "HoM - Looping Hallways : ATK Book": [
+   "true"
+  ],
+  "HoM - Corridor of D\u00e9j\u00e0 Vu : DEF Book": [
+   "true"
+  ],
+  "HoM - Passage of Perplexity : DEF Book": [
+   "true"
+  ],
+  "CT - Counterweight Chamber : ATK Book": [
+   "true"
+  ],
+  "CT - Daedalus Crossing : DEF Book": [
+   "true"
+  ],
+  "CT - Eastern Summit : DEF Book": [
+   "true"
+  ],
+  "WOM - Cursed Flame 1": [
+   "item",
+   "Tarot : The Cursed",
+   1
+  ],
+  "WOM - Absolution 1": [
+   "item",
+   "Tarot : The Self",
+   1
+  ],
+  "WOM - Absolution 2": [
+   "and",
+   [
+    [
+     "item",
+     "Tarot : The Self",
+     1
+    ],
+    [
+     "region",
+     "Master's Quarter"
+    ],
+    [
+     "region",
+     "Clock Tower (Upper)"
+    ],
+    [
+     "region",
+     "Hall of Mirrors"
+    ],
+    [
+     "region",
+     "Catacombs of Paris"
+    ],
+    [
+     "region",
+     "Notre-Dame"
+    ]
+   ]
+  ],
+  "WOM - Absolution 3": [
+   "item",
+   "Tarot : The Self",
+   1
+  ],
+  "WOM - Holy Cross 1": [
+   "and",
+   [
+    [
+     "item",
+     "Tarot : The Fallen",
+     1
+    ],
+    [
+     "or",
+     [
+      [
+       "n_of",
+       3,
+       [
+        [
+         "item",
+         "Whip",
+         1
+        ],
+        [
+         "item",
+         "Thorn Whip",
+         1
+        ],
+        [
+         "item",
+         "Morning Star",
+         1
+        ],
+        [
+         "item",
+         "Vampire Killer",
+         1
+        ]
+       ]
+      ],
+      [
+       "item",
+       "Progressive Whip",
+       3
+      ]
+     ]
+    ]
+   ]
+  ],
+  "WOM - Holy Cross 2": [
+   "item",
+   "Tarot : The Fallen",
+   1
+  ],
+  "WOM - Holy Cross 3": [
+   "and",
+   [
+    [
+     "item",
+     "Tarot : The Fallen",
+     1
+    ],
+    [
+     "or",
+     [
+      [
+       "n_of",
+       1,
+       [
+        [
+         "item",
+         "Whip",
+         1
+        ],
+        [
+         "item",
+         "Thorn Whip",
+         1
+        ],
+        [
+         "item",
+         "Morning Star",
+         1
+        ],
+        [
+         "item",
+         "Vampire Killer",
+         1
+        ]
+       ]
+      ],
+      [
+       "item",
+       "Progressive Whip",
+       1
+      ]
+     ]
+    ]
+   ]
+  ],
+  "WOM - Infernal Pyre 1": [
+   "and",
+   [
+    [
+     "item",
+     "Tarot : The Warrior",
+     1
+    ],
+    [
+     "item",
+     "Holy Light",
+     1
+    ]
+   ]
+  ],
+  "WOM - Infernal Pyre 2": [
+   "and",
+   [
+    [
+     "item",
+     "Tarot : The Warrior",
+     1
+    ],
+    [
+     "region",
+     "Notre-Dame"
+    ]
+   ]
+  ],
+  "WOM - Infernal Pyre 3": [
+   "item",
+   "Tarot : The Warrior",
+   1
+  ],
+  "WOM - Petrifying Gaze 1": [
+   "item",
+   "Tarot : The Prophetess",
+   1
+  ],
+  "WOM - Petrifying Gaze 2": [
+   "item",
+   "Tarot : The Prophetess",
+   1
+  ],
+  "WOM - Fist of Talos 1": [
+   "item",
+   "Tarot : The Builder",
+   1
+  ],
+  "WOM - Fist of Talos 2": [
+   "item",
+   "Tarot : The Builder",
+   1
+  ],
+  "WOM - Fist of Talos 3": [
+   "and",
+   [
+    [
+     "item",
+     "Tarot : The Builder",
+     1
+    ],
+    [
+     "item",
+     "Smash",
+     1
+    ]
+   ]
+  ],
+  "WOM - Masterpiece 1": [
+   "item",
+   "Tarot : The Artist",
+   1
+  ],
+  "WOM - Masterpiece 2": [
+   "item",
+   "Tarot : The Artist",
+   1
+  ],
+  "WOM - Masterpiece 3": [
+   "and",
+   [
+    [
+     "item",
+     "Tarot : The Artist",
+     1
+    ],
+    [
+     "all_of_region",
+     "Main Hall"
+    ]
+   ]
+  ],
+  "WOM - Blood Spikes 1": [
+   "item",
+   "Tarot : The Occultist",
+   1
+  ],
+  "WOM - Blood Spikes 2": [
+   "and",
+   [
+    [
+     "item",
+     "Tarot : The Occultist",
+     1
+    ],
+    [
+     "or",
+     [
+      [
+       "n_of",
+       2,
+       [
+        [
+         "item",
+         "Pair of Longswords",
+         1
+        ],
+        [
+         "item",
+         "Rapiers",
+         1
+        ],
+        [
+         "item",
+         "Almace and Hauteclaire",
+         1
+        ],
+        [
+         "item",
+         "War and Famine",
+         1
+        ]
+       ]
+      ],
+      [
+       "item",
+       "Progressive Dual Blades",
+       2
+      ]
+     ]
+    ]
+   ]
+  ],
+  "WOM - Blood Spikes 3": [
+   "item",
+   "Tarot : The Occultist",
+   1
+  ],
+  "WOM - Soul Harvest 1": [
+   "and",
+   [
+    [
+     "item",
+     "Tarot : The Shadow",
+     1
+    ],
+    [
+     "region",
+     "Notre-Dame"
+    ]
+   ]
+  ],
+  "WOM - Soul Harvest 2": [
+   "item",
+   "Tarot : The Shadow",
+   1
+  ],
+  "WOM - Soul Harvest 3": [
+   "item",
+   "Tarot : The Shadow",
+   1
+  ],
+  "WOM - Wheel of Chaos 1": [
+   "item",
+   "Tarot : The Miser",
+   1
+  ],
+  "WOM - Wheel of Chaos 2": [
+   "item",
+   "Tarot : The Miser",
+   1
+  ],
+  "WOM - Wheel of Chaos 3": [
+   "item",
+   "Tarot : The Miser",
+   1
+  ],
+  "WOM - Freezing Path 1": [
+   "item",
+   "Tarot : The Whisperer",
+   1
+  ],
+  "WOM - Freezing Path 2": [
+   "item",
+   "Tarot : The Whisperer",
+   1
+  ],
+  "WOM - Chronomantic Dive 1": [
+   "item",
+   "Tarot : The Zealot",
+   1
+  ],
+  "WOM - Chronomantic Dive 2": [
+   "and",
+   [
+    [
+     "item",
+     "Tarot : The Zealot",
+     1
+    ],
+    [
+     "all_of_region",
+     "Clock Tower"
+    ],
+    [
+     "all_of_region",
+     "Clock Tower (Upper)"
+    ]
+   ]
+  ],
+  "WOM - Life Drain 1": [
+   "item",
+   "Tarot : The Temptress",
+   1
+  ],
+  "WOM - Life Drain 2": [
+   "and",
+   [
+    [
+     "item",
+     "Tarot : The Temptress",
+     1
+    ],
+    [
+     "all_of_region",
+     "Hall of Mirrors"
+    ]
+   ]
+  ],
+  "WOM - Life Drain 3": [
+   "item",
+   "Tarot : The Temptress",
+   1
+  ],
+  "WOM - Stained-Glass Shield 1": [
+   "item",
+   "Tarot : The Brittle King",
+   1
+  ],
+  "WOM - Stained-Glass Shield 2": [
+   "item",
+   "Tarot : The Brittle King",
+   1
+  ],
+  "WOM - Stained-Glass Shield 3": [
+   "item",
+   "Tarot : The Brittle King",
+   1
+  ],
+  "WOM - Chains of Justice 1": [
+   "item",
+   "Tarot : The Judge",
+   1
+  ],
+  "WOM - Chains of Justice 2": [
+   "item",
+   "Tarot : The Judge",
+   1
+  ],
+  "WOM - Chains of Justice 3": [
+   "and",
+   [
+    [
+     "item",
+     "Tarot : The Judge",
+     1
+    ],
+    [
+     "item",
+     "Brave Heart Fragment",
+     20
+    ],
+    [
+     "item",
+     "Wise Heart Fragment",
+     20
+    ]
+   ]
+  ],
+  "WOM - Mirror Walk 1": [
+   "and",
+   [
+    [
+     "item",
+     "Tarot : The Sage",
+     1
+    ],
+    [
+     "region",
+     "Master's Quarter"
+    ],
+    [
+     "region",
+     "Paris Streets"
+    ],
+    [
+     "region",
+     "Holy Innocents' Cemetery"
+    ],
+    [
+     "region",
+     "Catacombs of Paris"
+    ],
+    [
+     "region",
+     "Main Hall"
+    ],
+    [
+     "region",
+     "Library"
+    ],
+    [
+     "region",
+     "Hall of Mirrors"
+    ],
+    [
+     "region",
+     "Notre-Dame"
+    ],
+    [
+     "region",
+     "Clock Tower"
+    ]
+   ]
+  ],
+  "WOM - Mirror Walk 2": [
+   "item",
+   "Tarot : The Sage",
+   1
+  ],
+  "WOM - Mirror Walk 3": [
+   "item",
+   "Tarot : The Sage",
+   1
+  ],
+  "PS - Bank of the River Seine : Starting Relic (DLC)": [
+   "true"
+  ],
+  "PS - Bank of the River Seine : Starting Weapon": [
+   "true"
+  ],
+  "PS - Bank of the River Seine : Starting Clue": [
+   "true"
+  ],
+  "PS - Bank of the River Seine : Starting Tarot Card": [
+   "true"
+  ]
+ },
+ "ending_rules": {
+  "Bad Ending": [
+   "true"
+  ],
+  "Neutral Ending": [
+   "true"
+  ],
+  "True Ending": [
+   "item",
+   "Tarot : The Self",
+   1
+  ]
+ }
+}

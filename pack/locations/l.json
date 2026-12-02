@@ -1,0 +1,558 @@
+[
+ {
+  "name": "Library",
+  "children": [
+   {
+    "name": "L - Astronomer's Office : EXP Statue",
+    "map_locations": [
+     {
+      "map": "l",
+      "x": 2866,
+      "y": 1136
+     }
+    ],
+    "sections": [
+     {
+      "name": "L - Astronomer's Office : EXP Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108104"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "L - Astronomer's Office : Note",
+    "map_locations": [
+     {
+      "map": "l",
+      "x": 2948,
+      "y": 1268
+     }
+    ],
+    "sections": [
+     {
+      "name": "L - Astronomer's Office : Note",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7103019"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "L - Condemned Shelves : Gold Chest",
+    "map_locations": [
+     {
+      "map": "l",
+      "x": 3832,
+      "y": 862
+     }
+    ],
+    "sections": [
+     {
+      "name": "L - Condemned Shelves : Gold Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7102026"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "L - Curiosity Cabinet : Silver Chest",
+    "map_locations": [
+     {
+      "map": "l",
+      "x": 3362,
+      "y": 1074
+     }
+    ],
+    "sections": [
+     {
+      "name": "L - Curiosity Cabinet : Silver Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7101030"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "L - Drawing Room : Note",
+    "map_locations": [
+     {
+      "map": "l",
+      "x": 3468,
+      "y": 962
+     }
+    ],
+    "sections": [
+     {
+      "name": "L - Drawing Room : Note",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7103020"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "L - Exhibition Room : EXP Statue",
+    "map_locations": [
+     {
+      "map": "l",
+      "x": 2445,
+      "y": 1039
+     }
+    ],
+    "sections": [
+     {
+      "name": "L - Exhibition Room : EXP Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108105"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "L - Fine Arts Shelves : Gold Chest",
+    "map_locations": [
+     {
+      "map": "l",
+      "x": 1251,
+      "y": 658
+     }
+    ],
+    "sections": [
+     {
+      "name": "L - Fine Arts Shelves : Gold Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7102002"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "L - Fine Arts Shelves : Wise Heart Fragment",
+    "map_locations": [
+     {
+      "map": "l",
+      "x": 1681,
+      "y": 782
+     }
+    ],
+    "sections": [
+     {
+      "name": "L - Fine Arts Shelves : Wise Heart Fragment",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105040"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "L - Library Foyer : Brave Heart Fragment",
+    "map_locations": [
+     {
+      "map": "l",
+      "x": 591,
+      "y": 1250
+     }
+    ],
+    "sections": [
+     {
+      "name": "L - Library Foyer : Brave Heart Fragment",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105016"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "L - Library Foyer : EXP Statue",
+    "map_locations": [
+     {
+      "map": "l",
+      "x": 496,
+      "y": 1247
+     }
+    ],
+    "sections": [
+     {
+      "name": "L - Library Foyer : EXP Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108106"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "L - Lisa's Laboratory : Gold Chest",
+    "map_locations": [
+     {
+      "map": "l",
+      "x": 2863,
+      "y": 749
+     }
+    ],
+    "sections": [
+     {
+      "name": "L - Lisa's Laboratory : Gold Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7102011"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "L - Lower Rhetoric Shelves : Silver Chest",
+    "map_locations": [
+     {
+      "map": "l",
+      "x": 950,
+      "y": 1296
+     }
+    ],
+    "sections": [
+     {
+      "name": "L - Lower Rhetoric Shelves : Silver Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7101020"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "L - Natural Philosophy Shelves : EXP Statue 1",
+    "map_locations": [
+     {
+      "map": "l",
+      "x": 252,
+      "y": 1046
+     }
+    ],
+    "sections": [
+     {
+      "name": "L - Natural Philosophy Shelves : EXP Statue 1",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108107"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "L - Natural Philosophy Shelves : EXP Statue 2",
+    "map_locations": [
+     {
+      "map": "l",
+      "x": 368,
+      "y": 802
+     }
+    ],
+    "sections": [
+     {
+      "name": "L - Natural Philosophy Shelves : EXP Statue 2",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108108"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "L - Natural Philosophy Shelves : Note",
+    "map_locations": [
+     {
+      "map": "l",
+      "x": 398,
+      "y": 913
+     }
+    ],
+    "sections": [
+     {
+      "name": "L - Natural Philosophy Shelves : Note",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7103017"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "L - Observation Tower : Spy Statue",
+    "map_locations": [
+     {
+      "map": "l",
+      "x": 2112,
+      "y": 769
+     }
+    ],
+    "sections": [
+     {
+      "name": "L - Observation Tower : Spy Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7103021"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "L - Observatory : Carmilla Absorbed - Skill",
+    "map_locations": [
+     {
+      "map": "l",
+      "x": 1790,
+      "y": 197
+     }
+    ],
+    "sections": [
+     {
+      "name": "L - Observatory : Carmilla Absorbed - Skill",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7107008"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "L - Observatory : Carmilla Absorbed - Tarot",
+    "map_locations": [
+     {
+      "map": "l",
+      "x": 2134,
+      "y": 179
+     }
+    ],
+    "sections": [
+     {
+      "name": "L - Observatory : Carmilla Absorbed - Tarot",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7104008"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "L - Observatory : Carmilla Defeated",
+    "map_locations": [
+     {
+      "map": "l",
+      "x": 1886,
+      "y": 182
+     }
+    ],
+    "sections": [
+     {
+      "name": "L - Observatory : Carmilla Defeated",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7107004"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "L - Planetarium : Brave Heart Fragment",
+    "map_locations": [
+     {
+      "map": "l",
+      "x": 1939,
+      "y": 953
+     }
+    ],
+    "sections": [
+     {
+      "name": "L - Planetarium : Brave Heart Fragment",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105017"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "L - Planetarium : Wise Heart Fragment",
+    "map_locations": [
+     {
+      "map": "l",
+      "x": 2291,
+      "y": 949
+     }
+    ],
+    "sections": [
+     {
+      "name": "L - Planetarium : Wise Heart Fragment",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105041"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "L - Poetry Shelves : Brave Heart Fragment",
+    "map_locations": [
+     {
+      "map": "l",
+      "x": 1484,
+      "y": 1403
+     }
+    ],
+    "sections": [
+     {
+      "name": "L - Poetry Shelves : Brave Heart Fragment",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105018"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "L - Poetry Shelves : EXP Statue",
+    "map_locations": [
+     {
+      "map": "l",
+      "x": 1446,
+      "y": 1611
+     }
+    ],
+    "sections": [
+     {
+      "name": "L - Poetry Shelves : EXP Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108109"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "L - Rhetoric Shelves : Wise Heart Fragment",
+    "map_locations": [
+     {
+      "map": "l",
+      "x": 1056,
+      "y": 1294
+     }
+    ],
+    "sections": [
+     {
+      "name": "L - Rhetoric Shelves : Wise Heart Fragment",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105042"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "L - Study Room : EXP Statue 1",
+    "map_locations": [
+     {
+      "map": "l",
+      "x": 1113,
+      "y": 833
+     }
+    ],
+    "sections": [
+     {
+      "name": "L - Study Room : EXP Statue 1",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108110"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "L - Study Room : EXP Statue 2",
+    "map_locations": [
+     {
+      "map": "l",
+      "x": 891,
+      "y": 995
+     }
+    ],
+    "sections": [
+     {
+      "name": "L - Study Room : EXP Statue 2",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108111"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "L - Study Room : Silver Chest",
+    "map_locations": [
+     {
+      "map": "l",
+      "x": 878,
+      "y": 884
+     }
+    ],
+    "sections": [
+     {
+      "name": "L - Study Room : Silver Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7101041"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "L - Trophy Room : EXP Statue",
+    "map_locations": [
+     {
+      "map": "l",
+      "x": 2982,
+      "y": 1053
+     }
+    ],
+    "sections": [
+     {
+      "name": "L - Trophy Room : EXP Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108112"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "L - Upper Rhetoric Shelves : Silver Chest",
+    "map_locations": [
+     {
+      "map": "l",
+      "x": 1598,
+      "y": 1068
+     }
+    ],
+    "sections": [
+     {
+      "name": "L - Upper Rhetoric Shelves : Silver Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7101021"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]

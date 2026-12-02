@@ -1,0 +1,1042 @@
+[
+ {
+  "name": "Notre-Dame",
+  "children": [
+   {
+    "name": "ND - Apse : EXP Statue 1",
+    "map_locations": [
+     {
+      "map": "nd",
+      "x": 2971,
+      "y": 1347
+     }
+    ],
+    "sections": [
+     {
+      "name": "ND - Apse : EXP Statue 1",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108085"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ND - Apse : EXP Statue 2",
+    "map_locations": [
+     {
+      "map": "nd",
+      "x": 3247,
+      "y": 1347
+     }
+    ],
+    "sections": [
+     {
+      "name": "ND - Apse : EXP Statue 2",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108086"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ND - Apse : Wise Heart Fragment",
+    "map_locations": [
+     {
+      "map": "nd",
+      "x": 2796,
+      "y": 1389
+     }
+    ],
+    "sections": [
+     {
+      "name": "ND - Apse : Wise Heart Fragment",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105037"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ND - Boss Arthur : EXP Statue 1",
+    "map_locations": [
+     {
+      "map": "nd",
+      "x": 2976,
+      "y": 1054
+     }
+    ],
+    "sections": [
+     {
+      "name": "ND - Boss Arthur : EXP Statue 1",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108087"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ND - Boss Arthur : EXP Statue 2",
+    "map_locations": [
+     {
+      "map": "nd",
+      "x": 3346,
+      "y": 1056
+     }
+    ],
+    "sections": [
+     {
+      "name": "ND - Boss Arthur : EXP Statue 2",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108088"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ND - Chapel",
+    "map_locations": [
+     {
+      "map": "nd",
+      "x": 3153,
+      "y": 1246
+     }
+    ],
+    "sections": [
+     {
+      "name": "ND - Chapel : Arthur Absorbed",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7104014"
+      ]
+     },
+     {
+      "name": "ND - Chapel : Arthur Defeated",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7102012"
+      ]
+     },
+     {
+      "name": "ND - Chapel : Stele",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7103035"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ND - Chapel of Patience : EXP Statue",
+    "map_locations": [
+     {
+      "map": "nd",
+      "x": 3317,
+      "y": 2072
+     }
+    ],
+    "sections": [
+     {
+      "name": "ND - Chapel of Patience : EXP Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108089"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ND - Chapel of Patience : Silver Chest",
+    "map_locations": [
+     {
+      "map": "nd",
+      "x": 3136,
+      "y": 1974
+     }
+    ],
+    "sections": [
+     {
+      "name": "ND - Chapel of Patience : Silver Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7101003"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ND - Chapel of Patience : Wise Heart Fragment",
+    "map_locations": [
+     {
+      "map": "nd",
+      "x": 3622,
+      "y": 2060
+     }
+    ],
+    "sections": [
+     {
+      "name": "ND - Chapel of Patience : Wise Heart Fragment",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105038"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ND",
+    "map_locations": [
+     {
+      "map": "nd",
+      "x": 2805,
+      "y": 1544
+     }
+    ],
+    "sections": [
+     {
+      "name": "ND - Choir : Death Almost Absorbed - Skill",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7107010"
+      ]
+     },
+     {
+      "name": "ND - Deacon's Quarter : Trevor Belmont",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7102004"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ND - Choir : Death Almost Absorbed - Tarot",
+    "map_locations": [
+     {
+      "map": "nd",
+      "x": 2308,
+      "y": 1538
+     }
+    ],
+    "sections": [
+     {
+      "name": "ND - Choir : Death Almost Absorbed - Tarot",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7104009"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ND - Collapsed Crypt : Ghost",
+    "map_locations": [
+     {
+      "map": "nd",
+      "x": 2427,
+      "y": 2117
+     }
+    ],
+    "sections": [
+     {
+      "name": "ND - Collapsed Crypt : Ghost",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7103024"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ND - Courage of Gabriel : Bell Rang",
+    "map_locations": [
+     {
+      "map": "nd",
+      "x": 280,
+      "y": 841
+     }
+    ],
+    "sections": [
+     {
+      "name": "ND - Courage of Gabriel : Bell Rang",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7107011"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ND - East Gallery : EXP Statue 1",
+    "map_locations": [
+     {
+      "map": "nd",
+      "x": 2831,
+      "y": 1207
+     }
+    ],
+    "sections": [
+     {
+      "name": "ND - East Gallery : EXP Statue 1",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108090"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ND - East Gallery : EXP Statue 2",
+    "map_locations": [
+     {
+      "map": "nd",
+      "x": 2450,
+      "y": 1275
+     }
+    ],
+    "sections": [
+     {
+      "name": "ND - East Gallery : EXP Statue 2",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108091"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ND - East Gallery : Silver Chest",
+    "map_locations": [
+     {
+      "map": "nd",
+      "x": 2314,
+      "y": 1284
+     }
+    ],
+    "sections": [
+     {
+      "name": "ND - East Gallery : Silver Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7101012"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ND - East Triforium : DEF Book",
+    "map_locations": [
+     {
+      "map": "nd",
+      "x": 2161,
+      "y": 910
+     }
+    ],
+    "sections": [
+     {
+      "name": "ND - East Triforium : DEF Book",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105070"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ND - Gallery of the Four Virtues",
+    "map_locations": [
+     {
+      "map": "nd",
+      "x": 451,
+      "y": 846
+     }
+    ],
+    "sections": [
+     {
+      "name": "ND - Gallery of the Four Virtues : Doppelganger Absorbed",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7104002"
+      ]
+     },
+     {
+      "name": "ND - Gallery of the Four Virtues : Stele",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7103002"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ND - Great Organ Room : DEF Book",
+    "map_locations": [
+     {
+      "map": "nd",
+      "x": 1529,
+      "y": 1981
+     }
+    ],
+    "sections": [
+     {
+      "name": "ND - Great Organ Room : DEF Book",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105071"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ND - Great Organ Room : EXP Statue",
+    "map_locations": [
+     {
+      "map": "nd",
+      "x": 1829,
+      "y": 1932
+     }
+    ],
+    "sections": [
+     {
+      "name": "ND - Great Organ Room : EXP Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108092"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ND - Great Organ Room : Note",
+    "map_locations": [
+     {
+      "map": "nd",
+      "x": 1183,
+      "y": 2086
+     }
+    ],
+    "sections": [
+     {
+      "name": "ND - Great Organ Room : Note",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7103025"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ND - Great Organ Room : Unique Reward",
+    "map_locations": [
+     {
+      "map": "nd",
+      "x": 1737,
+      "y": 2355
+     }
+    ],
+    "sections": [
+     {
+      "name": "ND - Great Organ Room : Unique Reward",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7102016"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ND - Justice of Emmanuel : Bell Rang",
+    "map_locations": [
+     {
+      "map": "nd",
+      "x": 554,
+      "y": 838
+     }
+    ],
+    "sections": [
+     {
+      "name": "ND - Justice of Emmanuel : Bell Rang",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7107013"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ND - La Flèche : Brave Heart Fragment",
+    "map_locations": [
+     {
+      "map": "nd",
+      "x": 1765,
+      "y": 215
+     }
+    ],
+    "sections": [
+     {
+      "name": "ND - La Flèche : Brave Heart Fragment",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105013"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ND - La Flèche : Note",
+    "map_locations": [
+     {
+      "map": "nd",
+      "x": 1688,
+      "y": 323
+     }
+    ],
+    "sections": [
+     {
+      "name": "ND - La Flèche : Note",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7103023"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ND - Narthex : ATK Book",
+    "map_locations": [
+     {
+      "map": "nd",
+      "x": 704,
+      "y": 1445
+     }
+    ],
+    "sections": [
+     {
+      "name": "ND - Narthex : ATK Book",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105056"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ND - Narthex : EXP Statue",
+    "map_locations": [
+     {
+      "map": "nd",
+      "x": 201,
+      "y": 1399
+     }
+    ],
+    "sections": [
+     {
+      "name": "ND - Narthex : EXP Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108093"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ND - Nave : EXP Statue 1",
+    "map_locations": [
+     {
+      "map": "nd",
+      "x": 1557,
+      "y": 1363
+     }
+    ],
+    "sections": [
+     {
+      "name": "ND - Nave : EXP Statue 1",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108094"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ND - Nave : EXP Statue 2",
+    "map_locations": [
+     {
+      "map": "nd",
+      "x": 1407,
+      "y": 1365
+     }
+    ],
+    "sections": [
+     {
+      "name": "ND - Nave : EXP Statue 2",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108095"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ND - Nave : Silver Chest",
+    "map_locations": [
+     {
+      "map": "nd",
+      "x": 1316,
+      "y": 1348
+     }
+    ],
+    "sections": [
+     {
+      "name": "ND - Nave : Silver Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7101034"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ND - Notre-Dame Undercroft : EXP Statue",
+    "map_locations": [
+     {
+      "map": "nd",
+      "x": 1834,
+      "y": 1628
+     }
+    ],
+    "sections": [
+     {
+      "name": "ND - Notre-Dame Undercroft : EXP Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108096"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ND - Path of the Penitent : EXP Statue",
+    "map_locations": [
+     {
+      "map": "nd",
+      "x": 2613,
+      "y": 1838
+     }
+    ],
+    "sections": [
+     {
+      "name": "ND - Path of the Penitent : EXP Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108097"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ND - Path of the Penitent : Gold Chest",
+    "map_locations": [
+     {
+      "map": "nd",
+      "x": 2565,
+      "y": 1968
+     }
+    ],
+    "sections": [
+     {
+      "name": "ND - Path of the Penitent : Gold Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7102007"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ND - Prudence of Denis : Bell Rang",
+    "map_locations": [
+     {
+      "map": "nd",
+      "x": 634,
+      "y": 841
+     }
+    ],
+    "sections": [
+     {
+      "name": "ND - Prudence of Denis : Bell Rang",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7107014"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ND - Reliquary : EXP Statue",
+    "map_locations": [
+     {
+      "map": "nd",
+      "x": 3883,
+      "y": 1843
+     }
+    ],
+    "sections": [
+     {
+      "name": "ND - Reliquary : EXP Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108098"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ND - Reliquary : Silver Chest",
+    "map_locations": [
+     {
+      "map": "nd",
+      "x": 4035,
+      "y": 1858
+     }
+    ],
+    "sections": [
+     {
+      "name": "ND - Reliquary : Silver Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7101019"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ND - Sealed Scriptorium : Note",
+    "map_locations": [
+     {
+      "map": "nd",
+      "x": 1429,
+      "y": 1265
+     }
+    ],
+    "sections": [
+     {
+      "name": "ND - Sealed Scriptorium : Note",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7103027"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ND - Temperance of Mary : Bell Rang",
+    "map_locations": [
+     {
+      "map": "nd",
+      "x": 360,
+      "y": 841
+     }
+    ],
+    "sections": [
+     {
+      "name": "ND - Temperance of Mary : Bell Rang",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7107012"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ND - The Forest : Brave Heart Fragment",
+    "map_locations": [
+     {
+      "map": "nd",
+      "x": 2851,
+      "y": 874
+     }
+    ],
+    "sections": [
+     {
+      "name": "ND - The Forest : Brave Heart Fragment",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105014"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ND - The Forest : EXP Statue",
+    "map_locations": [
+     {
+      "map": "nd",
+      "x": 3003,
+      "y": 936
+     }
+    ],
+    "sections": [
+     {
+      "name": "ND - The Forest : EXP Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108099"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ND - Tomb of the Chevaliers : ATK Book 1",
+    "map_locations": [
+     {
+      "map": "nd",
+      "x": 356,
+      "y": 1728
+     }
+    ],
+    "sections": [
+     {
+      "name": "ND - Tomb of the Chevaliers : ATK Book 1",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105057"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ND - Tomb of the Chevaliers : ATK Book 2",
+    "map_locations": [
+     {
+      "map": "nd",
+      "x": 150,
+      "y": 1626
+     }
+    ],
+    "sections": [
+     {
+      "name": "ND - Tomb of the Chevaliers : ATK Book 2",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105058"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ND - Tomb of the Chevaliers : EXP Statue 1",
+    "map_locations": [
+     {
+      "map": "nd",
+      "x": 414,
+      "y": 1653
+     }
+    ],
+    "sections": [
+     {
+      "name": "ND - Tomb of the Chevaliers : EXP Statue 1",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108100"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ND - Tomb of the Chevaliers : EXP Statue 2",
+    "map_locations": [
+     {
+      "map": "nd",
+      "x": 694,
+      "y": 1649
+     }
+    ],
+    "sections": [
+     {
+      "name": "ND - Tomb of the Chevaliers : EXP Statue 2",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108101"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ND - Tower Entrance : Gold Chest",
+    "map_locations": [
+     {
+      "map": "nd",
+      "x": 94,
+      "y": 1287
+     }
+    ],
+    "sections": [
+     {
+      "name": "ND - Tower Entrance : Gold Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7102027"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ND - Transept : EXP Statue",
+    "map_locations": [
+     {
+      "map": "nd",
+      "x": 1807,
+      "y": 1154
+     }
+    ],
+    "sections": [
+     {
+      "name": "ND - Transept : EXP Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108102"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ND - Transept : Note",
+    "map_locations": [
+     {
+      "map": "nd",
+      "x": 1807,
+      "y": 1561
+     }
+    ],
+    "sections": [
+     {
+      "name": "ND - Transept : Note",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7103026"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ND - Transept : Silver Chest",
+    "map_locations": [
+     {
+      "map": "nd",
+      "x": 1660,
+      "y": 1151
+     }
+    ],
+    "sections": [
+     {
+      "name": "ND - Transept : Silver Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7101039"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ND - Tree of Saints : ATK Book",
+    "map_locations": [
+     {
+      "map": "nd",
+      "x": 476,
+      "y": 484
+     }
+    ],
+    "sections": [
+     {
+      "name": "ND - Tree of Saints : ATK Book",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105059"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ND - Tree of Saints : Brave Heart Fragment",
+    "map_locations": [
+     {
+      "map": "nd",
+      "x": 532,
+      "y": 393
+     }
+    ],
+    "sections": [
+     {
+      "name": "ND - Tree of Saints : Brave Heart Fragment",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105015"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ND - Tree of Saints : DEF Book",
+    "map_locations": [
+     {
+      "map": "nd",
+      "x": 421,
+      "y": 484
+     }
+    ],
+    "sections": [
+     {
+      "name": "ND - Tree of Saints : DEF Book",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105072"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ND - Tree of Saints : Wise Heart Fragment",
+    "map_locations": [
+     {
+      "map": "nd",
+      "x": 357,
+      "y": 390
+     }
+    ],
+    "sections": [
+     {
+      "name": "ND - Tree of Saints : Wise Heart Fragment",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105039"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ND - West Triforium : EXP Statue",
+    "map_locations": [
+     {
+      "map": "nd",
+      "x": 1271,
+      "y": 924
+     }
+    ],
+    "sections": [
+     {
+      "name": "ND - West Triforium : EXP Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108103"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]

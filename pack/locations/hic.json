@@ -1,0 +1,762 @@
+[
+ {
+  "name": "Holy Innocents' Cemetery",
+  "children": [
+   {
+    "name": "HIC - Ancient Sewers : Brave Heart Fragment",
+    "map_locations": [
+     {
+      "map": "hic",
+      "x": 2889,
+      "y": 710
+     }
+    ],
+    "sections": [
+     {
+      "name": "HIC - Ancient Sewers : Brave Heart Fragment",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105004"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HIC - Ancient Sewers : DEF Book",
+    "map_locations": [
+     {
+      "map": "hic",
+      "x": 2844,
+      "y": 735
+     }
+    ],
+    "sections": [
+     {
+      "name": "HIC - Ancient Sewers : DEF Book",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105066"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HIC - Ancient Sewers : EXP Statue",
+    "map_locations": [
+     {
+      "map": "hic",
+      "x": 2750,
+      "y": 810
+     }
+    ],
+    "sections": [
+     {
+      "name": "HIC - Ancient Sewers : EXP Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108029"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HIC - Cemetery Entrance : EXP Statue",
+    "map_locations": [
+     {
+      "map": "hic",
+      "x": 3723,
+      "y": 461
+     }
+    ],
+    "sections": [
+     {
+      "name": "HIC - Cemetery Entrance : EXP Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108030"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HIC - Cemetery Entrance : Silver Chest",
+    "map_locations": [
+     {
+      "map": "hic",
+      "x": 3478,
+      "y": 397
+     }
+    ],
+    "sections": [
+     {
+      "name": "HIC - Cemetery Entrance : Silver Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7101001"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HIC - Cloister : Wise Heart Fragment",
+    "map_locations": [
+     {
+      "map": "hic",
+      "x": 3163,
+      "y": 359
+     }
+    ],
+    "sections": [
+     {
+      "name": "HIC - Cloister : Wise Heart Fragment",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105028"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HIC - Flooded Crypt : DEF Book",
+    "map_locations": [
+     {
+      "map": "hic",
+      "x": 3539,
+      "y": 498
+     }
+    ],
+    "sections": [
+     {
+      "name": "HIC - Flooded Crypt : DEF Book",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105067"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HIC - Flooded Crypt : Gold Chest",
+    "map_locations": [
+     {
+      "map": "hic",
+      "x": 3450,
+      "y": 494
+     }
+    ],
+    "sections": [
+     {
+      "name": "HIC - Flooded Crypt : Gold Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7102015"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HIC - Fountain of the Innocents : EXP Statue",
+    "map_locations": [
+     {
+      "map": "hic",
+      "x": 1959,
+      "y": 488
+     }
+    ],
+    "sections": [
+     {
+      "name": "HIC - Fountain of the Innocents : EXP Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108031"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HIC - Fountain of the Innocents : Ghost",
+    "map_locations": [
+     {
+      "map": "hic",
+      "x": 1764,
+      "y": 461
+     }
+    ],
+    "sections": [
+     {
+      "name": "HIC - Fountain of the Innocents : Ghost",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7103007"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HIC - Fountain of the Innocents : Gold Chest",
+    "map_locations": [
+     {
+      "map": "hic",
+      "x": 1872,
+      "y": 478
+     }
+    ],
+    "sections": [
+     {
+      "name": "HIC - Fountain of the Innocents : Gold Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7102017"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HIC - Fountain of the Innocents : Silver Chest",
+    "map_locations": [
+     {
+      "map": "hic",
+      "x": 2182,
+      "y": 716
+     }
+    ],
+    "sections": [
+     {
+      "name": "HIC - Fountain of the Innocents : Silver Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7101037"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HIC - Hot Springs : EXP Statue",
+    "map_locations": [
+     {
+      "map": "hic",
+      "x": 1560,
+      "y": 816
+     }
+    ],
+    "sections": [
+     {
+      "name": "HIC - Hot Springs : EXP Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108032"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HIC - Hot Springs : Silver Chest",
+    "map_locations": [
+     {
+      "map": "hic",
+      "x": 1327,
+      "y": 880
+     }
+    ],
+    "sections": [
+     {
+      "name": "HIC - Hot Springs : Silver Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7101027"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HIC - Mass Grave : Silver Chest",
+    "map_locations": [
+     {
+      "map": "hic",
+      "x": 1404,
+      "y": 583
+     }
+    ],
+    "sections": [
+     {
+      "name": "HIC - Mass Grave : Silver Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7101029"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HIC - Mausoleum of the Kings : Brave Heart Fragment",
+    "map_locations": [
+     {
+      "map": "hic",
+      "x": 457,
+      "y": 528
+     }
+    ],
+    "sections": [
+     {
+      "name": "HIC - Mausoleum of the Kings : Brave Heart Fragment",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105005"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HIC - Mausoleum of the Kings : Wise Heart Fragment",
+    "map_locations": [
+     {
+      "map": "hic",
+      "x": 748,
+      "y": 496
+     }
+    ],
+    "sections": [
+     {
+      "name": "HIC - Mausoleum of the Kings : Wise Heart Fragment",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105029"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HIC - Mausoleum of the Queens : Aliénor Absorbed",
+    "map_locations": [
+     {
+      "map": "hic",
+      "x": 761,
+      "y": 734
+     }
+    ],
+    "sections": [
+     {
+      "name": "HIC - Mausoleum of the Queens : Aliénor Absorbed",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7104016"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HIC - Memorial for the Dead : EXP Statue 1",
+    "map_locations": [
+     {
+      "map": "hic",
+      "x": 2699,
+      "y": 451
+     }
+    ],
+    "sections": [
+     {
+      "name": "HIC - Memorial for the Dead : EXP Statue 1",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108033"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HIC - Memorial for the Dead : EXP Statue 2",
+    "map_locations": [
+     {
+      "map": "hic",
+      "x": 2659,
+      "y": 459
+     }
+    ],
+    "sections": [
+     {
+      "name": "HIC - Memorial for the Dead : EXP Statue 2",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108034"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HIC - Memorial for the Dead : EXP Statue 3",
+    "map_locations": [
+     {
+      "map": "hic",
+      "x": 2869,
+      "y": 374
+     }
+    ],
+    "sections": [
+     {
+      "name": "HIC - Memorial for the Dead : EXP Statue 3",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108035"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HIC - Ossuary of the Innocents : ATK Book",
+    "map_locations": [
+     {
+      "map": "hic",
+      "x": 1544,
+      "y": 429
+     }
+    ],
+    "sections": [
+     {
+      "name": "HIC - Ossuary of the Innocents : ATK Book",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105052"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HIC - Ossuary of the Innocents : Brave Heart Fragment",
+    "map_locations": [
+     {
+      "map": "hic",
+      "x": 1540,
+      "y": 496
+     }
+    ],
+    "sections": [
+     {
+      "name": "HIC - Ossuary of the Innocents : Brave Heart Fragment",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105006"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HIC - Ossuary of the Innocents",
+    "map_locations": [
+     {
+      "map": "hic",
+      "x": 1959,
+      "y": 937
+     }
+    ],
+    "sections": [
+     {
+      "name": "HIC - Ossuary of the Innocents : Medusa Absorbed - Key",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7107003"
+      ]
+     },
+     {
+      "name": "HIC - Ossuary of the Innocents : Medusa Absorbed - Tarot",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7104005"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HIC - Ossuary of the Innocents : Medusa Defeated",
+    "map_locations": [
+     {
+      "map": "hic",
+      "x": 2149,
+      "y": 904
+     }
+    ],
+    "sections": [
+     {
+      "name": "HIC - Ossuary of the Innocents : Medusa Defeated",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7102025"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HIC - Overgrown Crypt : ATK Book",
+    "map_locations": [
+     {
+      "map": "hic",
+      "x": 328,
+      "y": 604
+     }
+    ],
+    "sections": [
+     {
+      "name": "HIC - Overgrown Crypt : ATK Book",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105053"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HIC - Overgrown Crypt",
+    "map_locations": [
+     {
+      "map": "hic",
+      "x": 414,
+      "y": 643
+     }
+    ],
+    "sections": [
+     {
+      "name": "HIC - Overgrown Crypt : EXP Statue 1",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108036"
+      ]
+     },
+     {
+      "name": "HIC - Overgrown Crypt : EXP Statue 2",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108037"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HIC - Pauper's Grave : EXP Statue",
+    "map_locations": [
+     {
+      "map": "hic",
+      "x": 1313,
+      "y": 390
+     }
+    ],
+    "sections": [
+     {
+      "name": "HIC - Pauper's Grave : EXP Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108038"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HIC - Pauper's Grave : Ghost",
+    "map_locations": [
+     {
+      "map": "hic",
+      "x": 855,
+      "y": 414
+     }
+    ],
+    "sections": [
+     {
+      "name": "HIC - Pauper's Grave : Ghost",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7103008"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HIC - Pillaged Tombs : Mammon Altar",
+    "map_locations": [
+     {
+      "map": "hic",
+      "x": 2498,
+      "y": 681
+     }
+    ],
+    "sections": [
+     {
+      "name": "HIC - Pillaged Tombs : Mammon Altar",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7107018"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HIC - Pillaged Tombs : Silver Chest",
+    "map_locations": [
+     {
+      "map": "hic",
+      "x": 2608,
+      "y": 596
+     }
+    ],
+    "sections": [
+     {
+      "name": "HIC - Pillaged Tombs : Silver Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7101025"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HIC - Roman Baths : EXP Statue 1",
+    "map_locations": [
+     {
+      "map": "hic",
+      "x": 1679,
+      "y": 581
+     }
+    ],
+    "sections": [
+     {
+      "name": "HIC - Roman Baths : EXP Statue 1",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108039"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HIC - Roman Baths : EXP Statue 2",
+    "map_locations": [
+     {
+      "map": "hic",
+      "x": 1620,
+      "y": 726
+     }
+    ],
+    "sections": [
+     {
+      "name": "HIC - Roman Baths : EXP Statue 2",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108040"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HIC - Roman Baths : Ghost",
+    "map_locations": [
+     {
+      "map": "hic",
+      "x": 1865,
+      "y": 565
+     }
+    ],
+    "sections": [
+     {
+      "name": "HIC - Roman Baths : Ghost",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7103010"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HIC - Roman Baths : Wise Heart Fragment",
+    "map_locations": [
+     {
+      "map": "hic",
+      "x": 1716,
+      "y": 778
+     }
+    ],
+    "sections": [
+     {
+      "name": "HIC - Roman Baths : Wise Heart Fragment",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105030"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HIC - Ruins Entrance : EXP Statue",
+    "map_locations": [
+     {
+      "map": "hic",
+      "x": 1006,
+      "y": 627
+     }
+    ],
+    "sections": [
+     {
+      "name": "HIC - Ruins Entrance : EXP Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108041"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HIC - Sepulcher of the Knight : EXP Statue",
+    "map_locations": [
+     {
+      "map": "hic",
+      "x": 2784,
+      "y": 601
+     }
+    ],
+    "sections": [
+     {
+      "name": "HIC - Sepulcher of the Knight : EXP Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108042"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HIC - Sepulcher of the Knight : Ghost",
+    "map_locations": [
+     {
+      "map": "hic",
+      "x": 2934,
+      "y": 504
+     }
+    ],
+    "sections": [
+     {
+      "name": "HIC - Sepulcher of the Knight : Ghost",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7103009"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HIC - Serpents' Lair : EXP Statue",
+    "map_locations": [
+     {
+      "map": "hic",
+      "x": 2220,
+      "y": 807
+     }
+    ],
+    "sections": [
+     {
+      "name": "HIC - Serpents' Lair : EXP Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108043"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]

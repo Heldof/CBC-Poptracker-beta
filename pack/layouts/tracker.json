@@ -1,0 +1,143 @@
+{
+  "tracker_default": {
+    "type": "container",
+    "background": "#10101a",
+    "content": {
+      "type": "dock",
+      "content": [
+        {
+          "type": "array",
+          "orientation": "vertical",
+          "dock": "bottom",
+          "content": [
+            {
+              "type": "layout",
+              "key": "items_panel"
+            }
+          ]
+        },
+        {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Paris Streets",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "ps"
+                ]
+              }
+            },
+            {
+              "title": "Prison Tower (Indoor)",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "psi"
+                ]
+              }
+            },
+            {
+              "title": "Holy Innocents' Cemetery",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "hic"
+                ]
+              }
+            },
+            {
+              "title": "Catacombs of Paris",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "cop"
+                ]
+              }
+            },
+            {
+              "title": "Main Hall",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "mh"
+                ]
+              }
+            },
+            {
+              "title": "Main Hall (Indoor)",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "mhi"
+                ]
+              }
+            },
+            {
+              "title": "Library",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "l"
+                ]
+              }
+            },
+            {
+              "title": "Notre-Dame",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "nd"
+                ]
+              }
+            },
+            {
+              "title": "Clock Tower",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "ct"
+                ]
+              }
+            },
+            {
+              "title": "Hall of Mirrors",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "hom"
+                ]
+              }
+            },
+            {
+              "title": "Master's Quarters",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "mq"
+                ]
+              }
+            },
+            {
+              "title": "Works of Mercy",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "wom"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "tracker_broadcast": {
+    "type": "container",
+    "background": "#10101a",
+    "content": {
+      "type": "layout",
+      "key": "items_panel"
+    }
+  }
+}

@@ -1,0 +1,767 @@
+[
+ {
+  "name": "Hall of Mirrors",
+  "children": [
+   {
+    "name": "HoM - Ballroom of Terror : ATK Book",
+    "map_locations": [
+     {
+      "map": "hom",
+      "x": 2334,
+      "y": 328
+     }
+    ],
+    "sections": [
+     {
+      "name": "HoM - Ballroom of Terror : ATK Book",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105060"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HoM - Ballroom of Terror : Wise Heart Fragment",
+    "map_locations": [
+     {
+      "map": "hom",
+      "x": 2420,
+      "y": 252
+     }
+    ],
+    "sections": [
+     {
+      "name": "HoM - Ballroom of Terror : Wise Heart Fragment",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105043"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HoM - Belmont Manor : Succubus Absorbed",
+    "map_locations": [
+     {
+      "map": "hom",
+      "x": 1946,
+      "y": 1030
+     }
+    ],
+    "sections": [
+     {
+      "name": "HoM - Belmont Manor : Succubus Absorbed",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7104013"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HoM - Boudoir of Bewilderment : EXP Statue",
+    "map_locations": [
+     {
+      "map": "hom",
+      "x": 1219,
+      "y": 687
+     }
+    ],
+    "sections": [
+     {
+      "name": "HoM - Boudoir of Bewilderment : EXP Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108113"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HoM - Boudoir of Bewilderment : Wise Heart Fragment",
+    "map_locations": [
+     {
+      "map": "hom",
+      "x": 1097,
+      "y": 685
+     }
+    ],
+    "sections": [
+     {
+      "name": "HoM - Boudoir of Bewilderment : Wise Heart Fragment",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105044"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HoM - Chamber of  Secrecy : Wise Heart Fragment",
+    "map_locations": [
+     {
+      "map": "hom",
+      "x": 1908,
+      "y": 1273
+     }
+    ],
+    "sections": [
+     {
+      "name": "HoM - Chamber of  Secrecy : Wise Heart Fragment",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105045"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HoM - Corridor of Déjà Vu : DEF Book",
+    "map_locations": [
+     {
+      "map": "hom",
+      "x": 1485,
+      "y": 1409
+     }
+    ],
+    "sections": [
+     {
+      "name": "HoM - Corridor of Déjà Vu : DEF Book",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105073"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HoM - Dead-end Tower : EXP Statue",
+    "map_locations": [
+     {
+      "map": "hom",
+      "x": 2616,
+      "y": 1182
+     }
+    ],
+    "sections": [
+     {
+      "name": "HoM - Dead-end Tower : EXP Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108114"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HoM - Dead-end Tower : Silver Chest",
+    "map_locations": [
+     {
+      "map": "hom",
+      "x": 2482,
+      "y": 1040
+     }
+    ],
+    "sections": [
+     {
+      "name": "HoM - Dead-end Tower : Silver Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7101007"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HoM - Delived Level : Silver Chest",
+    "map_locations": [
+     {
+      "map": "hom",
+      "x": 920,
+      "y": 775
+     }
+    ],
+    "sections": [
+     {
+      "name": "HoM - Delived Level : Silver Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7101010"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HoM - Familiar Way : EXP Statue",
+    "map_locations": [
+     {
+      "map": "hom",
+      "x": 1681,
+      "y": 1522
+     }
+    ],
+    "sections": [
+     {
+      "name": "HoM - Familiar Way : EXP Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108115"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HoM - Gallery of Glass : EXP Statue",
+    "map_locations": [
+     {
+      "map": "hom",
+      "x": 891,
+      "y": 1673
+     }
+    ],
+    "sections": [
+     {
+      "name": "HoM - Gallery of Glass : EXP Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108116"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HoM - Glass Gallery : Spy Statue",
+    "map_locations": [
+     {
+      "map": "hom",
+      "x": 2470,
+      "y": 1520
+     }
+    ],
+    "sections": [
+     {
+      "name": "HoM - Glass Gallery : Spy Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7103034"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HoM - Heart of the Maze : Note",
+    "map_locations": [
+     {
+      "map": "hom",
+      "x": 1995,
+      "y": 1119
+     }
+    ],
+    "sections": [
+     {
+      "name": "HoM - Heart of the Maze : Note",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7103037"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HoM - Level Deviled : EXP Statue",
+    "map_locations": [
+     {
+      "map": "hom",
+      "x": 2736,
+      "y": 765
+     }
+    ],
+    "sections": [
+     {
+      "name": "HoM - Level Deviled : EXP Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108117"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HoM - Level Deviled : Unique Reward",
+    "map_locations": [
+     {
+      "map": "hom",
+      "x": 2736,
+      "y": 998
+     },
+     {
+      "map": "hom",
+      "x": 895,
+      "y": 1040
+     }
+    ],
+    "sections": [
+     {
+      "name": "HoM - Level Deviled : Unique Reward",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7102024"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HoM - Looping Hallways : ATK Book",
+    "map_locations": [
+     {
+      "map": "hom",
+      "x": 1225,
+      "y": 149
+     }
+    ],
+    "sections": [
+     {
+      "name": "HoM - Looping Hallways : ATK Book",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105061"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HoM - Looping Hallways : Brave Heart Fragment",
+    "map_locations": [
+     {
+      "map": "hom",
+      "x": 1225,
+      "y": 603
+     }
+    ],
+    "sections": [
+     {
+      "name": "HoM - Looping Hallways : Brave Heart Fragment",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105019"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HoM - Looping Hallways : EXP Statue 1",
+    "map_locations": [
+     {
+      "map": "hom",
+      "x": 1153,
+      "y": 248
+     }
+    ],
+    "sections": [
+     {
+      "name": "HoM - Looping Hallways : EXP Statue 1",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108118"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HoM - Looping Hallways : EXP Statue 2",
+    "map_locations": [
+     {
+      "map": "hom",
+      "x": 1159,
+      "y": 341
+     }
+    ],
+    "sections": [
+     {
+      "name": "HoM - Looping Hallways : EXP Statue 2",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108119"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HoM - Looping Hallways : Spy Statue",
+    "map_locations": [
+     {
+      "map": "hom",
+      "x": 1091,
+      "y": 202
+     }
+    ],
+    "sections": [
+     {
+      "name": "HoM - Looping Hallways : Spy Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7103038"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HoM - Nightmare Atrium : Brave Heart Fragment",
+    "map_locations": [
+     {
+      "map": "hom",
+      "x": 2662,
+      "y": 326
+     }
+    ],
+    "sections": [
+     {
+      "name": "HoM - Nightmare Atrium : Brave Heart Fragment",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105020"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HoM - Nightmare Atrium : EXP Statue",
+    "map_locations": [
+     {
+      "map": "hom",
+      "x": 2653,
+      "y": 231
+     }
+    ],
+    "sections": [
+     {
+      "name": "HoM - Nightmare Atrium : EXP Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108120"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HoM - Passage of Perplexity : DEF Book",
+    "map_locations": [
+     {
+      "map": "hom",
+      "x": 1554,
+      "y": 675
+     }
+    ],
+    "sections": [
+     {
+      "name": "HoM - Passage of Perplexity : DEF Book",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105074"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HoM - Passage of Perplexity : EXP Statue",
+    "map_locations": [
+     {
+      "map": "hom",
+      "x": 1556,
+      "y": 974
+     }
+    ],
+    "sections": [
+     {
+      "name": "HoM - Passage of Perplexity : EXP Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108121"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HoM - Servant's Refectory : Silver Chest",
+    "map_locations": [
+     {
+      "map": "hom",
+      "x": 1494,
+      "y": 233
+     }
+    ],
+    "sections": [
+     {
+      "name": "HoM - Servant's Refectory : Silver Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7101031"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HoM - Servants' Refectory : EXP Statue",
+    "map_locations": [
+     {
+      "map": "hom",
+      "x": 1351,
+      "y": 237
+     }
+    ],
+    "sections": [
+     {
+      "name": "HoM - Servants' Refectory : EXP Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108122"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HoM - Steps of Misdirection : Brave Heart Fragment",
+    "map_locations": [
+     {
+      "map": "hom",
+      "x": 1946,
+      "y": 140
+     }
+    ],
+    "sections": [
+     {
+      "name": "HoM - Steps of Misdirection : Brave Heart Fragment",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7105021"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HoM - Steps of Misdirection",
+    "map_locations": [
+     {
+      "map": "hom",
+      "x": 1974,
+      "y": 549
+     }
+    ],
+    "sections": [
+     {
+      "name": "HoM - Steps of Misdirection : EXP Statue 1",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108123"
+      ]
+     },
+     {
+      "name": "HoM - Steps of Misdirection : EXP Statue 2",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108124"
+      ]
+     },
+     {
+      "name": "HoM - Steps of Misdirection : Spy Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7103040"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HoM - Steps of Misdirection : Silver Chest",
+    "map_locations": [
+     {
+      "map": "hom",
+      "x": 2076,
+      "y": 910
+     }
+    ],
+    "sections": [
+     {
+      "name": "HoM - Steps of Misdirection : Silver Chest",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7101017"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HoM - Threshold of Vision : EXP Statue",
+    "map_locations": [
+     {
+      "map": "hom",
+      "x": 1686,
+      "y": 349
+     }
+    ],
+    "sections": [
+     {
+      "name": "HoM - Threshold of Vision : EXP Statue",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108125"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HoM - Tower of Worldly Reflection : EXP Statue 1",
+    "map_locations": [
+     {
+      "map": "hom",
+      "x": 488,
+      "y": 779
+     }
+    ],
+    "sections": [
+     {
+      "name": "HoM - Tower of Worldly Reflection : EXP Statue 1",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108126"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HoM - Tower of Worldly Reflection : EXP Statue 2",
+    "map_locations": [
+     {
+      "map": "hom",
+      "x": 236,
+      "y": 873
+     }
+    ],
+    "sections": [
+     {
+      "name": "HoM - Tower of Worldly Reflection : EXP Statue 2",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108127"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HoM - Tower of Worldly Reflection : EXP Statue 3",
+    "map_locations": [
+     {
+      "map": "hom",
+      "x": 233,
+      "y": 782
+     }
+    ],
+    "sections": [
+     {
+      "name": "HoM - Tower of Worldly Reflection : EXP Statue 3",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108128"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HoM - Tower of Worldly Reflection : EXP Statue 4",
+    "map_locations": [
+     {
+      "map": "hom",
+      "x": 236,
+      "y": 506
+     }
+    ],
+    "sections": [
+     {
+      "name": "HoM - Tower of Worldly Reflection : EXP Statue 4",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108129"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HoM - Tower of Worldly Reflection : EXP Statue 5",
+    "map_locations": [
+     {
+      "map": "hom",
+      "x": 233,
+      "y": 961
+     }
+    ],
+    "sections": [
+     {
+      "name": "HoM - Tower of Worldly Reflection : EXP Statue 5",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108130"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HoM - Tower of Worldly Reflection : EXP Statue 6",
+    "map_locations": [
+     {
+      "map": "hom",
+      "x": 485,
+      "y": 506
+     }
+    ],
+    "sections": [
+     {
+      "name": "HoM - Tower of Worldly Reflection : EXP Statue 6",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108131"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HoM - Tower of Worldly Reflection : EXP Statue 7",
+    "map_locations": [
+     {
+      "map": "hom",
+      "x": 485,
+      "y": 958
+     }
+    ],
+    "sections": [
+     {
+      "name": "HoM - Tower of Worldly Reflection : EXP Statue 7",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108132"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "HoM - Tower of Worldly Reflection : EXP Statue 8",
+    "map_locations": [
+     {
+      "map": "hom",
+      "x": 485,
+      "y": 870
+     }
+    ],
+    "sections": [
+     {
+      "name": "HoM - Tower of Worldly Reflection : EXP Statue 8",
+      "item_count": 1,
+      "access_rules": [
+       "$loc|7108133"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]
